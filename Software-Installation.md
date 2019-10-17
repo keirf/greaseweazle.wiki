@@ -54,8 +54,8 @@ Download and run the Python v3 installer. Then, in a Terminal:
  # sudo pip3 install pyserial
 ```
 
-When you connect Greaseweazle it will appear as a **/dev/tty.usbmodem** device.
+When you connect Greaseweazle it will appear as a **/dev/cu.usbmodem** device.
 To run the Greaseweazle program, for example:
 ```
- # python3 Greaseweazle/gw.py read mydisk.scp /dev/tty.usbmodem1A13101
+ # python3 Greaseweazle/gw.py read mydisk.scp /dev/cu.usbmodem1A13101
 ```
