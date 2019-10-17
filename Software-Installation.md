@@ -1,0 +1,61 @@
+
+First [download](Downloads) Greaseweazle. These instructions assume
+the download has been unzipped to the **Greaseweazle** folder.
+
+The Greaseweazle control program requires Python v3 to be installed on
+your host PC.
+- [Linux](#linux)
+- [Windows](#windows)
+- [Mac OS](#mac-os)
+
+## Linux
+
+These instructions apply to Ubuntu:
+```
+ # sudo apt install python3
+ # sudo pip3 install pyserial
+```
+
+Ubuntu runs a daemon called ModemManager which will attempt to connect
+to Greaseweazle and probe it with modem commands. To avoid this,
+and to make the Greaseweazle device accessible as a normal user, you need
+to add some udev rules:
+```
+ # sudo cp Greaseweazle/scripts/49-greaseweazle.rules /etc/udev/rules.d/.
+```
+
+When you connect Greaseweazle it will appear as a **/dev/ttyACM** device
+(typically **/dev/ttyACM0**). To run the Greaseweazle program, for
+example:
+```
+ # python3 Greaseweazle/gw.py read mydisk.scp /dev/ttyACM0
+```
+
+## Windows
+
+Download and run the Python v3 installer. Be sure to tick the box to add
+Python to your PATH. Then, in a Command Shell:
+```
+ # pip3 install pyserial
+```
+
+When you connect Greaseweazle it will appear as a **COM** device
+(typically **COM3**). To run the Greaseweazle program, for
+example:
+```
+ # python Greaseweazle\gw.py read mydisk.scp COM3
+```
+
+
+## Mac OS
+
+Download and run the Python v3 installer. Then, in a Terminal:
+```
+ # sudo pip3 install pyserial
+```
+
+When you connect Greaseweazle it will appear as a **/dev/tty.usbmodem** device.
+To run the Greaseweazle program, for example:
+```
+ # python3 Greaseweazle/gw.py read mydisk.scp /dev/tty.usbmodem1A13101
+```

@@ -1,0 +1,12 @@
+A USB interface and tool for reading and writing floppy disks in any
+format: PC, Amiga, Amstrad, all kinds of synths, and many more!
+
+## Download
+- [**Download Greaseweazle**](Downloads)
+
+## Redistribution
+
+Greaseweazle source code, and all binary releases, are freely redistributable
+in any form. Please see the [license][COPYING].
+
+[COPYING]: https://github.com/keirf/Greaseweazle/blob/master/COPYING
