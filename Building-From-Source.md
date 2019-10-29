@@ -5,6 +5,8 @@ another OS) can likely be made to work quite easily.
 The Ubuntu package prerequisites include:
 - git
 - gcc-arm-none-eabi
+- python3-pip
+- srecord
 - stm32flash
 - zip
 
@@ -13,7 +15,8 @@ be downloaded from Sourceforge and built locally.
 
 To install the prerequisites on Ubuntu:
 ```
- # sudo apt install git gcc-arm-none-eabi stm32flash zip
+ # sudo apt install git gcc-arm-none-eabi python3-pip srecord stm32flash zip
+ # sudo pip3 install crcmod pyserial
 ```
 
 To build the Greaseweazle firmware:
