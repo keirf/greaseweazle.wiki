@@ -40,16 +40,19 @@ ground planes of Greaseweazle and the drive.
 
 If you do not have an adapter board you can even connect Greaseweazle using
 Dupont jumper wires!
+
 ![Connection with Dupont wires](assets/dupont.jpg)
 
-In the above example please note:
-- White wire supplies 5v (**5V**) to the drive power connector
-- Black wire connects Ground (**G**) to the drive power connector
-- No odd-numbered 34w pins need be connected to **G** as grounds are
-already connected via the power connector. This would not be the case
-if using an external power source.
+[FULL RESOLUTION DIAGRAM HERE][hires]
+
+In the above example please note that no odd-numbered 34w pins need be
+connected to **GND** as grounds are already connected via the power
+connector. This would not be the case if using an external power
+source.
 
 ## Host PC
 
 Connect to your host PC (Linux, Mac, Windows, etc) using a normal USB cable.
 Greaseweazle appears as a serial or modem device, depending on your OS.
+
+[hires]: https://github.com/keirf/Greaseweazle/wiki/assets/dupont.jpg
