@@ -8,6 +8,7 @@
 
 ## Usage
 - [Software Usage](Software-Usage)
+- [Firmware Update](Firmware-Update)
 
 ## Support
 - [Troubleshooting FAQ](Troubleshooting-FAQ)
