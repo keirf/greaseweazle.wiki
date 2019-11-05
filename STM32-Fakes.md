@@ -15,7 +15,8 @@ flash the PC13 LED on and off at approximately 2Hz (ie. toggles every 500ms).
 
 At the same time, a test diagnostic is logged to the serial line at
 115200 baud, 8n1. On failure you can use this, if interested, to work out
-which parts of the chip are bad or missing.
+which parts of the chip are bad or missing. Note that serial output is on
+the programming interface at pins **A9** and **A10**: Not via the USB port!
 
 All chips in the [Rogues' Gallery](#rogues-gallery) fail the Blinky test.
 
