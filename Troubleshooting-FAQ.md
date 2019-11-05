@@ -6,6 +6,7 @@
   pins **A12** and **3.3**. If this is not 1.5k ohms then you should
   remove Blue Pill surface-mounted resistor R10 and manually connect a
   1.5k resistor between **A12** and **A0**.
+  - Be aware of [STM32 fake chips](STM32-Fakes) which do not work properly.
 
 - **Greaseweazle does not reconnect to my host PC if I press
     GW's Reset button**

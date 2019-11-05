@@ -12,6 +12,7 @@
 
 ## Support
 - [Troubleshooting FAQ](Troubleshooting-FAQ)
+- [STM32 Fakes](STM32-Fakes)
 - [Building From Source](Building-From-Source)
 - [Facebook][facebook]
 
