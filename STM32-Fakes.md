@@ -44,7 +44,8 @@ STM32, while "KC6" indicates a low-density part with missing features.
 Harder to spot, this bad fake has been found on cheap Blue and Black Pills
 alike. Note the physical differences from a genuine part in the side-by-side
 shot below: There are extra circular depressions on the chip surface, and the
-writing is smaller.
+writing is smaller. However note that there are also physical variations 
+among genuine chips, and the only way to be sure is to run Blinky.
 
 ![Bad fake](assets/stm32_bad_fake.jpg)
 
