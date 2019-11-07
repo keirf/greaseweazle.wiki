@@ -16,4 +16,4 @@
 - [Building From Source](Building-From-Source)
 - [Facebook][facebook]
 
-[facebook]: https://www.facebook.com/groups/flashfloppy/
+[facebook]: https://www.facebook.com/groups/greaseweazle/
