@@ -54,6 +54,7 @@ peripherals present on the chip, it does not work properly in many ways.
 These are differences from the genuine part that I found in my testing:
 - Cannot program at 921600 baud. Success at 115200 baud.
 - Cannot start firmware from System Bootloader (Bootloader may not set the Reset SP?)
+- Debug registers return valid non-zero info (contravenes Erratum 2.3 of genuine parts)
 - Writing to backup registers, and then turning off the backup interface clock, seems to lock up parts of the chip: Future writes to certain registers hang forever with no exception or reset
 - I2C peripheral won't allow CR1_ACK to be set in the same write that sets CR1_PE
 - DMA peripheral generates spurious extra completion interrupts and is generally prone to lockup
