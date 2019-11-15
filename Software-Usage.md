@@ -18,7 +18,7 @@ Default 80-cylinder disk:
 
 To read a 40-cylinder single-sided disk:
 ```
- # python gw.py --ecyl=39 --single-sided read mydisk.scp COM3
+ # python gw.py read --ecyl=39 --single-sided mydisk.scp COM3
 ```
 
 ## Writing a Disk:
