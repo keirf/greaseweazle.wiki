@@ -4,9 +4,10 @@
 
 **New Users:**
 1. [**Download**][v0.6-zip] the ZIP file
-2. [**Program**](Firmware-Programming) an STM32 board
-3. [**Connect**](Hardware-Connections) to your floppy drive and host PC
-4. [**Install**](Software-Installation) the software
+2. [**Assemble**](Hardware-Assembly) your Greaseweazle
+3. [**Program**](Firmware-Programming) the Greaseweazle firmware
+4. [**Connect**](Hardware-Connection) to your floppy drive and host PC
+5. [**Install**](Software-Installation) the software
 
 **Existing Users:**
 1. [**Download**][v0.6-zip] the ZIP file

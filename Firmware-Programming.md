@@ -1,24 +1,5 @@
-To build and program Greaseweazle you will need the following parts:
-- STM32 "Blue Pill" board
-- USB-TTL serial adapter
-- Firmware programming file ([Download](Download))
-
-The "Blue Pill" is available very cheaply from many Chinese Ebay
-sellers for less than £2 including postage. The best search term is
-"*STM32F103C8T6 board*", sorted by lowest price first, and look for a
-board identical to below.
-
-**UPDATE**: Please be aware of [fake STM32 chips](STM32-Fakes) flooding
-the Chinese market. You may be advised to use a local source for your
-Blue Pill: For example, in UK they can be purchased for £3-4, you can more
-easily question a local seller, and you have wasted much less time if
-your chip does turn out to be fake.
-
-![STM32 Blue Pill](assets/bluepill.jpg)
-
-Please note that other boards in other colours (eg. Black Pill)
-may have different pin configurations and may be more likely to contain
-counterfeit STM32 chips. I recommend to stick with the Blue Pill!
+**NOTE: If you have a pre-assembled Greaseweazle device then it
+is already programmed and you should skip this section!!**
 
 For programming you will need a USB-TTL adapter such as shown below,
 available for around £1-2 on Ebay. My own experience is with the

@@ -2,8 +2,9 @@
 - [**Download Greaseweazle**](Downloads)
 
 ## Installation
+- [Hardware Assembly](Hardware-Assembly)
 - [Firmware Programming](Firmware-Programming)
-- [Hardware Connections](Hardware-Connections)
+- [Hardware Connection](Hardware-Connection)
 - [Software Installation](Software-Installation)
 
 ## Usage
