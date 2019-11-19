@@ -1,9 +1,11 @@
 ## Download
 - [**Download Greaseweazle**](Downloads)
 
-## Installation
+## Building a Weazle
 - [Hardware Assembly](Hardware-Assembly)
 - [Firmware Programming](Firmware-Programming)
+
+## User Installation
 - [Hardware Connection](Hardware-Connection)
 - [Software Installation](Software-Installation)
 
