@@ -2,6 +2,9 @@
 ## USB
 
 - **Greaseweazle is not detected by my host PC**
+  - Test your USB cable with another device. Charging-only cables which
+  omit the data wires are very common and will
+  not work to connect Greaseweazle (or any other device) to your PC.
   - If using an STM32 Blue Pill board, check the resistance between
   pins **A12** and **3.3**. If this is not 1.5k ohms then you should
   remove Blue Pill surface-mounted resistor R10 and manually connect a
