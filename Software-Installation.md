@@ -53,9 +53,9 @@ to install the driver depend on your Windows OS version.
 6. Select "*USB Serial (CDC)*" as the driver
 7. Select "*Install driver*" or "*Replace driver*"
 
-**Windows Vista and earlier (XP, 2000, ...):** Currently unsupported.
-An INF file will be required to associate Greaseweazle with
-**usbser.sys**. Contact me if you can help with development or testing.
+**Windows Vista and earlier (XP, 2000, ...):** Follow the instructions
+for Windows 7 & 8, but you must download an older version of Zadig
+(*zadig_xp-2.2.exe*).
 
 From now on Greaseweazle will automatically appear as a **COM** device
 (typically **COM3**). To run the Greaseweazle program, for example:
