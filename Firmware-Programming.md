@@ -23,7 +23,9 @@ White to GND, Black to 5V, Purple to RXD, Blue to TXD.
 ![Programming the STM32](assets/20_programming_stm32.jpg)
 
 Download the firmware zip file from [here](Download) and program according
-to OS-specific instructions below.
+to OS-specific instructions below. Note that STM32F103 boards such as
+Blue Pull should be programmed with the **F1** HEX file (eg.
+**Greaseweazle-F1-v0.7.hex**).
 Once the device is programmed you should set both yellow boot jumpers
 to **0**. This will cause the Greaseweazle firmware to run
 automatically when powered on.
@@ -36,5 +38,5 @@ Windows software, on the
 stm32flash command-line utility:
 ```
  # unzip Greaseweazle-v0.3.zip
- # sudo stm32flash -b 115200 -vw Greaseweazle-v0.3/Greaseweazle-v0.3.hex /dev/ttyUSB0
+ # sudo stm32flash -b 115200 -vw Greaseweazle-v0.7/Greaseweazle-F1-v0.7.hex /dev/ttyUSB0
 ```
