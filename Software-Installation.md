@@ -13,7 +13,7 @@ your host PC.
 These instructions apply to Ubuntu:
 ```
  # sudo apt install python3
- # sudo pip3 install crcmod pyserial
+ # pip3 install --user crcmod pyserial
 ```
 
 Ubuntu runs a daemon called ModemManager which will attempt to connect
@@ -67,7 +67,7 @@ From now on Greaseweazle will automatically appear as a **COM** device
 
 Download and run the Python v3 installer. Then, in a Terminal:
 ```
- # sudo pip3 install crcmod pyserial
+ # pip3 install --user crcmod pyserial
 ```
 
 When you connect Greaseweazle it will automatically appear as a
