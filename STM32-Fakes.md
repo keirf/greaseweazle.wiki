@@ -58,3 +58,14 @@ These are differences from the genuine part that I found in my testing:
 - Writing to backup registers, and then turning off the backup interface clock, seems to lock up parts of the chip: Future writes to certain registers hang forever with no exception or reset
 - I2C peripheral won't allow CR1_ACK to be set in the same write that sets CR1_PE
 - DMA peripheral generates spurious extra completion interrupts and is generally prone to lockup
+
+## Fakes Which Pass Blinky
+
+### CS32F103
+
+This clone (which probably also appears in remarked chips posing as genuine
+STM32F103) actually passes Blinky and seems to work okay in general. Note that
+this chip fixes Erratum 2.3 of genuine STM32F103 (return values from debug
+registers) and thus can be detected as a clone part.
+
+![Good fake](assets/cs32f103_blue_pill.jpg)
