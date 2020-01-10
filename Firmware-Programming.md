@@ -9,6 +9,10 @@ In general the ST-Link method is easiest in Windows, especially for
 F730-based boards. However, serial programming is an alternative for
 all boards, and is particularly suitable for Linux users.
 
+**WARNING:** Do not connect to the Greaseweazle USB port during
+programming. Greaseweazle is powered by your programmer:
+bad things may happen if you simultaneously provide USB power.
+
 ## ST-Link Programming
 
 This method requires an ST-Link v2 programmer, clones of which are
