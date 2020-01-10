@@ -65,3 +65,7 @@ all correctly located.
 
 4. You may wish to remove pin 5 and/or pin 3 from the FLOPPY DATA header.
 Some floppy-drive cables use one of these pins as an orientation key.
+
+### STM32 Orientation
+
+![STM32 orientation](assets/f7_rev1/01_mcu.jpg)
