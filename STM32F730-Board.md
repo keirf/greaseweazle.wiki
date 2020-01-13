@@ -5,6 +5,7 @@ you can skip straight to [Hardware Connection](Hardware-Connection).**
 - [Parts List](#parts-list)
 - [Assembly Guidance](#assembly-guidance)
 - [Firmware Programming](Firmware-Programming)
+- [Design Files](#design-files)
 
 ## Parts List
 
@@ -69,3 +70,29 @@ Some floppy-drive cables use one of these pins as an orientation key.
 ### STM32 Orientation
 
 ![STM32 orientation](assets/f7_rev1/01_mcu.jpg)
+
+## Design Files
+
+Thanks to George R. Mezzomo for the hardware layouts and collaboration on
+schematic design. These designs may be freely reproduced: for example, in
+the manufacture of PCBs by your favourite board factory. When making boards
+please use the latest version (currently v1.1).
+
+**PCB v1.0:**
+- [Schematic](assets/f7_rev1/F7_10_Schematic.pdf) (Note: Incorrect
+values for C1,C2,C12,C19,C20,R6)
+- [Gerbers](assets/f7_rev1/F7_10_Gerbers.pdf)
+
+**PCB v1.1:**
+- [Schematic](assets/f7_v1.1/F7_11_Schematic.pdf)
+- [Bill of Materials](assets/f7_v1.1/F7_11_Bill_Of_Materials.pdf)
+- [Gerbers](assets/f7_v1.1/F7_11_Gerbers.pdf)
+- Fixes:
+  - R1-R4 footprint (0603 rather than 0402)
+  - DEBUG header extended to 5x1 to include RST pin
+  - USB footprint pin spacing
+  - USB connector moved closer to board edge
+  - STM32 VBAT connected to VDD
+  - Diode orientations marked on PCB
+  - Board version added to bottom-side copper
+  - Some passive component values fixed in schematic and BoM
