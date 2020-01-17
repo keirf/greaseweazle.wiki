@@ -14,11 +14,10 @@ with a *Track 0 not found* error, you may have:
 
 ### A,B: IBM/PC
 
-Two drives may be connected, each with an independent motor-enable
-line.  The Greaseweazle connector acts the same as an IBM/PC
-motherboard: All PC drives are strapped for drive select on pin 12
-(DS1) and motor select on pin 16, and a cable twist is used to differentiate
-between drives **A** and **B**:
+In IBM/PC mode the Greaseweazle header acts the same as on a PC
+motherboard: Two drives may be connected, each with an independent motor-enable
+line. All PC drives are strapped for drive-select DS1 (pin 12),
+and a cable twist is used to differentiate between drives **A** and **B**:
 - **A**: Drive connected via a cable with twist on pins 10-16
 - **B**: Drive connected via a straight ribbon cable
 
