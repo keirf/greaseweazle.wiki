@@ -6,7 +6,7 @@ Two methods are available for initial programming of the STM32 microcontroller:
 - [**Serial Programming**](#serial-programming)
 
 In general the ST-Link method is easiest in Windows, especially for
-F730-based boards. However, serial programming is an alternative for
+F7 models. However, serial programming is an alternative for
 all boards, and is particularly suitable for Linux users.
 
 **WARNING:** Do not connect to the Greaseweazle USB port during
@@ -20,10 +20,10 @@ available cheaply on Ebay:
 
 ![Example ST-Link v2 clone](assets/stlink-v2-clone.jpg)
 
-Connect the programmer to the **DEBUG** header of the STM32F730 board, or the
+Connect the programmer to the **DEBUG** header of the F7 board, or the
 right-angle four-pin header of the Blue Pill board:
 
-Programmer | Blue Pill | STM32F730 DEBUG
+Programmer | Blue Pill | F7 DEBUG
 -----------|-----------|----------------
 SWCLK | DCL | CK
 SWDIO | DIO | DIO
@@ -38,7 +38,7 @@ will destroy your STM32 chip!**
 - Download and run the ST-Link software ([STSW-LINK004](https://www.st.com/en/development-tools/stsw-link004.html)).
 - Connect your board to your Windows PC via USB.
 - Click **Connect to the target** in the ST-Link software.
-- Click **Open file** and open the correct HEX file for your board (**F1** HEX file for Blue Pill, **F7** HEX file for STM32F730).
+- Click **Open file** and open the correct HEX file for your board (**F1** HEX file for Blue Pill, **F7** HEX file for F7 boards).
 - Click **Program verify**
 
 ## Serial Programming
@@ -71,7 +71,7 @@ White to GND, Black to 5V, Purple to RXD, Blue to TXD.
 ![Programming the STM32](assets/20_programming_stm32.jpg)
 
 Download the firmware zip file from [here](Download) and program according
-to OS-specific instructions below. Note that STM32F103 boards such as
+to OS-specific instructions below. Note that F1 boards such as
 Blue Pill should be programmed with the **F1** HEX file (eg.
 **Greaseweazle-F1-v0.7.hex**).
 Once the device is programmed you should set both yellow boot jumpers
@@ -95,7 +95,7 @@ Set the BOOT jumper and attach Dupont jumper cables to the UART header.
 Remember to connect RXI to USB-TTL TX, and TXO to USB-TTL RX.
 
 Download the firmware zip file from [here](Download) and program according
-to OS-specific instructions below. Note that STM32F730 boards
+to OS-specific instructions below. Note that F7 boards
 should be programmed with the **F7** HEX file (eg.
 **Greaseweazle-F7-v0.7.hex**).
 Once the device is programmed you should remove the BOOT jumper.

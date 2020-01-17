@@ -2,13 +2,12 @@ In general it is a very good idea to use matching versions of the
 Greaseweazle device firmware and host-side control tools. Fortunately
 it is very easy to update the firmware when you download a new version
 of Greaseweazle.
-Specific steps depend on your Greaseweazle board type:
-- [**STM32F103 (Blue Pill)**](#stm32f103-blue-pill)
-- [**STM32F730**](#stm32f730)
+Specific steps depend on your Greaseweazle model: [**F1**](#f1)
+or [**F7**](#f7).
 
-## STM32F103 (Blue Pill)
+## F1
 
-Before connecting Greaseweazle to your host PC, install a jumper across
+Before connecting Greaseweazle F1 to your host PC, install a jumper across
 **GND** and **DCLK** pins on the 4-pin header situated at one end of the
 Blue Pill board, as indicated in the following diagram.
 
@@ -26,7 +25,7 @@ and then remove the Programming Jumper (**DCLK**-**GND**).
 
 [hires]: https://github.com/keirf/Greaseweazle/wiki/assets/dupont.jpg
 
-## STM32F730
+## F7
 
 Firmware update requires no hardware jumper. Simply run the update command
 on your host PC, for example:
@@ -34,7 +33,7 @@ on your host PC, for example:
  # python gw.py update Greaseweazle-v1.0.upd COM3
 ```
 
-In the unlikely event that your Greaseweazle is not recognised by your
+In the unlikely event that your Greaseweazle F7 is not recognised by your
 PC, or otherwise fails to accept the update command, you can force
 Greaseweazle into update mode:
 - Disconnect USB

@@ -1,6 +1,9 @@
 ## Download
 - [**Download Greaseweazle**](Downloads)
 
+## Introduction
+- [Greaseweazle Models](Greaseweazle-Models)
+
 ## Building a Weazle
 - [Hardware Assembly](Hardware-Assembly)
 - [Firmware Programming](Firmware-Programming)

@@ -1,6 +1,6 @@
-**[STM32F7 boards only]**
+**[Greaseweazle F7 only]**
 
-Greaseweazle supports Shugart and IBM/PC multi-drive setups.
+Greaseweazle F7 supports Shugart and IBM/PC multi-drive setups.
 
 The **read** and **write** commands both accept option `--drive N`
 where **N** is one of **A**, **B**, **0**, **1**, or **2**.
@@ -32,7 +32,7 @@ pins 10, 12 and 14 respectively. All drives share a common motor-select
 signal on pin 16. Drives are addressed by drive identifiers **0**, **1**,
 and **2**.
 
-### STM32F1 (Blue Pill) Limitations
+### F1 (Blue Pill) Limitations
 
-F1 Greaseweazle does not support multiple drives and any specified non-default
+Greaseweazle F1 does not support multiple drives and any specified non-default
 drive letter will be ignored.
