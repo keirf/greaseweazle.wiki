@@ -35,6 +35,22 @@ other for 26-pin 3-inch Amstrad drives (used in CPC and Spectrum +3).
 
 ![STM32 Blue Pill Adapters](assets/adapter_rev1/00_bare_pcbs.jpg)
 
+Alternatively you can have the PCBs made yourself:
+
+**DirtyPCBs:** The simplest method, using a [direct purchase
+link][dirtypcbs] and costing approximately $25 in total. Once the
+design is added to your cart, be sure to increase the *Size* to
+*10x10*, or your order will be rejected! You can also choose *Color*,
+and optionally increase *Thickness* to *1.6mm* without increasing
+purchase cost. Your order will yield 10 PCBs, each containing 4 PC
+34-pin adapters and 1 Amstrad 26-pin adapter: 50 in total!
+
+**Custom order:** The original KiCad PCB design is available in my
+[PCB Projects git repository][pcbprojects]. The single-board PC design
+is available under *greaseweazle/*, the Amstrad design under *gw-26/*, and
+the five-to-a-panel design (as in the DirtyPCBs store link) is under
+*panels/GW*. You will need to use KiCad to generate Gerbers.
+
 ## Firmware Programming
 
 Before programming your Blue Pill board you should solder the supplied
@@ -99,3 +115,5 @@ Note also that the boot jumpers are both set to 0. This causes the
 Greaseweazle firmware to run at power on.
 
 [facebook]: https://www.facebook.com/groups/greaseweazle/
+[dirtypcbs]: https://dirtypcbs.com/store/designer/details/keirfraser/6387/greaseweazle-rev-1-panel
+[pcbprojects]: https://github.com/keirf/PCB-Projects
