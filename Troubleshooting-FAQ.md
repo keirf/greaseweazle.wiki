@@ -24,9 +24,8 @@
   - You must have Python v3 installed. If it is installed, try referring
   to it explicitly when running the control program: `python3 gw.py`
   
-- **Occasionally a read or write command hangs forever**
-  - Greaseweazle is not yet mature and may contain bugs which lose sync
-  with the host PC. If this
-  happens you should exit the Greaseweazle control program (eg. CTRL-C) and
-  retry. If failure occurs again, physically unplug and replug Greaseweazle.
-  
+- **Fails with 'Track 0 not found'**
+  - If using an F7-based Greaseweazle, the default drive is **A**. This
+  requires a PC drive (strapped for DS1, pin 12) and a ribbon cable with
+  a twist across pins 10-16. If you have a different drive setup, please
+  see the documentation for [Drive Select](Drive-Select).

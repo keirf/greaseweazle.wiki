@@ -10,7 +10,8 @@
 - [Software Installation](Software-Installation)
 
 ## Usage
-- [Software Usage](Software-Usage)
+- [Drive Select](Drive-Select)
+- [Read and Write](Read-Write)
 - [Firmware Update](Firmware-Update)
 
 ## Support

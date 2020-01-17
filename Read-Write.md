@@ -21,9 +21,13 @@ To read a 40-cylinder single-sided disk:
  # python gw.py read --ecyl=39 --single-sided mydisk.scp COM3
 ```
 
-## Writing a Disk:
+## Writing a Disk
 
-As above but change the command `read` to `write`.
+As above but change the command `read` to `write`. In addition, if writing
+an SCP image, you probably want to use the option `--adjust-speed` which
+adjusts track timings to fit the exact motor speed of the drive you
+are writing to.
 
 [du]: https://github.com/keirf/Disk-Utilities/blob/master/README.md
 [hs]: https://hxc2001.com/download/floppy_drive_emulator/HxCFloppyEmulator_soft.zip
+
