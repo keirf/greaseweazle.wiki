@@ -3,7 +3,8 @@
 Greaseweazle F7 supports Shugart and IBM/PC multi-drive setups.
 
 The **read** and **write** commands both accept option `--drive N`
-where **N** is one of **A**, **B**, **0**, **1**, or **2**.
+where **N** is one of **A**, **B**, **0**, **1**, or **2**. Note that **N**
+is not case sensitive: **a** and **b** are also accepted.
 
 The default is **A** (IBM/PC Drive A) requiring an IBM/PC drive and
 a "cable with a twist" (see the explanation below). If your drive fails
