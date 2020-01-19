@@ -36,7 +36,7 @@ will destroy your STM32 chip!**
 **Windows:**
 - Download the firmware zip file from [here](Download).
 - Download and run the ST-Link software ([STSW-LINK004](https://www.st.com/en/development-tools/stsw-link004.html)).
-- Connect your board to your Windows PC via USB.
+- Connect your ST-Link programmer (**not** Greaseweazle!) to your Windows PC via USB.
 - Click **Connect to the target** in the ST-Link software.
 - Click **Open file** and open the correct HEX file for your board (**F1** HEX file for Blue Pill, **F7** HEX file for F7 boards).
 - Click **Program verify**
