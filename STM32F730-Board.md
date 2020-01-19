@@ -81,12 +81,12 @@ please use the latest version (currently v1.1).
 **PCB v1.0:**
 - [Schematic](assets/f7_rev1/F7_10_Schematic.pdf) (Note: Incorrect
 values for C1,C2,C12,C19,C20,R6)
-- [Gerbers](assets/f7_rev1/F7_10_Gerbers.pdf)
+- [Gerbers](assets/f7_rev1/F7_10_Gerbers.zip)
 
 **PCB v1.1:**
 - [Schematic](assets/f7_v1.1/F7_11_Schematic.pdf)
 - [Bill of Materials](assets/f7_v1.1/F7_11_Bill_Of_Materials.pdf)
-- [Gerbers](assets/f7_v1.1/F7_11_Gerbers.pdf)
+- [Gerbers](assets/f7_v1.1/F7_11_Gerbers.zip)
 - Fixes:
   - R1-R4 footprint (0603 rather than 0402)
   - DEBUG header extended to 5x1 to include RST pin
