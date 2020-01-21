@@ -22,14 +22,18 @@ and to make the Greaseweazle device accessible as a normal user, you need
 to add some udev rules:
 ```
  # sudo cp Greaseweazle/scripts/49-greaseweazle.rules /etc/udev/rules.d/.
+ # sudo udevadm control --reload-rules && udevadm trigger
 ```
 
 When you connect Greaseweazle it will automatically appear as a
 **/dev/ttyACM** device (typically **/dev/ttyACM0**). To run the
-Greaseweazle program, for example:
+Greaseweazle program and dump a disk:
 ```
- # python3 Greaseweazle/gw.py read mydisk.scp /dev/ttyACM0
+ # python3 Greaseweazle/gw.py read mydisk.scp
 ```
+
+If you install the Ubuntu udev rules, Greaseweazle should also appear
+as **/dev/greaseweazle** (this is a symlink to the correct ttyACM device).
 
 ## Windows
 
@@ -58,9 +62,9 @@ for Windows 7 & 8, but you must download an older version of Zadig
 (*zadig_xp-2.2.exe*).
 
 From now on Greaseweazle will automatically appear as a **COM** device
-(typically **COM3**). To run the Greaseweazle program, for example:
+(typically **COM3**). To run the Greaseweazle program and dump a disk:
 ```
- # python Greaseweazle\gw.py read mydisk.scp COM3
+ # python Greaseweazle\gw.py read mydisk.scp
 ```
 
 ## Mac OS
@@ -71,10 +75,10 @@ Download and run the Python v3 installer. Then, in a Terminal:
 ```
 
 When you connect Greaseweazle it will automatically appear as a
-**/dev/cu.usbmodem** device.  To run the Greaseweazle program, for
-example:
+**/dev/cu.usbmodem** device.  To run the Greaseweazle program and
+dump a disk:
 ```
- # python3 Greaseweazle/gw.py read mydisk.scp /dev/cu.usbmodem1A13101
+ # python3 Greaseweazle/gw.py read mydisk.scp
 ```
 
 [zadig]: https://zadig.akeo.ie/
