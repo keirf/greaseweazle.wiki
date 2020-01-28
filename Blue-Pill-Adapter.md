@@ -45,7 +45,11 @@ and optionally increase *Thickness* to *1.6mm* without increasing
 purchase cost. Your order will yield 10 PCBs, each containing 4 PC
 34-pin adapters and 1 Amstrad 26-pin adapter: 50 in total!
 
-**Custom order:** The original KiCad PCB design is available in my
+**Custom order (Gerbers):** The Gerber sources for the 10x10cm panel
+as in the above DirtyPCBs store link can be downloaded
+[here](assets/adapter_rev1/F1_10x10_Gerbers.zip).
+
+**Custom order (KiCad):** The original KiCad PCB design is available in my
 [PCB Projects git repository][pcbprojects]. The single-board PC design
 is available under *greaseweazle/*, the Amstrad design under *gw-26/*, and
 the five-to-a-panel design (as in the DirtyPCBs store link) is under
