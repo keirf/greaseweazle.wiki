@@ -11,7 +11,7 @@ development boards.
 
 Greaseweazle includes a Blinky test firmware in the **alt/** subfolder.
 When written to a correct and working Blue Pill board, this firmware will
-flash the PC13 LED on and off at approximately 2Hz (ie. toggles every 500ms).
+flash the PC13 LED once per second (ie. LED toggles every 500ms).
 
 At the same time, a test diagnostic is logged to the serial line at
 115200 baud, 8n1. On failure you can use this, if interested, to work out
