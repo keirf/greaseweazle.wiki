@@ -28,7 +28,8 @@ Programmer | Blue Pill | F7 DEBUG
 SWCLK | DCL | CK
 SWDIO | DIO | DIO
 GND   | GND | GND
-3.3V  | 3.3 | VCC
+3.3V  | 3.3 | 3V3<sup>1</sup>
+1. F7 PCB Rev 1: Pin is named VCC
 
 **WARNING: Do not connect to the programmer's **5.0V** pin as you
 will destroy your STM32 chip!**
