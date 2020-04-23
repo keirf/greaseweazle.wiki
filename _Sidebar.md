@@ -11,6 +11,7 @@
 ## User Installation
 - [Hardware Connection](Hardware-Connection)
 - [Software Installation](Software-Installation)
+- [IPF Images](IPF-Images)
 
 ## Usage
 - [Drive Select](Drive-Select)

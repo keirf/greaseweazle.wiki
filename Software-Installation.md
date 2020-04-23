@@ -46,13 +46,13 @@ Python to your PATH. Then, in a Command Shell:
 
 Note that `bitarray` requires the Microsoft C compiler (part of the
 Visual Studio suite, and free to use). If you do not want to install
-Visual Studio, you can instead download a pre-built version of the
-package [here][bitarray]. Be sure to download the correct version (eg.
+Visual Studio, you can instead [download][bitarray] a pre-built
+version of the package. Be sure to download the correct version (eg.
 `cp38` is for Python 3.8, and you probably want the `win32` version
 even on 64-bit Windows). Then install by directly referencing the
-downloaded binary wheel distribution. For example:
+downloaded file. For example:
 ```
- # pip3 install Downloads\bitarray-1.2.1-cp38-cp38-win32.whl`
+ # pip3 install Downloads\bitarray-1.2.1-cp38-cp38-win32.whl
 ```
 
 Greaseweazle uses Microsoft's **usbser.sys** device driver. The steps
@@ -96,5 +96,5 @@ dump a disk:
  # python3 Greaseweazle/gw.py read mydisk.scp
 ```
 
-[bitarray]: https://lfd.uci.edu/~gohlke/pythonlibs/#bitarray
+[bitarray]: https://www.lfd.uci.edu/~gohlke/pythonlibs/#bitarray
 [zadig]: https://zadig.akeo.ie/
