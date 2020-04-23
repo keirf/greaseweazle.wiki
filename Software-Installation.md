@@ -12,8 +12,8 @@ your host PC.
 
 These instructions apply to Ubuntu:
 ```
- # sudo apt install python3
- # pip3 install --user crcmod pyserial
+ # sudo apt install gcc python3
+ # pip3 install --user crcmod pyserial bitarray
 ```
 
 Ubuntu runs a daemon called ModemManager which will attempt to connect
@@ -41,6 +41,18 @@ Download and run the Python v3 installer. Be sure to tick the box to add
 Python to your PATH. Then, in a Command Shell:
 ```
  # pip3 install crcmod pyserial
+ # pip3 install bitarray
+```
+
+Note that `bitarray` requires the Microsoft C compiler (part of the
+Visual Studio suite, and free to use). If you do not want to install
+Visual Studio, you can instead download a pre-built version of the
+package [here][bitarray]. Be sure to download the correct version (eg.
+`cp38` is for Python 3.8, and you probably want the `win32` version
+even on 64-bit Windows). Then install by directly referencing the
+downloaded binary wheel distribution. For example:
+```
+ # pip3 install Downloads\bitarray-1.2.1-cp38-cp38-win32.whl`
 ```
 
 Greaseweazle uses Microsoft's **usbser.sys** device driver. The steps
@@ -71,8 +83,11 @@ From now on Greaseweazle will automatically appear as a **COM** device
 
 Download and run the Python v3 installer. Then, in a Terminal:
 ```
- # pip3 install --user crcmod pyserial
+ # pip3 install --user crcmod pyserial bitarray
 ```
+
+Note that `bitarray` requires Xcode to be installed, as it is built
+from source. You can find Xcode in the App Store.
 
 When you connect Greaseweazle it will automatically appear as a
 **/dev/cu.usbmodem** device.  To run the Greaseweazle program and
@@ -81,4 +96,5 @@ dump a disk:
  # python3 Greaseweazle/gw.py read mydisk.scp
 ```
 
+[bitarray]: https://lfd.uci.edu/~gohlke/pythonlibs/#bitarray
 [zadig]: https://zadig.akeo.ie/
