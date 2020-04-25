@@ -3,11 +3,13 @@ Instructions here apply to Windows. See
 [Software Installation](Software-Installation) for how to run the control
 program on Mac and Linux.
 
-Greaseweazle reads and writes SCP image files. These can be used or
+Greaseweazle reads and writes SCP and HFE image files. These can be used or
 analysed in several ways:
 - WinUAE, FS-UAE (Universal Amiga Emulator): Directly support SCP files
 - [Disk-Utilities][du]: A command-line analyser and transcoder
 - [HxC Software][hs]: A GUI visualiser, analyser and transcoder
+
+Additionally, Greaseweazle supports writing IPF image files.
 
 ## Reading a Disk
 
@@ -23,10 +25,8 @@ To read a 40-cylinder single-sided disk:
 
 ## Writing a Disk
 
-As above but change the command `read` to `write`. In addition, if writing
-an SCP image, you probably want to use the option `--adjust-speed` which
-adjusts track timings to fit the exact motor speed of the drive you
-are writing to.
+As above but change the command `read` to `write`. SCP, HFE and IPF image
+files are supported.
 
 [du]: https://github.com/keirf/Disk-Utilities/blob/master/README.md
 [hs]: https://hxc2001.com/download/floppy_drive_emulator/HxCFloppyEmulator_soft.zip
