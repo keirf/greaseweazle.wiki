@@ -9,7 +9,8 @@ analysed in several ways:
 - [Disk-Utilities][du]: A command-line analyser and transcoder
 - [HxC Software][hs]: A GUI visualiser, analyser and transcoder
 
-Additionally, Greaseweazle supports writing IPF image files.
+Additionally, Greaseweazle supports writing IPF image files to disk (it
+is not currently possible to create an IPF).
 
 ## Reading a Disk
 

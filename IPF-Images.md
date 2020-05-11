@@ -1,9 +1,12 @@
 
-Greaseweazle optionally supports IPF image files via the CAPS/SPS
+Greaseweazle optionally supports reading IPF image files via the CAPS/SPS
 library, which must be installed in your Greaseweazle folder, or in a
 standard system location.
 
 The library should be downloaded from the [SPS website][sps].
+
+Please note that the library supports *read-only* access to IPF images: it
+is not possible to create new IPF image files.
 
 ## Linux
 
