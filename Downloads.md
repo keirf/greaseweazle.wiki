@@ -1,20 +1,21 @@
 ## Latest Release
 
-- **v0.15**: [(Download)][v0.15-zip] [(Notes)][v0.15-notes]
+- **v0.16**: [(Download)][v0.16-zip] [(Notes)][v0.16-notes]
 
 **New Users:**
-1. [**Download**][v0.15-zip] the ZIP file
+1. [**Download**][v0.16-zip] the ZIP file
 2. [**Assemble**](Hardware-Assembly) your Greaseweazle
 3. [**Program**](Firmware-Programming) the Greaseweazle firmware
 4. [**Connect**](Hardware-Connection) to your floppy drive and host PC
 5. [**Install**](Software-Installation) the software
 
 **Existing Users:**
-1. [**Download**][v0.15-zip] the ZIP file
+1. [**Download**][v0.16-zip] the ZIP file
 2. [**Update**](Firmware-Update) your existing Greaseweazle installation
 
 ## Selected Old Releases
 
+- **v0.15**: [(Download)][v0.15-zip] [(Notes)][v0.15-notes]
 - **v0.14**: [(Download)][v0.14-zip] [(Notes)][v0.14-notes]
 - **v0.13**: [(Download)][v0.13-zip] [(Notes)][v0.13-notes]
 - **v0.12**: [(Download)][v0.12-zip] [(Notes)][v0.12-notes]
@@ -27,6 +28,9 @@
 - **v0.5**: [(Download)][v0.5-zip] [(Notes)][v0.5-notes]
 - **v0.4**: [(Download)][v0.4-zip] [(Notes)][v0.4-notes]
 - **v0.3**: [(Download)][v0.3-zip] [(Notes)][v0.3-notes]
+
+[v0.16-zip]: https://github.com/keirf/Greaseweazle/releases/download/v0.16/Greaseweazle-v0.16.zip
+[v0.16-notes]: https://github.com/keirf/Greaseweazle/releases/tag/v0.16
 
 [v0.15-zip]: https://github.com/keirf/Greaseweazle/releases/download/v0.15/Greaseweazle-v0.15.zip
 [v0.15-notes]: https://github.com/keirf/Greaseweazle/releases/tag/v0.15
