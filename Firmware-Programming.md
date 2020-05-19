@@ -86,8 +86,8 @@ Windows software, on the
 **Linux:** The firmware HEX image can now be programmed with the
 stm32flash command-line utility:
 ```
- # unzip Greaseweazle-v0.3.zip
- # sudo stm32flash -b 115200 -vw Greaseweazle-v0.7/Greaseweazle-F1-v0.7.hex /dev/ttyUSB0
+unzip Greaseweazle-v0.3.zip
+sudo stm32flash -b 115200 -vw Greaseweazle-v0.7/Greaseweazle-F1-v0.7.hex /dev/ttyUSB0
 ```
 
 ### STM32F730
@@ -107,11 +107,11 @@ automatically when powered on.
 It is therefore necessary to use WSL (Windows Subsystem for Linux) to clone
 and build the latest version of stm32flash. From within Ubuntu bash:
 ```
- # apt install gcc make git
- # git clone https://github.com/stm32duino/stm32flash
- # cd stm32flash
- # make
- # sudo ./stm32flash -vw ../Greaseweazle-v0.7/Greaseweazle-F7-v0.7.hex /dev/ttyS3
+apt install gcc make git
+git clone https://github.com/stm32duino/stm32flash
+cd stm32flash
+make
+sudo ./stm32flash -vw ../Greaseweazle-v0.7/Greaseweazle-F7-v0.7.hex /dev/ttyS3
 ```
 
 Note that the correct **ttyS** number depends on the Windows COM port of your
@@ -120,14 +120,14 @@ serial adapter. ttyS3 corresponds to COM3, for example.
 **Linux:** The firmware HEX image can be programmed with the
 stm32flash command-line utility:
 ```
- # unzip Greaseweazle-v0.7.zip
- # sudo stm32flash -b 115200 -vw Greaseweazle-v0.7/Greaseweazle-F7-v0.7.hex /dev/ttyUSB0
+unzip Greaseweazle-v0.7.zip
+sudo stm32flash -b 115200 -vw Greaseweazle-v0.7/Greaseweazle-F7-v0.7.hex /dev/ttyUSB0
 ```
 
 Note that the distro-packaged stm32flash version may not support STM32F730.
 In this case you must build stm32flash from source:
 ```
- # git clone https://github.com/stm32duino/stm32flash
- # cd stm32flash
- # make
+git clone https://github.com/stm32duino/stm32flash
+cd stm32flash
+make
 ```

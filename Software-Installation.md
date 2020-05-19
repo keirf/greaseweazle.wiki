@@ -34,14 +34,14 @@ for Windows 7 & 8, but you must download an older version of Zadig
 From now on Greaseweazle will automatically appear as a **COM** device
 (typically **COM3**). To run the Greaseweazle program and dump a disk:
 ```
- # Greaseweazle\gw read mydisk.scp
+Greaseweazle\gw read mydisk.scp
 ```
 
 ## Mac OS
 
 Download and run the Python v3 installer. Then, in a Terminal:
 ```
- # python3 -m pip install --user crcmod pyserial bitarray
+python3 -m pip install --user crcmod pyserial bitarray
 ```
 
 Note that `bitarray` requires Xcode to be installed, as it is built
@@ -51,7 +51,7 @@ When you connect Greaseweazle it will automatically appear as a
 **/dev/cu.usbmodem** device.  To run the Greaseweazle program and
 dump a disk:
 ```
- # python3 Greaseweazle/gw.py read mydisk.scp
+python3 Greaseweazle/gw.py read mydisk.scp
 ```
 
 ## Linux
@@ -59,8 +59,8 @@ dump a disk:
 The Greaseweazle control program requires Python v3 to be installed on
 your host PC. These instructions apply to Ubuntu:
 ```
- # sudo apt install gcc python3
- # python3 -m pip install --user crcmod pyserial bitarray
+sudo apt install gcc python3
+python3 -m pip install --user crcmod pyserial bitarray
 ```
 
 Ubuntu runs a daemon called ModemManager which will attempt to connect
@@ -68,15 +68,15 @@ to Greaseweazle and probe it with modem commands. To avoid this,
 and to make the Greaseweazle device accessible as a normal user, you need
 to add some udev rules:
 ```
- # sudo cp Greaseweazle/scripts/49-greaseweazle.rules /etc/udev/rules.d/.
- # sudo udevadm control --reload-rules && udevadm trigger
+sudo cp Greaseweazle/scripts/49-greaseweazle.rules /etc/udev/rules.d/.
+sudo udevadm control --reload-rules && udevadm trigger
 ```
 
 When you connect Greaseweazle it will automatically appear as a
 **/dev/ttyACM** device (typically **/dev/ttyACM0**). To run the
 Greaseweazle program and dump a disk:
 ```
- # python3 Greaseweazle/gw.py read mydisk.scp
+python3 Greaseweazle/gw.py read mydisk.scp
 ```
 
 If you install the Ubuntu udev rules, Greaseweazle should also appear

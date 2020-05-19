@@ -17,7 +17,7 @@ When you connect Greaseweazle it will now run its built-in
 **Update Bootloader**. You can update the firmware to the latest
 version from the host PC:
 ```
- # gw update
+gw update
 ```
 
 On report of successful update you should disconnect Greaseweazle
@@ -30,7 +30,7 @@ and then remove the Programming Jumper (**DCLK**-**GND**).
 Firmware update requires no hardware jumper. Simply run the update command
 on your host PC, for example:
 ```
- # gw update
+gw update
 ```
 
 In the unlikely event that your Greaseweazle F7 is not recognised by your

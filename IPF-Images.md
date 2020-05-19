@@ -38,8 +38,8 @@ The file `libcapsimage.so.4.2` must be placed in the Greaseweazle folder, or
 in a standard system-wide location. To install system-wide, for example
 (as root):
 ```
- # cp libcapsimage.so.4.2 /usr/lib
- # ldconfig
+cp libcapsimage.so.4.2 /usr/lib
+ldconfig
 ```
 
 [sps]: http://softpres.org/download
