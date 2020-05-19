@@ -16,12 +16,12 @@ is not currently possible to create an IPF).
 
 Default 80-cylinder disk:
 ```
- # python gw.py read mydisk.scp
+ # gw read mydisk.scp
 ```
 
 To read a 40-cylinder single-sided disk:
 ```
- # python gw.py read --ecyl=39 --single-sided mydisk.scp
+ # gw read --ecyl=39 --single-sided mydisk.scp
 ```
 
 ## Writing a Disk
