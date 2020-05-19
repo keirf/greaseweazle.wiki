@@ -16,7 +16,7 @@ be downloaded from Sourceforge and built locally.
 To install the prerequisites on Ubuntu:
 ```
  # sudo apt install git gcc-arm-none-eabi python3-pip srecord stm32flash zip
- # pip3 install --user crcmod pyserial
+ # python3 -m pip install --user crcmod pyserial
 ```
 
 To build the Greaseweazle firmware, producing a distribution folder and zip

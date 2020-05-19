@@ -2,58 +2,16 @@
 First [download](Downloads) Greaseweazle. These instructions assume
 the download has been unzipped to the **Greaseweazle** folder.
 
-The Greaseweazle control program requires Python v3 to be installed on
-your host PC.
-- [Linux](#linux)
+Further steps depend on your host OS:
 - [Windows](#windows)
 - [Mac OS](#mac-os)
-
-## Linux
-
-These instructions apply to Ubuntu:
-```
- # sudo apt install gcc python3
- # pip3 install --user crcmod pyserial bitarray
-```
-
-Ubuntu runs a daemon called ModemManager which will attempt to connect
-to Greaseweazle and probe it with modem commands. To avoid this,
-and to make the Greaseweazle device accessible as a normal user, you need
-to add some udev rules:
-```
- # sudo cp Greaseweazle/scripts/49-greaseweazle.rules /etc/udev/rules.d/.
- # sudo udevadm control --reload-rules && udevadm trigger
-```
-
-When you connect Greaseweazle it will automatically appear as a
-**/dev/ttyACM** device (typically **/dev/ttyACM0**). To run the
-Greaseweazle program and dump a disk:
-```
- # python3 Greaseweazle/gw.py read mydisk.scp
-```
-
-If you install the Ubuntu udev rules, Greaseweazle should also appear
-as **/dev/greaseweazle** (this is a symlink to the correct ttyACM device).
+- [Linux](#linux)
 
 ## Windows
 
-Download and run the Python v3 installer. Be sure to tick the box to add
-Python to your PATH. Then, in a Command Shell:
-```
- # pip3 install crcmod pyserial
- # pip3 install bitarray
-```
-
-Note that `bitarray` requires the Microsoft C compiler (part of the
-Visual Studio suite, and free to use). If you do not want to install
-Visual Studio, you can instead [download][bitarray] a pre-built
-version of the package. Be sure to download the correct version (eg.
-`cp38` is for Python 3.8, and you probably want the `win32` version
-even on 64-bit Windows). Then install by directly referencing the
-downloaded file. For example:
-```
- # pip3 install Downloads\bitarray-1.2.1-cp38-cp38-win32.whl
-```
+Greaseweazle is packaged as a Windows executable, hence there are no
+extra application components to download or install (unless you wish
+to be able to read [IPF image files](IPF-Images)).
 
 Greaseweazle uses Microsoft's **usbser.sys** device driver. The steps
 to install the driver depend on your Windows OS version.
@@ -76,14 +34,14 @@ for Windows 7 & 8, but you must download an older version of Zadig
 From now on Greaseweazle will automatically appear as a **COM** device
 (typically **COM3**). To run the Greaseweazle program and dump a disk:
 ```
- # python Greaseweazle\gw.py read mydisk.scp
+ # Greaseweazle\gw read mydisk.scp
 ```
 
 ## Mac OS
 
 Download and run the Python v3 installer. Then, in a Terminal:
 ```
- # pip3 install --user crcmod pyserial bitarray
+ # python3 -m pip install --user crcmod pyserial bitarray
 ```
 
 Note that `bitarray` requires Xcode to be installed, as it is built
@@ -95,6 +53,34 @@ dump a disk:
 ```
  # python3 Greaseweazle/gw.py read mydisk.scp
 ```
+
+## Linux
+
+The Greaseweazle control program requires Python v3 to be installed on
+your host PC. These instructions apply to Ubuntu:
+```
+ # sudo apt install gcc python3
+ # python3 -m pip install --user crcmod pyserial bitarray
+```
+
+Ubuntu runs a daemon called ModemManager which will attempt to connect
+to Greaseweazle and probe it with modem commands. To avoid this,
+and to make the Greaseweazle device accessible as a normal user, you need
+to add some udev rules:
+```
+ # sudo cp Greaseweazle/scripts/49-greaseweazle.rules /etc/udev/rules.d/.
+ # sudo udevadm control --reload-rules && udevadm trigger
+```
+
+When you connect Greaseweazle it will automatically appear as a
+**/dev/ttyACM** device (typically **/dev/ttyACM0**). To run the
+Greaseweazle program and dump a disk:
+```
+ # python3 Greaseweazle/gw.py read mydisk.scp
+```
+
+If you install the Ubuntu udev rules, Greaseweazle should also appear
+as **/dev/greaseweazle** (this is a symlink to the correct ttyACM device).
 
 [bitarray]: https://www.lfd.uci.edu/~gohlke/pythonlibs/#bitarray
 [zadig]: https://zadig.akeo.ie/
