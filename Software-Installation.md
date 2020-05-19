@@ -51,7 +51,7 @@ When you connect Greaseweazle it will automatically appear as a
 **/dev/cu.usbmodem** device.  To run the Greaseweazle program and
 dump a disk:
 ```
-python3 Greaseweazle/gw.py read mydisk.scp
+Greaseweazle/gw read mydisk.scp
 ```
 
 ## Linux
@@ -76,7 +76,7 @@ When you connect Greaseweazle it will automatically appear as a
 **/dev/ttyACM** device (typically **/dev/ttyACM0**). To run the
 Greaseweazle program and dump a disk:
 ```
-python3 Greaseweazle/gw.py read mydisk.scp
+Greaseweazle/gw read mydisk.scp
 ```
 
 If you install the Ubuntu udev rules, Greaseweazle should also appear
