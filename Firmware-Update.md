@@ -1,9 +1,11 @@
-In general it is a very good idea to use matching versions of the
-Greaseweazle device firmware and host-side control tools. Fortunately
-it is very easy to update the firmware when you download a new version
-of Greaseweazle.
-Specific steps depend on your Greaseweazle model: [**F1**](#f1)
+The Greaseweazle host tools require the matching firmware version
+to be programmed into the Greaseweazle device. Thus you must update
+the main firmware every time you upgrade your host tools.
+Specific steps to do this depend on your Greaseweazle model: [**F1**](#f1)
 or [**F7**](#f7).
+
+It is also possible, but not generally recommended, to
+[update the bootloader](#bootloader).
 
 ## F1
 
@@ -41,3 +43,21 @@ Greaseweazle into update mode:
 - Connect to USB
 - Run the update command
 - Disconnect USB and remove the jumper
+
+## Bootloader
+
+**WARNING: An error while updating the bootloader firmware can
+brick your device, and require full manual
+[Firmware Reprogramming](Firmware-Programming)!!**
+
+Note that it is **NOT** usually necessary to update your bootloader.
+Unlike the main firmware it does not need to be version-matched to the
+host tools, and it does not sprout new features or bug fixes. If it ain't
+broke, don't fix it!
+
+With that said, the process is very similar to a normal update, except that
+it is done with the device in normal mode rather than update mode. Thus it
+is not necessary to jumper your F1 device.
+```
+gw update --bootloader
+```
