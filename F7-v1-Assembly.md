@@ -30,8 +30,8 @@ U2        | SOT25 | AP2112K-3 | 1
  | | | 
 ACT,PWR   | 0603 | LED | 2
 BOOT      | 2x1 | Pin Header | 1
-DEBUG | 5x1<sup>2</sup> | Pin Header | 2
-UART | 4x1 | Pin Header | 2
+DEBUG | 5x1<sup>2</sup> | Pin Header | 1
+UART | 4x1 | Pin Header | 1
 FLOPPY POWER | 4x1 | TE 171826-4 | 1
 FLOPPY DATA | 17x2 | Box Header | 1
 USB       | USB-B | | 1
@@ -49,8 +49,7 @@ equipment such as the following:
 - Plenty of flux
 - Tweezers
 
-Although not a step-by-step guide, I will note some caveats for this
-first revision of the PCB and the kits that I supply.
+Although not a step-by-step guide, I will note some caveats.
 
 1. The kit comes with the STM32 chip placed in a fold of antistatic
 material, taped to the PCB. Be warned, the chip will be loose when you
@@ -62,12 +61,12 @@ be oriented towards the right-hand side of the PCB (ie. under the R of
 PWR, and the T of ACT). You can find the manufacturer datasheet
 [here](https://docs.broadcom.com/docs/AV02-0551EN).
 
-4. [**Rev 1 PCB only**] The USB-B pin spacing is slightly too wide on
+3. [**Rev 1 PCB only**] The USB-B pin spacing is slightly too wide on
 the PCB. You will need to splay the four pins of the USB connector
 slightly to make them fit. Push the connector firmly down onto the PCB
 only when you are sure the pins are all correctly located.
 
-3. You may wish to remove pin 5 and/or pin 3 from the FLOPPY DATA header.
+4. You may wish to remove pin 5 and/or pin 3 from the FLOPPY DATA header.
 Some floppy-drive cables use one of these pins as an orientation key.
 
 ### STM32 Orientation
