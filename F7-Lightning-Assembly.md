@@ -46,6 +46,8 @@ U1, means that you will need some soldering proficiency, and
 equipment such as the following:
 - A workbench with decent lighting
 - Moderate magnification (eg. a magnifying bench light)
+- Good quality leaded (60/40) solder (eg. Stannol, Kester)
+  - **Avoid lead-free solder!**
 - Plenty of flux
 - Tweezers
 
