@@ -26,7 +26,7 @@ R3        | 0603 | 3k0   | 1
 R4,R8-R11 | 0603 | 1k0   | 5
 R5-R7     | CAY16 | 10k   | 3
  | | | 
-U1        | LQFP64 | STM32F730R8 | 1
+U1        | LQFP144 | STM32F730Z8 | 1
 U2        | SOT23-6L | USBLC6-2SC6 | 1
 U3-U4     | SOIC-14 | 74LS07 | 2
 U5        | SOT25 | AP2112K-3 | 1
