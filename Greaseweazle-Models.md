@@ -1,12 +1,59 @@
 
+- [Overview](#overview)
+- [Model Features](#model-features)
+- [Feature Descriptions](#feature-descriptions)
+- [Gallery](#gallery)
+
+## Overview
+
 There are two broad categories of Greaseweazle:
-
-**Greaseweazle F1**: Based on the STM32F103 MCU and the "Blue Pill"
+- **Greaseweazle F1**: Based on the STM32F103 MCU and the "Blue Pill"
 development board.
+- **Greaseweazle F7**: Based on the STM32F730 MCU and a fully custom PCB.
+This is available in a wide range of submodels: **v1**, **v2**, **Plus**,
+**Lightning**, **Lightning Plus**.
 
-![STM32 Blue Pill](assets/bluepill.jpg)
+## Model Features
 
-**Greaseweazle F7**: Based on the STM32F730 MCU and a fully custom PCB.
+**Feature** | F1   | F7 v1 | F7 v2 | F7 Plus | F7 Lightning | F7 Lightning Plus
+------------|------|-------|-------|---------|--------------|----------
+Jumperless Update |    | Yes | Yes | Yes | Yes | Yes
+Multiple Drives  |     | Yes | Yes | Yes | Yes | Yes
+Write-Protect Jumper | |     | Yes | Yes | Yes | Yes
+Buffered Outputs |     |     |     | Yes | Yes | Yes
+High-Speed USB   |     |     |     |     | Yes | Yes
+12v Power        |     |     |     | Yes |     | Yes
+User Outputs | 1 | 1 | 3 | 2 | 3 | 3
 
-![STM32F730 Board](assets/f7_rev1/00_board.jpg)
+## Feature Descriptions
 
+**Multiple Drives:** Allows simultaneous connection
+to two PC, or three Shugart, drives on a single ribbon cable. Useful for
+cased installations.
+
+**Write-Protect Jumper:** Physically disables write capability, making it
+impossible to accidentally overwrite disks during preservation.
+
+**Buffered Outputs:** Higher (40mA) output drive capability, needed for
+older floppy drives with strong input pull-ups (resistance <1kOhm).
+
+**High-Speed USB:** 480Mbps bus transfer rate, compared with 12Mbps on
+Full-Speed models. Provides greater bandwidth headroom and future
+expandability. Also needed for Extra-High Density disks.
+
+**12v Power:** Allows board and drive to be powered from a single 12v
+power brick. These models are the only ones to directly support drives
+requiring a 12v supply.
+
+**User Outputs:** User-configurable outputs. Useful for non-standard
+control signals such as *reduced write current* (8" drives).
+
+## Gallery
+
+Model | Picture
+------|--------
+F1 | ![F1](assets/gallery/f1.jpg)
+F7 v1 | ![F7 v1](assets/gallery/f7_v1.jpg)
+F7 v2 | ![F7 v2](assets/gallery/f7_v2.jpg)
+F7 Plus | ![F7 Plus](assets/gallery/f7_plus.jpg)
+F7 Lightning | ![F7 Lightning](assets/gallery/f7_lightning.jpg)
