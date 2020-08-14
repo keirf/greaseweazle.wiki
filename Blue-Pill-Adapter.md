@@ -93,10 +93,13 @@ seated. It is very hard to adjust after all pins are soldered!
 
 Now solder the pair of 20-pin header strips to the Blue Pill, making
 sure they are straight, and solder the Blue Pill to the reverse side
-of the adapter board. Be careful not to press the Blue Pill flush with
+of the adapter board. Please note:
+* The Blue Pill is a tight fit to the adapter: Make
+sure the pins are lined up, and expect to press firmly.
+* Be careful not to press the Blue Pill fully flush with
 the adapter as you will risk shorting the backsides of the two boards
-against each other: Instead leave a small clearance of 1-2mm. Also be
-sure to install your Blue Pill the right way round: The USB end is
+against each other: Instead leave a small clearance of 1-2mm.
+* Be sure to install your Blue Pill the right way round: The USB end is
 marked on the adapter.
 
 ![Final result](assets/adapter_rev1/08_final.jpg)
