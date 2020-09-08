@@ -11,19 +11,19 @@ There are two broad categories of Greaseweazle:
 development board.
 - **Greaseweazle F7**: Based on the STM32F730 MCU and a fully custom PCB.
 This is available in a range of models: **v1**, **v2**, **Plus**,
-and **Lightning**.
+**Lightning**, and **Lightning Plus**.
 
 ## Model Features
 
-**Feature** | F1   | F7 v1 | F7 v2 | F7 Plus | F7 Lightning 
-------------|------|-------|-------|---------|--------------
-Jumperless Update |    | Yes | Yes | Yes | Yes
-Multiple Drives  |     | Yes | Yes | Yes | Yes
-Write-Protect Jumper | |     | Yes | Yes | Yes
-Buffered Outputs |     |     |     | Yes | Yes
-High-Speed USB   |     |     |     |     | Yes
-12v Power        |     |     |     | Yes |    
-User Outputs | 1 | 1 | 3 | 2 | 3
+**Feature** | F1   | F7 v1 | F7 v2 | F7 Plus | F7 Lightning | F7 Lightning Plus
+------------|------|-------|-------|---------|--------------|------------------
+Jumperless Update |    | Yes | Yes | Yes | Yes | Yes
+Multiple Drives  |     | Yes | Yes | Yes | Yes | Yes
+Write-Protect Jumper | |     | Yes | Yes | Yes | Yes
+Buffered Outputs |     |     |     | Yes | Yes | Yes
+High-Speed USB   |     |     |     |     | Yes | Yes
+12v Power        |     |     |     | Yes |     | Yes
+User Outputs | 1 | 1 | 3 | 2 | 3 | 3
 
 ## Feature Descriptions
 
@@ -57,3 +57,4 @@ F7 v1 | ![F7 v1](assets/gallery/f7_v1.jpg)
 F7 v2 | ![F7 v2](assets/gallery/f7_v2.jpg)
 F7 Plus | ![F7 Plus](assets/gallery/f7_plus.jpg)
 F7 Lightning | ![F7 Lightning](assets/gallery/f7_lightning.jpg)
+F7 Lightning Plus | ![F7 Lightning Plus](assets/gallery/f7_lightning_plus.jpg)
