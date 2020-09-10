@@ -10,8 +10,7 @@ Further steps depend on your host OS:
 ## Windows
 
 Greaseweazle is packaged as a Windows executable, hence there are no
-extra application components to download or install (unless you wish
-to be able to read [IPF image files](IPF-Images)).
+extra application components to download or install.
 
 Greaseweazle uses Microsoft's **usbser.sys** device driver. The steps
 to install the driver depend on your Windows OS version.

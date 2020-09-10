@@ -3,17 +3,16 @@ Greaseweazle optionally supports reading IPF image files via the CAPS/SPS
 library, which must be installed in your Greaseweazle folder, or in a
 standard system location.
 
-The library should be downloaded from the [SPS website][sps].
+On Windows the CAPS/SPS library is installed automatically alongside the
+Greaseweazle executable. On other platforms the
+library should be downloaded from the [SPS website][sps].
 
 Please note that the library supports *read-only* access to IPF images: it
 is not possible to create new IPF image files.
 
 ## Windows
 
-Download version 4.2 for 32-bit Windows ([ipflib42_w32.zip][sps-w32]).
-
-Copy `CAPSImg.dll` to the Greaseweazle folder, or to
-`SYS:\Windows\system32`.
+Installed automatically. No further steps required.
 
 ## Mac OS
 
