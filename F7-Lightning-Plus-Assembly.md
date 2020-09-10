@@ -33,7 +33,7 @@ U3        | SOT23-6L | USBLC6-2SC6 | 1
 U4-U5     | SOIC-14 | 74LS07 | 2
 U6        | SOT25 | AP2112K-3.3TRG1 | 1
  | | |
-D1 | SMAF | SS22F | 1
+D1 | SMAF | SS22F, SS26F | 1
 L1 | 5mmx5mm | 4.7uH 2A | 1
 12V | PRT-00119 | PRT-00119 | 1
 ACT,PWR   | 0603 | LED | 2
@@ -44,6 +44,7 @@ FLOPPY POWER | 4x1 | TE 171826-4 | 1
 FLOPPY DATA | 17x2 | Box Header | 1
 USB       | USB-B | | 1
 XO1       | 4-SMD | ECS-3225MV-160 | 1
+1. C5 must be rated 16V or higher
 
 ## Assembly Guidance
 
@@ -71,6 +72,9 @@ Some floppy-drive cables use one of these pins as an orientation key.
 
 4. The 10k resistor arrays are tight on their pads. Be careful
 that they are correctly aligned.
+
+5. Jumpers are required at WRITE_INHIBIT (to enable writes) and at
+PWR_SELECT to select power from USB or external 12V supply.
 
 ## IC Orientations
 
