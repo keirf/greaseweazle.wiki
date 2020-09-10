@@ -1,6 +1,6 @@
-**[Greaseweazle F7 only]**
+**[Greaseweazle F7 models only]**
 
-Greaseweazle F7 supports Shugart and IBM/PC multi-drive setups.
+Greaseweazle F7 models support Shugart and IBM/PC multi-drive setups.
 
 The **read** and **write** commands both accept option `--drive N`
 where **N** is one of **A**, **B**, **0**, **1**, or **2**. Note that **N**
