@@ -9,7 +9,7 @@
 - [Firmware Programming](Firmware-Programming)
 
 ## User Installation
-- [Hardware Connection](Hardware-Connection)
+- [Hardware Setup](Hardware-Setup)
 - [Software Installation](Software-Installation)
 - [IPF Images](IPF-Images)
 

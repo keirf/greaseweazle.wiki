@@ -8,7 +8,7 @@
 1. **Download** the correct ZIP file for your OS
 2. [**Assemble**](Hardware-Assembly) your Greaseweazle
 3. [**Program**](Firmware-Programming) the Greaseweazle firmware
-4. [**Connect**](Hardware-Connection) to your floppy drive and host PC
+4. [**Set up**](Hardware-Setup) your hardware
 5. [**Install**](Software-Installation) the software
 
 **Existing Users:**

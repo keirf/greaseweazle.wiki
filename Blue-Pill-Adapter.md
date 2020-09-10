@@ -1,6 +1,6 @@
 
 **NOTE: If you received a pre-assembled adapter then
-you can skip straight to [Hardware Connection](Hardware-Connection).**
+you can skip straight to [Hardware Setup](Hardware-Setup).**
 
 **NOTE: If you received a pre-programmed kit then
 you can skip straight to [Through-Hole Assembly](#through-hole-assembly).**

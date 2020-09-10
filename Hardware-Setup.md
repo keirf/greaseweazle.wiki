@@ -27,7 +27,8 @@ it only really matters that it takes the correct size physical media.
 3.5-inch drives typically require only 5v power and can be supplied
 directly from the power header on the Greaseweazle board. Older
 5.25- and 3-inch drives typically are more power hungry and require 12v
-power too: These you must connect to a separate power source.
+power too: These you must connect to a separate power source, or use a
+Greaseweazle Plus which accepts an external 12v supply.
 
 ![Floppy Connection](assets/adapter_rev1/06_floppy_connected.jpg)
 
