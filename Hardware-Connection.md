@@ -1,4 +1,20 @@
 
+## Greaseweazle Jumper Configuration
+
+Some of the more complex Greaseweazle boards have jumpers which can
+configure certain actions:
+
+**WRITE INHIBIT:** Install this jumper to *enable* writes. You can
+remove this jumper when preserving disks, to avoid any possibility
+of accidental writes.
+
+**PWR SELECT:** On the Lightning Plus a jumper is used to determine
+whether the board and floppy-power connector are powered from USB or
+from external 12V supply.
+
+Please see the [F7 Plus wiki](https://github.com/aerobaticant/Greaseweazle-F7-Plus/wiki)
+for instructions on configuring the F7 Plus.
+
 ## Floppy Drive
 
 You can connect Greaseweazle to any floppy drive implementing a Shugart
