@@ -15,3 +15,4 @@ aid in identifying yours if you are unsure.
 - [**F7 v1**](F7-v1-Assembly)
 - [**F7 v2**](F7-v2-Assembly)
 - [**F7 Lightning**](F7-Lightning-Assembly)
+- [**F7 Lightning Plus**](F7-Lightning-Plus-Assembly)
