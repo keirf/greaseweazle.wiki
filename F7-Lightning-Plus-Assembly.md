@@ -24,7 +24,8 @@ C6   | 0603 | 10nF  | 1
 R1        | 0603 | 49.9k | 1
 R2        | 0603 | 9.53k | 1
 R3,R9-R11,R14 | 0603 | 1k0   | 5
-R4-R6,R13,R15 | 0603 | 3k0   | 5
+R4 | 0603 | 470R | 1
+R5-R6,R13,R15 | 0603 | 3k0   | 4
 R7-R8,R12     | CAY16 | 10k   | 3
  | | | 
 U1        | LQFP144 | STM32F730Z8 | 1
@@ -36,7 +37,8 @@ U6        | SOT25 | AP2112K-3.3TRG1 | 1
 D1 | SMAF | SS22F, SS26F | 1
 L1 | 5mmx5mm | 4.7uH 2A | 1
 12V | PRT-00119 | PRT-00119 | 1
-ACT,PWR   | 0603 | LED | 2
+ACT   | 0603 | G-Y LED | 1
+PWR   | 0603 | Red LED | 1
 DEBUG | 7x1 | Pin Header | 1
 RESET, WRITE_INHIBIT | 2x1 | Pin Header | 2
 PWR_SLCT | 3x1 | Pin Header | 1
