@@ -12,10 +12,12 @@ with a *Track 0 not found* error, you may have:
 - A Shugart drive, strapped for DS0 (pin 10): Connect with straight ribbon and use `--drive 0`
 - A PC drive being used with a straight cable: Use `--drive b`
 
-<img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/Greaseweazle/assets/ibmpc_sel.jpg">
-<img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/Greaseweazle/assets/shugart_sel.jpg">
+**Note:** Greaseweazle F1 does not support multiple drives and any specified non-default
+drive letter will be ignored.
 
 ### A,B: IBM/PC
+
+<img align="right" src="https://raw.githubusercontent.com/wiki/keirf/Greaseweazle/assets/ibmpc_ribbon.jpg">
 
 In IBM/PC mode the Greaseweazle header acts the same as on a PC
 motherboard: Two drives may be connected, each with an independent motor-enable
@@ -24,9 +26,8 @@ and a cable twist is used to differentiate between drives **A** and **B**:
 - **A**: Drive connected via a cable with twist on pins 10-16
 - **B**: Drive connected via a straight ribbon cable
 
-A two-drive cable will have connector(s) before and after a twist:
-
-![IBM/PC Cable](assets/ibmpc_ribbon.jpg)
+A two-drive cable will have connector(s) before and after a twist,
+as shown.
 
 ### 0,1,2: Shugart
 
@@ -35,7 +36,10 @@ pins 10, 12 and 14 respectively. All drives share a common motor-select
 signal on pin 16. Drives are addressed by drive identifiers **0**, **1**,
 and **2**.
 
-### F1 (Blue Pill) Limitations
+### Summary
 
-Greaseweazle F1 does not support multiple drives and any specified non-default
-drive letter will be ignored.
+The diagrams below summarise the use of pins 10-16 on the respective buses.
+Click for full-size.
+
+<a href="https://raw.githubusercontent.com/wiki/keirf/Greaseweazle/assets/ibmpc_sel.jpg"><img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/Greaseweazle/assets/ibmpc_sel.jpg"></a>
+<a href="https://raw.githubusercontent.com/wiki/keirf/Greaseweazle/assets/shugart_sel.jpg"><img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/Greaseweazle/assets/shugart_sel.jpg"></a>
