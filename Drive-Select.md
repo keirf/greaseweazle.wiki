@@ -12,6 +12,9 @@ with a *Track 0 not found* error, you may have:
 - A Shugart drive, strapped for DS0 (pin 10): Connect with straight ribbon and use `--drive 0`
 - A PC drive being used with a straight cable: Use `--drive b`
 
+<img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/Greaseweazle/assets/ibmpc_sel.jpg">
+<img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/Greaseweazle/assets/shugart_sel.jpg">
+
 ### A,B: IBM/PC
 
 In IBM/PC mode the Greaseweazle header acts the same as on a PC
