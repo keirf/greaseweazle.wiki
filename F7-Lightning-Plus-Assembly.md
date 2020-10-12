@@ -78,9 +78,14 @@ that they are correctly aligned.
 5. Jumpers are required at WRITE_INHIBIT (to enable writes) and at
 PWR_SELECT to select power from USB or external 12V supply.
 
-## IC Orientations
+#### Assembly Video
 
-See pictures below for guidance on some IC orientations.
+With thanks to [Martijn Wieland](https://www.tsb.space/).
+
+[![Lightning Plus assembly video](http://img.youtube.com/vi/bOUBt1eJvGM/0.jpg)](http://www.youtube.com/watch?v=bOUBt1eJvGM "Lightning Plus assembly video")
+
+
+#### IC Orientations
 
 <img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/Greaseweazle/assets/f7_lightning_plus/WIN_20200910_11_37_35_Pro.jpg">
 <img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/Greaseweazle/assets/f7_lightning_plus/WIN_20200910_11_37_59_Pro.jpg">
