@@ -14,7 +14,7 @@ is not possible to create new IPF image files.
 
 Installed automatically. No further steps required.
 
-## Mac OS
+## macOS
 
 Download version 4.2 for Mac OS X
 ([ipflib42_macosx-universal.dmg.zip][sps-mac]).

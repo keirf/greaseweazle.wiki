@@ -4,7 +4,7 @@ the download has been unzipped to the **Greaseweazle** folder.
 
 Further steps depend on your host OS:
 - [Windows](#windows)
-- [Mac OS](#mac-os)
+- [macOS](#macos)
 - [Linux](#linux)
 
 ## Windows
@@ -36,7 +36,7 @@ From now on Greaseweazle will automatically appear as a **COM** device
 Greaseweazle\gw read mydisk.scp
 ```
 
-## Mac OS
+## macOS
 
 Download and run the Python v3 installer. Then, in a Terminal:
 ```
@@ -45,6 +45,10 @@ python3 -m pip install --user crcmod pyserial bitarray
 
 Note that `bitarray` requires Xcode to be installed, as it is built
 from source. You can find Xcode in the App Store.
+
+**Big Sur (macOS v11.0):** The latest macOS release breaks pyserial.
+This has been fixed in the pre-release package, which can be installed
+as follows: `python3 -m pip install --user --force pyserial --pre`
 
 When you connect Greaseweazle it will automatically appear as a
 **/dev/cu.usbmodem** device.  To run the Greaseweazle program and
