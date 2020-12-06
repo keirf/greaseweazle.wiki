@@ -2,21 +2,13 @@ This project is cross-compiled on an x86 Ubuntu Linux system. However
 other similar Linux-base systems (or a Linux virtual environment on
 another OS) can likely be made to work quite easily.
 
-The Ubuntu package prerequisites include:
-- git
-- gcc-arm-none-eabi
-- python3-pip
-- srecord
-- stm32flash
-- zip
+The following instructions apply specifically to **Ubuntu 20.04**. You can
+see them applied in practice in Gresaeweazle's [CI workflow file][ci].
 
-If the stm32flash package is unavailable on your system then it must
-be downloaded from Sourceforge and built locally.
-
-To install the prerequisites on Ubuntu:
+To install the prerequisites:
 ```
 sudo apt install git gcc-arm-none-eabi python3-pip srecord stm32flash zip
-python3 -m pip install --user crcmod pyserial
+python3 -m pip install --user bitarray crcmod pyserial
 ```
 
 To build the Greaseweazle firmware, producing a distribution folder and zip
@@ -48,3 +40,5 @@ Flash an attached Greaseweazle via ST-Link and OpenOCD:
 ```
 make stm32=f7 debug=y ocd
 ```
+
+[ci]: https://github.com/keirf/Greaseweazle/blob/master/.github/workflows/ci.yml
