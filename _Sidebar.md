@@ -14,8 +14,10 @@
 - [IPF Images](IPF-Images)
 
 ## Usage
+- [Getting Started](Getting-Started)
+- [Supported Image Types](Supported-Image-Types)
 - [Drive Select](Drive-Select)
-- [Read and Write](Read-Write)
+- [Specifying Tracks](Specifying-Tracks)
 - [Firmware Update](Firmware-Update)
 
 ## Support
