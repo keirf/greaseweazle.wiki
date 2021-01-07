@@ -46,9 +46,11 @@ python3 -m pip install --user crcmod pyserial bitarray
 Note that `bitarray` requires Xcode to be installed, as it is built
 from source. You can find Xcode in the App Store.
 
-**Big Sur (macOS v11.0):** The latest macOS release breaks pyserial.
-This has been fixed in the pre-release package, which can be installed
-as follows: `python3 -m pip install --user --force pyserial --pre`
+**Big Sur (macOS v11.0):** The latest macOS release breaks older
+versions of pyserial and you may need to upgrade:
+```
+python3 -m pip install --user --upgrade pyserial
+```
 
 When you connect Greaseweazle it will automatically appear as a
 **/dev/cu.usbmodem** device.  To run the Greaseweazle program and
@@ -66,9 +68,9 @@ sudo apt install gcc python3
 python3 -m pip install --user crcmod pyserial bitarray
 ```
 
-Ubuntu runs a daemon called ModemManager which will attempt to connect
-to Greaseweazle and probe it with modem commands. To avoid this,
-and to make the Greaseweazle device accessible as a normal user, you need
+
+To make the Greaseweazle device accessible as a normal user, and to
+avoid conflicts with ModemManager under Ubuntu Linux, you need
 to add some udev rules:
 ```
 sudo cp Greaseweazle/scripts/49-greaseweazle.rules /etc/udev/rules.d/.
