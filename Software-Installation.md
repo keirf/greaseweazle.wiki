@@ -38,13 +38,11 @@ Greaseweazle\gw read mydisk.scp
 
 ## macOS
 
-Download and run the Python v3 installer. Then, in a Terminal:
+Download and run the Python v3 installer. Download and unzip the
+Greaseweazle distribution. Then, in a Terminal:
 ```
-python3 -m pip install --user crcmod pyserial bitarray
+Greaseweazle/scripts/setup.sh
 ```
-
-Note that `bitarray` requires Xcode to be installed, as it is built
-from source. You can find Xcode in the App Store.
 
 **Big Sur (macOS v11.0):** The latest macOS release breaks older
 versions of pyserial and you may need to upgrade:
@@ -61,13 +59,17 @@ Greaseweazle/gw read mydisk.scp
 
 ## Linux
 
-The Greaseweazle control program requires Python v3 to be installed on
-your host PC. These instructions apply to Ubuntu:
+The Greaseweazle control program requires Python v3 to be installed.
+For example, on Ubuntu:
 ```
 sudo apt install gcc python3
-python3 -m pip install --user crcmod pyserial bitarray
 ```
 
+Now download and unzip the Greaseweazle distribution. Then execute the
+setup script:
+```
+Greaseweazle/scripts/setup.sh
+```
 
 To make the Greaseweazle device accessible as a normal user, and to
 avoid conflicts with ModemManager under Ubuntu Linux, you need
