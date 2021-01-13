@@ -10,20 +10,20 @@ There are two broad categories of Greaseweazle:
 - **Greaseweazle F1**: Based on the STM32F103 MCU and the "Blue Pill"
 development board.
 - **Greaseweazle F7**: Based on the STM32F730 MCU and a fully custom PCB.
-This is available in a range of models: **v1**, **v2**, **Plus**,
+This is available in a range of models: **v1**, **v2**, **Slim**, **Plus**,
 **Lightning**, and **Lightning Plus**.
 
 ## Model Features
 
-**Feature** | F1   | F7 v1 | F7 v2 | F7 Plus | F7 Lightning | F7 Lightning Plus
-------------|------|-------|-------|---------|--------------|------------------
-Jumperless Update |    | Yes | Yes | Yes | Yes | Yes
-Multiple Drives  |     | Yes | Yes | Yes | Yes | Yes
-Write-Protect Jumper | |     | Yes | Yes | Yes | Yes
-Buffered Outputs |     |     |     | Yes | Yes | Yes
-High-Speed USB   |     |     |     |     | Yes | Yes
-12v Power        |     |     |     | Yes |     | Yes
-User Outputs | 1 | 1 | 3 | 2 | 3 | 3
+**Feature** | F1   | F7 v1 | F7 v2 | F7 Slim | F7 Plus | F7 Lightning | F7 Lightning Plus
+------------|------|-------|-------|---------|---------|--------------|-------------------
+Jumperless Update |    | Yes | Yes | Yes | Yes | Yes | Yes 
+Multiple Drives  |     | Yes | Yes |     | Yes | Yes | Yes     
+Write-Protect Jumper | |     | Yes | Yes | Yes | Yes | Yes 
+Buffered Outputs |     |     |     |     | Yes | Yes | Yes 
+High-Speed USB   |     |     |     |     |     | Yes | Yes 
+12v Power        |     |     |     |     | Yes |     | Yes 
+User Outputs | 1 | 1 | 3 | 0 | 2 | 3 | 3
 
 ## Feature Descriptions
 
@@ -58,3 +58,4 @@ F7 v2 | ![F7 v2](assets/gallery/f7_v2.jpg)
 F7 Plus | ![F7 Plus](assets/gallery/f7_plus.jpg)
 F7 Lightning | ![F7 Lightning](assets/gallery/f7_lightning.jpg)
 F7 Lightning Plus | ![F7 Lightning Plus](assets/gallery/f7_lightning_plus.jpg)
+F7 Slim | ![F7 Slim](assets/gallery/f7_slim.jpg)
