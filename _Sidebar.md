@@ -18,6 +18,7 @@
 - [Supported Image Types](Supported-Image-Types)
 - [Drive Select](Drive-Select)
 - [Specifying Tracks](Specifying-Tracks)
+- [Write Precompensation](Write-Precompensation)
 - [Firmware Update](Firmware-Update)
 
 ## Support
