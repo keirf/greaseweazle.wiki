@@ -7,6 +7,14 @@ Further steps depend on your host OS:
 - [macOS](#macos)
 - [Linux](#linux)
 
+## GreaseweazleGUI
+
+A GUI wrapper is available for Greaseweazle [here][gui].
+
+There are two versions:
+- Native Windows application written in C#
+- Portable GUI written in Python/Kivy
+
 ## Windows
 
 Greaseweazle is packaged as a Windows executable, hence there are no
@@ -38,8 +46,8 @@ Greaseweazle\gw read mydisk.scp
 
 ## macOS
 
-Download and run the Python v3 installer. Download and unzip the
-Greaseweazle distribution. Then, in a Terminal:
+Download and run the Python v3 installer. Then, in a Terminal,
+run the Greaseweazle tools setup script:
 ```
 Greaseweazle/scripts/setup.sh
 ```
@@ -65,8 +73,7 @@ For example, on Ubuntu:
 sudo apt install gcc python3
 ```
 
-Now download and unzip the Greaseweazle distribution. Then execute the
-setup script:
+Now run the Greaseweazle tools setup script:
 ```
 Greaseweazle/scripts/setup.sh
 ```
@@ -89,5 +96,6 @@ Greaseweazle/gw read mydisk.scp
 If you install the Ubuntu udev rules, Greaseweazle should also appear
 as **/dev/greaseweazle** (this is a symlink to the correct ttyACM device).
 
+[gui]: https://desertsagesolutions.com/greaseweazlegui
 [bitarray]: https://www.lfd.uci.edu/~gohlke/pythonlibs/#bitarray
 [zadig]: https://zadig.akeo.ie/
