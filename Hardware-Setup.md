@@ -24,13 +24,21 @@ Note that the drive need not be the same model as in the system
 to which the disks belong: a Shugart drive is a Shugart drive, and
 it only really matters that it takes the correct size physical media.
 
-3.5-inch drives typically require only 5v power and can be supplied
-directly from the power header on the Greaseweazle board. Older
-5.25- and 3-inch drives typically are more power hungry and require 12v
-power too: These you must connect to a separate power source, or use a
-Greaseweazle Plus which accepts an external 12v supply.
-
 ![Floppy Connection](assets/adapter_rev1/06_floppy_connected.jpg)
+
+### Power
+
+3.5-inch drives typically require only 5v power and can *usually* be
+supplied directly from the power header on the Greaseweazle
+board. Older 5.25- and 3-inch drives typically are more power hungry
+and require 12v power too: These you must connect to a separate power
+source, or use a Greaseweazle Plus which accepts an external 12v
+supply.
+
+If you have problems accessing your drive via a Greaseweazle you believe
+is correctly set up, it can be because the drive requires more power than
+it can obtain via USB. In this case try connecting your drive to its own
+power supply.
 
 ## Host PC
 
