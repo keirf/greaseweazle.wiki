@@ -7,7 +7,10 @@ programming. Greaseweazle is powered by your programmer:
 bad things may happen if you simultaneously provide USB power.
 
 Programming requires an ST-Link v2 programmer, clones of which are
-available cheaply on Ebay:
+available cheaply on Ebay. The clones are recommended over the
+official programmer because they are much cheaper, and because they
+also power the board during programming; the official programmer requires
+the Greaseweazle to be powered separately.
 
 ![Example ST-Link v2 clone](assets/stlink-v2-clone.jpg)
 
