@@ -7,6 +7,13 @@ parts, describe how they are not equivalent to a proper STM32F103C8
 part, and explain how to test your own STM32 parts and "pill"
 development boards.
 
+### Update Jan 2021: RobotDyn APM32 'Black Pill'
+
+There have been multiple reports that the APM32F103 chip, as used on the
+cheaper version of the RobotDyn 'Black Pill', hangs during firmware update
+operations. Please avoid these chips for now: I plan to fix this, or
+extend Blinky Test to reject these devices.
+
 ## Testing your Pill
 
 Greaseweazle includes a Blinky test firmware in the **alt/** subfolder.
