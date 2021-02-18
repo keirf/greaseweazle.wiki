@@ -78,6 +78,12 @@ that they are correctly aligned.
 5. Jumpers are required at WRITE_INHIBIT (to enable writes) and at
 PWR_SELECT to select power from USB or external 12V supply.
 
+6. Be careful not to use too much solder for the external oscillator (XO1).
+It is easy to flood solder up the side of the can and short the device.
+In this case the activity LED will flash three times repeatedly, at power
+on. You will need to try wicking up the excess solder. It may be safer to
+use hot air to attach XO1.
+
 #### Assembly Video
 
 With thanks to [Martijn Wieland](https://www.tsb.space/).
