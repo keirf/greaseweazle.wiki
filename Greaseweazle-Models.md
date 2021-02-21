@@ -1,31 +1,28 @@
 
 - [Overview](#overview)
-- [Model Features](#model-features)
-- [Feature Descriptions](#feature-descriptions)
+- [Features](#features)
 - [Gallery](#gallery)
+- [Previous Models](#previous-models)
 
 ## Overview
 
 There are two broad categories of Greaseweazle:
 - **Greaseweazle F1**: Based on the STM32F103 MCU and the "Blue Pill"
 development board.
-- **Greaseweazle F7**: Based on the STM32F730 MCU and a fully custom PCB.
-This is available in a range of models: **v1**, **v2**, **Slim**, **Plus**,
-**Lightning**, and **Lightning Plus**.
+- **Greaseweazle F7**: Based on the STM32F730 MCU and a fully custom PCB,
+available in a range of models.
 
-## Model Features
+## Features
 
-**Feature** | F1   | F7 v1 | F7 v2 | F7 Slim | F7 Plus | F7 Lightning | F7 Lightning Plus
-------------|------|-------|-------|---------|---------|--------------|-------------------
-Jumperless Update |    | Yes | Yes | Yes | Yes | Yes | Yes 
-Multiple Drives  |     | Yes | Yes |     | Yes | Yes | Yes     
-Write-Protect Jumper | |     | Yes | Yes | Yes | Yes | Yes 
-Buffered Outputs |     |     |     |     | Yes | Yes | Yes 
-High-Speed USB   |     |     |     |     |     | Yes | Yes 
-12v Power        |     |     |     |     | Yes |     | Yes 
-User Outputs | 1 | 1 | 3 | 0 | 2 | 3 | 3
-
-## Feature Descriptions
+**Feature** | F1   | F7 v2 | F7 Slim | F7 Plus | F7 Lightning Plus
+------------|------|--------|---------|---------|-------------------
+Jumperless Update |    | Yes | Yes | Yes | Yes 
+Multiple Drives  |     | Yes |     | Yes | Yes     
+Write-Protect Jumper | | Yes | Yes | Yes | Yes 
+Buffered Outputs |     |     |     | Yes | Yes 
+High-Speed USB   |     |     |     |     | Yes 
+12v Power        |     |     |     | Yes | Yes 
+User Outputs | 1 | 3 | 0 | 2 | 3
 
 **Multiple Drives:** Allows simultaneous connection
 to two PC, or three Shugart, drives on a single ribbon cable. Useful for
@@ -53,9 +50,26 @@ control signals such as *reduced write current* (8" drives).
 Model | Picture
 ------|--------
 F1 | ![F1](assets/gallery/f1.jpg)
-F7 v1 | ![F7 v1](assets/gallery/f7_v1.jpg)
 F7 v2 | ![F7 v2](assets/gallery/f7_v2.jpg)
 F7 Plus | ![F7 Plus](assets/gallery/f7_plus.jpg)
-F7 Lightning | ![F7 Lightning](assets/gallery/f7_lightning.jpg)
 F7 Lightning Plus | ![F7 Lightning Plus](assets/gallery/f7_lightning_plus.jpg)
 F7 Slim | ![F7 Slim](assets/gallery/f7_slim.jpg)
+
+## Previous Models
+
+These models are no longer available from me, but continue to be supported
+by the Greaseweazle software.
+
+**Feature** | F7 v1 | F7 Lightning
+------------|-------|--------------
+Jumperless Update | Yes | Yes
+Multiple Drives  | Yes | Yes
+Write-Protect Jumper |     | Yes
+Buffered Outputs |     | Yes
+High-Speed USB   |     | Yes
+User Outputs | 1 | 3
+
+Model | Picture
+------|--------
+F7 v1 | ![F7 v1](assets/gallery/f7_v1.jpg)
+F7 Lightning | ![F7 Lightning](assets/gallery/f7_lightning.jpg)
