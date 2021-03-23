@@ -41,5 +41,5 @@ will destroy your STM32 chip!**
 - Install [stlink](https://github.com/stlink-org/stlink): `brew install stlink`
 - Connect your ST-Link programmer (**not** Greaseweazle!) to your Mac via USB.
 - Identify the correct HEX file for your board (**F1** HEX file for Blue Pill, **F7** HEX file for F7 boards).
-- Write the file: `st-flash --reset --format ihex filename`
+- Write the file: `st-flash --reset --format ihex write filename`
 - Ensure no errors were reported
