@@ -1,8 +1,8 @@
 ## Latest Release
 
-- **v0.25** [(Release Notes)][v0.25-notes]
-  - **Windows** [(Greaseweazle-v0.25-win.zip)][v0.25-win-zip]
-  - **Mac, Linux** [(Greaseweazle-v0.25.zip)][v0.25-zip]
+- **v0.26** [(Release Notes)][v0.26-notes]
+  - **Windows** [(Greaseweazle-v0.26-win.zip)][v0.26-win-zip]
+  - **Mac, Linux** [(Greaseweazle-v0.26.zip)][v0.26-zip]
 
 **New Users:**
 1. **Download** the correct ZIP file for your OS
@@ -17,6 +17,8 @@
 
 ## Selected Old Releases
 
+- **v0.25**: [(Windows)][v0.25-win-zip] [(Mac,Linux)][v0.25-zip]
+  [(Notes)][v0.25-notes]
 - **v0.24**: [(Windows)][v0.24-win-zip] [(Mac,Linux)][v0.24-zip]
   [(Notes)][v0.24-notes]
 - **v0.22**: [(Windows)][v0.22-win-zip] [(Mac,Linux)][v0.22-zip]
@@ -46,6 +48,10 @@
 - **v0.5**: [(Download)][v0.5-zip] [(Notes)][v0.5-notes]
 - **v0.4**: [(Download)][v0.4-zip] [(Notes)][v0.4-notes]
 - **v0.3**: [(Download)][v0.3-zip] [(Notes)][v0.3-notes]
+
+[v0.26-zip]: https://github.com/keirf/Greaseweazle/releases/download/v0.26/Greaseweazle-v0.26.zip
+[v0.26-win-zip]: https://github.com/keirf/Greaseweazle/releases/download/v0.26/Greaseweazle-v0.26-win.zip
+[v0.26-notes]: https://github.com/keirf/Greaseweazle/releases/tag/v0.26
 
 [v0.25-zip]: https://github.com/keirf/Greaseweazle/releases/download/v0.25/Greaseweazle-v0.25.zip
 [v0.25-win-zip]: https://github.com/keirf/Greaseweazle/releases/download/v0.25/Greaseweazle-v0.25-win.zip
