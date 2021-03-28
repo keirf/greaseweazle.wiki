@@ -14,15 +14,18 @@ available in a range of models.
 
 ## Features
 
-**Feature** | F1   | F7 v2 | F7 Slim | F7 Plus | F7 Lightning Plus
-------------|------|--------|---------|---------|-------------------
+**Feature** | F1   | F7 Plus | F7 v3 | F7 Lightning Plus | F7 Slim<sup>1</sup>
+------------|------|---------|---------|-------|-----------
 Jumperless Update |    | Yes | Yes | Yes | Yes 
-Multiple Drives  |     | Yes |     | Yes | Yes     
-Write-Protect Jumper | | Yes | Yes | Yes | Yes 
-Buffered Outputs |     |     |     | Yes | Yes 
-High-Speed USB   |     |     |     |     | Yes 
-12v Power        |     |     |     | Yes | Yes 
-User Outputs | 1 | 3 | 0 | 2 | 3
+Multiple Drives  |     | Yes | Yes | Yes | 
+Write-Protect Jumper | | Yes | Yes | Yes | Yes
+Buffered Outputs |     | Yes | Yes | Yes | 
+High-Speed USB   |     |     |     | Yes | 
+12v Power        |     | Yes |     | Yes | 
+Flippy Drive     |     |     | Yes | Yes | 
+User Outputs | 1 | 2 | 3 | 3 | 0
+1. F7 Slim has 26-pin FFC connector, supporting slim-line 3.5-inch
+laptop/embedded drives.
 
 **Multiple Drives:** Allows simultaneous connection
 to two PC, or three Shugart, drives on a single ribbon cable. Useful for
@@ -36,11 +39,16 @@ older floppy drives with strong input pull-ups (resistance <1kOhm).
 
 **High-Speed USB:** 480Mbps bus transfer rate, compared with 12Mbps on
 Full-Speed models. Provides greater bandwidth headroom and future
-expandability. Also needed for Extra-High Density disks.
+expandability. Not needed for floppy disks up to High Density data rates
+(eg 1.44MB PC disks).
 
 **12v Power:** Allows board and drive to be powered from a single 12v
 power brick. These models are the only ones to directly support drives
-requiring a 12v supply.
+requiring a 12v supply; other models require such drives to be separately
+powered.
+
+**Flippy Drive:** Supports [flippy-modded][fmyt] Panasonic drives for reading
+5.25" *flippy disks* in a single pass. 
 
 **User Outputs:** User-configurable outputs. Useful for non-standard
 control signals such as *reduced write current* (8" drives).
@@ -50,7 +58,6 @@ control signals such as *reduced write current* (8" drives).
 Model | Picture
 ------|--------
 F1 | ![F1](assets/gallery/f1.jpg)
-F7 v2 | ![F7 v2](assets/gallery/f7_v2.jpg)
 F7 Plus | ![F7 Plus](assets/gallery/f7_plus.jpg)
 F7 Lightning Plus | ![F7 Lightning Plus](assets/gallery/f7_lightning_plus.jpg)
 F7 Slim | ![F7 Slim](assets/gallery/f7_slim.jpg)
@@ -60,16 +67,21 @@ F7 Slim | ![F7 Slim](assets/gallery/f7_slim.jpg)
 These models are no longer available from me, but continue to be supported
 by the Greaseweazle software.
 
-**Feature** | F7 v1 | F7 Lightning
-------------|-------|--------------
-Jumperless Update | Yes | Yes
-Multiple Drives  | Yes | Yes
-Write-Protect Jumper |     | Yes
-Buffered Outputs |     | Yes
-High-Speed USB   |     | Yes
-User Outputs | 1 | 3
+**Feature** | F7 v1 | F7 v2 | F7 Lightning
+------------|-------|-------|-------------
+Jumperless Update | Yes | Yes | Yes
+Multiple Drives  | Yes | Yes | Yes
+Write-Protect Jumper |     | Yes | Yes
+Buffered Outputs |     | | Yes
+High-Speed USB   |     | | Yes
+12v Power | | |
+Flippy Drive | | |
+User Outputs | 1 | 3 | 3
 
 Model | Picture
 ------|--------
 F7 v1 | ![F7 v1](assets/gallery/f7_v1.jpg)
+F7 v2 | ![F7 v2](assets/gallery/f7_v2.jpg)
 F7 Lightning | ![F7 Lightning](assets/gallery/f7_lightning.jpg)
+
+[fmyt]: https://www.youtube.com/watch?v=WcqluH7dEj4
