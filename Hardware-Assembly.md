@@ -12,7 +12,7 @@ aid in identifying yours if you are unsure.
 
 ### F7 Models
 
-- [**F7 v2**](F7-v2-Assembly)
+- [**F7 v3**](F7-v3-Assembly)
 - [**F7 Slim**](F7-Slim-Assembly)
 - [**F7 Lightning Plus**](F7-Lightning-Plus-Assembly)
 
@@ -22,4 +22,5 @@ These models are no longer available from me, but the build instructions
 are archived here.
 
 - [**F7 v1**](F7-v1-Assembly)
+- [**F7 v2**](F7-v2-Assembly)
 - [**F7 Lightning**](F7-Lightning-Assembly)
