@@ -12,6 +12,7 @@ aid in identifying yours if you are unsure.
 
 ### F7 Models
 
+- [**F7 Plus**](https://github.com/aerobaticant/Greaseweazle-F7-Plus)
 - [**F7 v3**](F7-v3-Assembly)
 - [**F7 Slim**](F7-Slim-Assembly)
 - [**F7 Lightning Plus**](F7-Lightning-Plus-Assembly)
