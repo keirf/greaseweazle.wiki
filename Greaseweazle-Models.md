@@ -59,6 +59,7 @@ Model | Picture
 ------|--------
 F1 | ![F1](assets/gallery/f1.jpg)
 F7 Plus | ![F7 Plus](assets/gallery/f7_plus.jpg)
+F7 v3 | ![F7 v3](assets/gallery/f7_v3.jpg)
 F7 Lightning Plus | ![F7 Lightning Plus](assets/gallery/f7_lightning_plus.jpg)
 F7 Slim | ![F7 Slim](assets/gallery/f7_slim.jpg)
 
