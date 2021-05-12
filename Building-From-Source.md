@@ -23,8 +23,8 @@ If you wish to build firmware incrementally, for example for development
 testing, then you must specify which Greaseweazle model you wish to
 build for (F1 or F7 line):
 ```
-make stm32=f1
-make stm32=f7
+make mcu=stm32f1
+make mcu=stm32f7
 ```
 
 This will produce a HEX file for flashing to your Greaseweazle via
@@ -38,7 +38,7 @@ additionally specify `debug=y` when building.
 For example, to build the F7 firmware with debug logging, and automatically
 Flash an attached Greaseweazle via ST-Link and OpenOCD:
 ```
-make stm32=f7 debug=y ocd
+make mcu=stm32f7 debug=y ocd
 ```
 
 [ci]: https://github.com/keirf/Greaseweazle/blob/master/.github/workflows/ci.yml
