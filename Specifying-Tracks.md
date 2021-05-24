@@ -12,4 +12,4 @@ contain any of the following elements:
 For example:
 - `c=0-7,9-12:h=0-1`: Accesses both sides of cylinders 0-7 and 9-12.
 - `c=0-39:h=0:step=2`: Read a single-sided 40-cyl disk in an 80-cyl drive.
-- `c=0-39:h=0,1:step=2:h1.off=-8`: Read both sides of a C64 flippy disk in one pass.
+- `c=0-79:h=0,1:h1.off=-8`: Read both sides of a C64 flippy disk, including half tracks, in one pass.
