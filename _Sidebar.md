@@ -3,6 +3,7 @@
 
 ## Introduction
 - [Greaseweazle Models](Greaseweazle-Models)
+- [**Design Files & Ready-Made Boards**](Greaseweazle-Models#design-files--ready-made-boards)
 
 ## Building a Weazle
 - [Hardware Assembly](Hardware-Assembly)
