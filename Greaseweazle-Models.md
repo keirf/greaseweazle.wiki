@@ -2,7 +2,6 @@
 - [Overview](#overview)
 - [Features](#features)
 - [Gallery](#gallery)
-- [Design Files & Ready-Made Boards](#design-files--ready-made-boards)
 - [Previous Models](#previous-models)
 
 ## Overview
@@ -66,18 +65,6 @@ F7 Plus | ![F7 Plus](assets/gallery/f7_plus.jpg)
 F7 Lightning Plus | ![F7 Lightning Plus](assets/gallery/f7_lightning_plus.jpg)
 V4 | ![V4](assets/gallery/V4.jpg)
 
-## Ready-Made Boards
-
-- **V4:**
-  - Available from me via my [eBay store][ebay]
-- **F1, F7 v3, F7 Lightning Plus:**
-  - Available from me via email or [Facebook][facebook]
-- **F7 Plus:** Created by Ant Goffart
-  - Available from Ant via [SellMyRetro.com][f7plusbuy]
-
-Design files are free for you to create your own boards. Hence you may also
-find third party sellers on sites such as Ebay.
-
 ## Previous Models
 
 These models are no longer available, but continue to be supported
@@ -108,6 +95,3 @@ F7 Slim | ![F7 Slim](assets/gallery/f7_slim.jpg)
 
 [fmyt]: https://www.youtube.com/watch?v=WcqluH7dEj4
 [rsmith]: https://amiga.robsmithdev.co.uk/winuae
-[facebook]: https://www.facebook.com/groups/greaseweazle/
-[f7plusbuy]: https://sellmyretro.com/offer/details/43881
-[ebay]: https://www.ebay.co.uk/usr/zeroflux
