@@ -1,13 +1,26 @@
-The Greaseweazle host tools require the matching firmware version
-to be programmed into the Greaseweazle device. Thus you must update
-the main firmware every time you upgrade your host tools.
-Specific steps to do this depend on your Greaseweazle model: [**F1**](#f1)
-or [**F7**](#f7).
+The Greaseweazle host tools may sometimes require newer firmware
+to be programmed into the Greaseweazle device.
+
+Firmware update requires no hardware jumper (except the F1 model, discussed
+separately [below](#f1-update-procedure)).
+Simply run the update command on your host PC, for example:
+```
+gw update
+```
+
+In the unlikely event that your Greaseweazle is not recognised by your
+PC, or otherwise fails to accept the update command, you can force
+Greaseweazle into update mode:
+- Disconnect USB
+- Place a jumper across the **TXO/RXI** pins of the **UART** header
+- Connect to USB
+- Run the update command
+- Disconnect USB and remove the jumper
 
 It is also possible, but not generally recommended, to
-[update the bootloader](#bootloader).
+[update the bootloader](#bootloader-update-procedure).
 
-## F1
+## F1 Update Procedure
 
 Before connecting Greaseweazle F1 to your host PC, install a jumper across
 **GND** and **DCLK** pins on the 4-pin header situated at one end of the
@@ -27,24 +40,7 @@ and then remove the Programming Jumper (**DCLK**-**GND**).
 
 [hires]: https://github.com/keirf/Greaseweazle/wiki/assets/dupont.jpg
 
-## F7
-
-Firmware update requires no hardware jumper. Simply run the update command
-on your host PC, for example:
-```
-gw update
-```
-
-In the unlikely event that your Greaseweazle F7 is not recognised by your
-PC, or otherwise fails to accept the update command, you can force
-Greaseweazle into update mode:
-- Disconnect USB
-- Place a jumper across the **TXO/RXI** pins of the **UART** header
-- Connect to USB
-- Run the update command
-- Disconnect USB and remove the jumper
-
-## Bootloader
+## Bootloader Update Procedure
 
 **WARNING: An error while updating the bootloader firmware can
 brick your device, and require full manual
