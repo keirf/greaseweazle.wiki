@@ -99,11 +99,3 @@ With thanks to [Martijn Wieland](https://www.tsb.space/).
 <img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/Greaseweazle/assets/f7_lightning_plus/WIN_20200910_11_38_18_Pro.jpg">
 <img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/Greaseweazle/assets/f7_lightning_plus/WIN_20200910_11_38_59_Pro.jpg">
 <img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/Greaseweazle/assets/f7_lightning_plus/WIN_20200910_11_55_07_Pro.jpg">
-
-## Design Files
-
-Thanks to George R. Mezzomo for the hardware layout and collaboration on
-schematic design. These designs may be freely reproduced: for example, in
-the manufacture of PCBs by your favourite board factory.
-
-- [Schematic, BoM, Gerbers](assets/f7_lightning_plus/f7_lightning_plus.zip)

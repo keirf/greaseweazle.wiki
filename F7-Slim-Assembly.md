@@ -62,13 +62,3 @@ hand soldering.
 
 5. Pin 1 of the floppy connector is towards the USB end of the board. Do
 not connect the wrong way round!
-
-## Design Files
-
-Thanks to George R. Mezzomo for the hardware layout and collaboration on
-schematic design. These designs may be freely reproduced: for example, in
-the manufacture of PCBs by your favourite board factory.
-
-- [Schematic](assets/f7_slim/F7_Slim_Schematic.pdf)
-- [Bill of Materials](assets/f7_slim/F7_Slim_BoM.pdf)
-- [Gerbers](assets/f7_slim/F7_Slim_Gerbers.zip)

@@ -8,12 +8,11 @@ aid in identifying your model if you are unsure.
   - Connects a Blue Pill to your floppy drive via a small adapter board.
 - [**F1 "Blue Pill": Direct Connection**](Blue-Pill-Direct)
   - Connects a Blue Pill directly to your floppy drive using jumper wires.
-- [**F7 v3**](F7-v3-Assembly)
 - [**F7 Lightning Plus**](F7-Lightning-Plus-Assembly)
 
-### Previous Models
+### Archive
 
-These models are no longer available from me, but the build instructions
+These models are not available for self assembly, but build instructions
 and design files are archived here.
 
 - [**F7 v1**](F7-v1-Assembly)

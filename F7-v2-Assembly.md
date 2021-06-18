@@ -65,13 +65,3 @@ Some floppy-drive cables use one of these pins as an orientation key.
 ### STM32 Orientation
 
 ![STM32 orientation](assets/f7_rev1/01_mcu.jpg)
-
-## Design Files
-
-Thanks to George R. Mezzomo for the hardware layout and collaboration on
-schematic design. These designs may be freely reproduced: for example, in
-the manufacture of PCBs by your favourite board factory.
-
-- [Schematic](assets/f7_v2/F7_v2_Schematic.pdf)
-- [Bill of Materials](assets/f7_v2/F7_v2_Bill_Of_Materials.pdf)
-- [Gerbers](assets/f7_v2/F7_v2_Gerbers.zip)

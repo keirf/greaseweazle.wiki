@@ -68,13 +68,3 @@ Some floppy-drive cables use one of these pins as an orientation key.
 
 4. The 10k resistor arrays are a little tight on their pads. Be careful
 that they are correctly aligned.
-
-## Design Files
-
-Thanks to George R. Mezzomo for the hardware layout and collaboration on
-schematic design. These designs may be freely reproduced: for example, in
-the manufacture of PCBs by your favourite board factory.
-
-- [Schematic](assets/f7_lightning/F7_Lightning_Schematic.pdf)
-- [Bill of Materials](assets/f7_lightning/F7_Lightning_Bill_Of_Materials.pdf)
-- [Gerbers](assets/f7_lightning/F7_Lightning_Gerbers.zip)
