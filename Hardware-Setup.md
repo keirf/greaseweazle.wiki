@@ -1,4 +1,12 @@
 
+This is the hardware setup page for most models of Greaseweazle. If you
+have a **V4** device then please read the [dedicated setup page](V4-Setup).
+
+You should
+also read the [**Software Installation**](Software-Installation) page to set up
+the control software on your host PC, and peruse the **Usage** pages listed in
+the wiki sidebar.
+
 ## Greaseweazle Jumper Configuration
 
 Some of the more complex Greaseweazle boards have jumpers which can
