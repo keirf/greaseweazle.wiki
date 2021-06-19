@@ -1,6 +1,4 @@
-**[Greaseweazle F7 models only]**
-
-Greaseweazle F7 models support Shugart and IBM/PC multi-drive setups.
+Greaseweazle supports Shugart and IBM/PC multi-drive setups<sup>1</sup>.
 
 The **read** and **write** commands both accept option `--drive N`
 where **N** is one of **A**, **B**, **0**, **1**, or **2**. Note that **N**
@@ -43,3 +41,5 @@ Click for full-size.
 
 <a href="https://raw.githubusercontent.com/wiki/keirf/Greaseweazle/assets/ibmpc_sel.jpg"><img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/Greaseweazle/assets/ibmpc_sel.jpg"></a>
 <a href="https://raw.githubusercontent.com/wiki/keirf/Greaseweazle/assets/shugart_sel.jpg"><img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/Greaseweazle/assets/shugart_sel.jpg"></a>
+
+1. Except Greaseweazle F1 (basic Blue Pill model).

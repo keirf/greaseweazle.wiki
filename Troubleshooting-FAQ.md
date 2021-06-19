@@ -25,8 +25,14 @@
     - **4 blinks:** Unrecognised or incorrect microcontroller chip.
 
 - **Commands fail with 'Track 0 not found' or 'No Index'**
-  - If using an F7-based Greaseweazle, the default drive is **A**. This
-  requires a PC drive (strapped for DS1, pin 12) and a ribbon cable with
-  a twist across pins 10-16. If you have a different drive setup, please
+  - The default drive is **A**, which assumes
+  a PC drive (drive-select DS1, pin 12) and a ribbon cable with
+  a twist across pins 10-16.
+  - A common alternative setup is a PC drive with straight ribbon cable.
+  In this case you must select drive **B** (`--drive=b`)
+  - Another common setup is an Amiga, Atari ST, or other vintage drive
+  which responds to drive-select DS0 (pin 10). In this case you must use
+  a straight cable and select drive **0** (`--drive=0`).
+  - For further info please
   see the documentation for [Drive Select](Drive-Select).
 
