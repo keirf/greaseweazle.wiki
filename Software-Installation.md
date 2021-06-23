@@ -7,13 +7,10 @@ Further steps depend on your host OS:
 - [macOS](#macos)
 - [Linux](#linux)
 
-## GreaseweazleGUI
-
-A GUI wrapper is available for Greaseweazle [here][gui].
-
-There are two versions:
-- Native Windows application written in C#
-- Portable GUI written in Python/Kivy
+After installing the Greaseweazle command-line tools, you may be interested
+in the [GUI wrapper][gui] (maintained by Don Mankin). Please note that the
+GUI relies on correct installation of the command-line tools: GUI and tools
+must reside in the same folder.
 
 ## Windows
 
