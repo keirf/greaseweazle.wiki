@@ -45,17 +45,17 @@ run the Greaseweazle tools setup script:
 Greaseweazle/scripts/setup.sh
 ```
 
-**Big Sur (macOS v11.0):** The latest macOS release breaks older
-versions of pyserial and you may need to upgrade:
-```
-python3 -m pip install --user --upgrade pyserial
-```
-
 When you connect Greaseweazle it will automatically appear as a
 **/dev/cu.usbmodem** device. To test correct connection to Greaseweazle
 hardware:
 ```
 Greaseweazle/gw info
+```
+
+**Big Sur (macOS v11.0):** The latest macOS release breaks older
+versions of pyserial and you may need to upgrade:
+```
+python3 -m pip install --user --upgrade pyserial
 ```
 
 ## Linux
