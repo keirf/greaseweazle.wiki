@@ -7,11 +7,6 @@ Further steps depend on your host OS:
 - [macOS](#macos)
 - [Linux](#linux)
 
-After installing the Greaseweazle command-line tools, you may be interested
-in the [GUI wrapper][gui] (maintained by Don Mankin). Please note that the
-GUI relies on correct installation of the command-line tools: GUI and tools
-must reside in the same folder.
-
 ## Windows
 
 Greaseweazle is packaged as a Windows executable, hence there are no
@@ -36,6 +31,11 @@ From now on Greaseweazle will automatically appear as a **COM** device
 ```
 Greaseweazle\gw info
 ```
+
+After installing the Greaseweazle command-line tools, you may be interested
+in a Windows GUI wrapper. There are two available, maintained by third parties:
+- [FluxMyFluffyFloppy][fmffgui] (Frank Bopple)
+- [GreaseweazleGUI][ggui] (Don Mankin)
 
 ## macOS
 
@@ -89,6 +89,7 @@ Greaseweazle/gw info
 If you install the Ubuntu udev rules, Greaseweazle should also appear
 as **/dev/greaseweazle** (this is a symlink to the correct ttyACM device).
 
-[gui]: https://desertsagesolutions.com/greaseweazlegui
+[fmffgui]: https://www.dropbox.com/sh/nkbh6rybz73p8cy/AABYCyAZZTzMx4N2_j0qdjKUa?dl=0&lst
+[ggui]: https://desertsagesolutions.com/greaseweazlegui
 [bitarray]: https://www.lfd.uci.edu/~gohlke/pythonlibs/#bitarray
 [zadig]: https://zadig.akeo.ie/
