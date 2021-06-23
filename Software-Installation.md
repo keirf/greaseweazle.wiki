@@ -36,9 +36,9 @@ for Windows 7 & 8, but you must download an older version of Zadig
 (*zadig_xp-2.2.exe*).
 
 From now on Greaseweazle will automatically appear as a **COM** device
-(typically **COM3**). To run the Greaseweazle program and dump a disk:
+(typically **COM3**). To test correct connection to Greaseweazle hardware:
 ```
-Greaseweazle\gw read mydisk.scp
+Greaseweazle\gw info
 ```
 
 ## macOS
@@ -56,10 +56,10 @@ python3 -m pip install --user --upgrade pyserial
 ```
 
 When you connect Greaseweazle it will automatically appear as a
-**/dev/cu.usbmodem** device.  To run the Greaseweazle program and
-dump a disk:
+**/dev/cu.usbmodem** device. To test correct connection to Greaseweazle
+hardware:
 ```
-Greaseweazle/gw read mydisk.scp
+Greaseweazle/gw info
 ```
 
 ## Linux
@@ -84,10 +84,10 @@ sudo udevadm control --reload-rules && udevadm trigger
 ```
 
 When you connect Greaseweazle it will automatically appear as a
-**/dev/ttyACM** device (typically **/dev/ttyACM0**). To run the
-Greaseweazle program and dump a disk:
+**/dev/ttyACM** device (typically **/dev/ttyACM0**). To test correct
+connection to Greaseweazle hardware:
 ```
-Greaseweazle/gw read mydisk.scp
+Greaseweazle/gw info
 ```
 
 If you install the Ubuntu udev rules, Greaseweazle should also appear
