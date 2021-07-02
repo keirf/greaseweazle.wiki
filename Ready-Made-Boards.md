@@ -5,7 +5,7 @@ as Ebay.
 
 - **V4:**
   - Available from me via my [eBay store][ebay] (Zero Flux Development)
-- **F1, F7 Lightning Plus:**
+- **F7 Lightning Plus:**
   - Made to order
   - Available from me via email or [Facebook][facebook]
 - **F7 Plus:** Created by Ant Goffart
