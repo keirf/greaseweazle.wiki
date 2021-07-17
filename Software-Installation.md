@@ -1,6 +1,7 @@
 
 First [download](Downloads) Greaseweazle. These instructions assume
-the download has been unzipped to the **Greaseweazle** folder.
+that command-line steps listed below are executed from within the
+unzipped Greaseweazle folder.
 
 Further steps depend on your host OS:
 - [Windows](#windows)
@@ -29,7 +30,7 @@ to install the driver depend on your Windows OS version.
 From now on Greaseweazle will automatically appear as a **COM** device
 (typically **COM3**). To test correct connection to Greaseweazle hardware:
 ```
-Greaseweazle\gw info
+gw info
 ```
 
 After installing the Greaseweazle command-line tools, you may be interested
@@ -42,14 +43,14 @@ in a Windows GUI wrapper. There are two available, maintained by third parties:
 Download and run the Python v3 installer. Then, in a Terminal,
 run the Greaseweazle tools setup script:
 ```
-Greaseweazle/scripts/setup.sh
+./scripts/setup.sh
 ```
 
 When you connect Greaseweazle it will automatically appear as a
 **/dev/cu.usbmodem** device. To test correct connection to Greaseweazle
 hardware:
 ```
-Greaseweazle/gw info
+gw info
 ```
 
 **Big Sur (macOS v11.0):** The latest macOS release breaks older
@@ -68,14 +69,14 @@ sudo apt install gcc python3
 
 Now run the Greaseweazle tools setup script:
 ```
-Greaseweazle/scripts/setup.sh
+./scripts/setup.sh
 ```
 
 To make the Greaseweazle device accessible as a normal user, and to
 avoid conflicts with ModemManager under Ubuntu Linux, you need
 to add some udev rules:
 ```
-sudo cp Greaseweazle/scripts/49-greaseweazle.rules /etc/udev/rules.d/.
+sudo cp scripts/49-greaseweazle.rules /etc/udev/rules.d/.
 sudo udevadm control --reload-rules && udevadm trigger
 ```
 
@@ -83,7 +84,7 @@ When you connect Greaseweazle it will automatically appear as a
 **/dev/ttyACM** device (typically **/dev/ttyACM0**). To test correct
 connection to Greaseweazle hardware:
 ```
-Greaseweazle/gw info
+gw info
 ```
 
 If you install the Ubuntu udev rules, Greaseweazle should also appear
