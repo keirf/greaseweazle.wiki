@@ -5,6 +5,7 @@ as Ebay.
 
 - **V4:**
   - Available from me via my [eBay store][ebay] (Zero Flux Development)
+  - **EU Sales:** Select EU online stores will be stocking V4 boards very soon!
 - **F7 Lightning Plus:**
   - Made to order
   - Available from me via email or [Facebook][facebook]
