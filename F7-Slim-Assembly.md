@@ -5,7 +5,6 @@ you can skip straight to [Hardware Setup](Hardware-Setup).**
 - [Parts List](#parts-list)
 - [Assembly Guidance](#assembly-guidance)
 - [Firmware Programming](Firmware-Programming)
-- [Design Files](#design-files)
 
 ## Parts List
 

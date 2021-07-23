@@ -68,7 +68,7 @@ V4 | ![V4](assets/gallery/V4.jpg)
 ## Previous Models
 
 These models are no longer available, but continue to be supported
-by the Greaseweazle software. [Design files](Hardware-Assembly) are
+by the Greaseweazle software. [Design files](Design-Files) are
 available for DIY makers.
 
 **Feature** | F7 v1 | F7 v2 | F7 v3 | F7 Lightning | F7 Slim<sup>1</sup>
