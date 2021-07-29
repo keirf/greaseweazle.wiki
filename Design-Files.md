@@ -9,6 +9,7 @@ Design files for all Greaseweazle boards are linked below:
 - [F7 Lightning Plus](#f7-lightning-plus)
 - [F7 Slim](#f7-slim)
 - [V4](#v4)
+- [V4 Slim](#v4-slim)
 
 External links to design files for third-party boards:
 - [F1 Plus][f1plusdiy]
@@ -116,6 +117,14 @@ schematic design. These designs may be freely reproduced: for example, in
 the manufacture of PCBs by your favourite board factory.
 
 - [Schematic, BoM, Gerbers](assets/v4/GW_V4_210511.zip)
+
+## V4
+
+Thanks to George R. Mezzomo for the hardware layout and collaboration on
+schematic design. These designs may be freely reproduced: for example, in
+the manufacture of PCBs by your favourite board factory.
+
+- [Schematic, BoM, Gerbers](assets/v4_slim/v4Slim.zip)
 
 [f1plusdiy]: https://github.com/solarmon/Greaseweazle
 [f7plusdiy]: https://github.com/aerobaticant/Greaseweazle-F7-Plus
