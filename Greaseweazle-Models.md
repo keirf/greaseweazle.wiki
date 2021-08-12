@@ -14,17 +14,19 @@ available in a range of models.
 
 ## Features
 
-**Feature** | F1   | F1 Plus | F7 Plus | V4 | F7 Lightning Plus 
-------------|------|---------|---------|---------|-------
-Jumperless Update |    | Yes | Yes | Yes | Yes
-Multiple Drives  |     | Yes | Yes | Yes | Yes 
-Write-Protect Jumper | | Yes | Yes | Yes | Yes
-Buffered Outputs |     | Yes | Yes | Yes | Yes 
-High-Speed USB   |     |     |     |     | Yes 
-12v Power        |     | Yes | Yes |     | Yes 
-Flippy Drive     |     | Yes |     | Yes | Yes
-Disk Change Detect |   | Yes |     | Yes | Yes
-User Outputs | 1 | 3 | 2 | 3 | 3
+**Feature** | F1   | F1 Plus | F7 Plus | F7 Lightning Plus | V4 | V4 Slim<sup>1</sup>
+------------|------|---------|---------|---------|-|-------
+Jumperless Update |    | Yes | Yes | Yes | Yes | Yes
+Multiple Drives  |     | Yes | Yes | Yes | Yes |     
+Write-Protect Jumper | | Yes | Yes | Yes | Yes | Yes
+Buffered Outputs |     | Yes | Yes | Yes | Yes |    
+High-Speed USB   |     |     |     | Yes |     |     
+12v Power        |     | Yes | Yes | Yes |     |     
+Flippy Drive     |     | Yes |     | Yes | Yes |    
+Disk Change Detect |   | Yes |     | Yes | Yes | Yes
+User Outputs | 1 | 3 | 2 | 3 | 3 | 0
+1. V4 Slim has 26-pin FFC connector, supporting slim-line 3.5-inch
+laptop/embedded drives.
 
 **Multiple Drives:** Allows simultaneous connection
 to two PC, or three Shugart, drives on a single ribbon cable. Useful for
@@ -80,7 +82,7 @@ Buffered Outputs |     | | Yes | Yes |
 High-Speed USB   |     | | | Yes | 
 12v Power | | | | |
 Flippy Drive | | | Yes | | 
-Disk Change Detect | | | Yes | | 
+Disk Change Detect | | | Yes | | Yes
 User Outputs | 1 | 3 | 3 | 3 | 0
 1. F7 Slim has 26-pin FFC connector, supporting slim-line 3.5-inch
 laptop/embedded drives.
