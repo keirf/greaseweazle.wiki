@@ -118,7 +118,7 @@ the manufacture of PCBs by your favourite board factory.
 
 - [Schematic, BoM, Gerbers](assets/v4/GW_V4_210511.zip)
 
-## V4
+## V4 Slim
 
 Thanks to George R. Mezzomo for the hardware layout and collaboration on
 schematic design. These designs may be freely reproduced: for example, in
