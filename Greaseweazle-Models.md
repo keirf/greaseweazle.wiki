@@ -6,11 +6,14 @@
 
 ## Overview
 
-There are two broad categories of Greaseweazle:
-- **Greaseweazle F1**: Based on the STM32F103 MCU and the "Blue Pill"
+There are three MCU lines supported by Greaseweazle, with hardware
+identified as follows:
+- **F1**: Based on the STM32F103 MCU and the "Blue Pill"
 development board.
-- **Greaseweazle F7**: Based on the STM32F730 MCU and a fully custom PCB,
+- **F7**: Based on the STM32F730 MCU and custom PCB,
 available in a range of models.
+- **V4**: Based on the AT32F4xx MCUs and custom PCB, available in a range
+of models.
 
 ## Features
 
