@@ -1,7 +1,5 @@
 
-Official retail links are listed below. Note that design files are freely
-available and hence you may also find third party sellers on sites such
-as Ebay.
+Official retail links for fully-assembled Greaseweazles are listed below.
 
 - **V4:**
   - Direct worldwide sales via my [eBay store][ebay] (Zero Flux Development)

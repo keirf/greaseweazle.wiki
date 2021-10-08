@@ -6,7 +6,7 @@
 
 **New Users:**
 1. **Download** the correct ZIP file for your OS
-2. [**Purchase**](Ready-Made-Boards) your Greaseweazle
+2. [**Purchase**](Purchase-a-Greaseweazle) your Greaseweazle
 (or [**Build**](Hardware-Assembly) and [**Flash**](Firmware-Programming) a DIY Greaseweazle)
 4. [**Set up**](Hardware-Setup) your hardware
 5. [**Install**](Software-Installation) the software

@@ -1,7 +1,7 @@
 A USB interface and tool for reading and writing floppy disks in any
 format: PC, Amiga, Amstrad, all kinds of synths, and many more!
 
-### [Purchase a ready-made Greaseweazle](Ready-Made-Boards)
+### [Purchase a Greaseweazle](Purchase-a-Greaseweazle)
 ### [Download Greaseweazle](Downloads)
 
 ### Greaseweazle V4 Users

@@ -1,6 +1,6 @@
 
-First [download](Downloads) Greaseweazle. These instructions assume
-that command-line steps listed below are executed from within the
+First [download](Downloads) the Greaseweazle software. These instructions
+assume that command-line steps listed below are executed from within the
 unzipped Greaseweazle folder.
 
 Further steps depend on your host OS:

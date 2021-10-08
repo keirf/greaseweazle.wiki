@@ -1,9 +1,7 @@
-## Download
+## Getting Started
+- [**Purchase a Greaseweazle**](Purchase-a-Greaseweazle)
 - [**Download Greaseweazle**](Downloads)
-
-## Introduction
 - [Greaseweazle Models](Greaseweazle-Models)
-- [**Ready-Made Boards**](Ready-Made-Boards)
 
 ## Building a Weazle
 - [Design Files](Design-Files)
