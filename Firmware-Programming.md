@@ -2,6 +2,36 @@
 with the STM chip pre-soldered, then it is already programmed and
 you should skip this section!!**
 
+- [**Programming V4 Devices via USB-DFU**](#programming-v4-devices-via-usb-dfu)
+- [**Programming F1 and F7 Devices via ST-Link**](#programming-f1-and-f7-devices-via-st-link)
+
+## Programming V4 Devices via USB-DFU
+
+**WARNING:** All V4 devices are sold pre-programmed and end users should
+only need to perform [firmware updates](Firmware-Update). However, the
+reflashing process is documented here in case a V4 device is ever somehow
+"bricked".
+
+Firstly, the V4 board must be jumpered for programming mode:
+- **V4:** Place a jumper across DFU and 3V3 pins on the 12-pin header block
+- **V4 Slim:** Place a jumper across the BOOT pins on the 6-pin header block
+
+Download and install the [ArteryISP software][arteryisp] (Windows only).
+
+Download the latest Greaseweazle release from [here](Downloads).
+
+Connect your V4 board to the Windows host machine, and run the ArteryISP
+software.
+- Select Port Type **USB DFU**
+- Confirm that the V4 board is found and listed
+- Click **Next** until you reach the screen including **Download to device**
+- Click **Download to device**
+- Click **Add** and select the **AT32F4** hex file in the **hex/** subfolder of the Greaseweazle release
+- Click **Next** and then **OK** at the read-protection warning that is shown
+- Click **Close**, disconnect the V4 board, remove the programming jumper
+
+## Programming F1 and F7 Devices via ST-Link
+
 **WARNING:** Do not connect to the Greaseweazle USB port during
 programming. Greaseweazle is powered by your programmer:
 bad things may happen if you simultaneously provide USB power.
@@ -38,10 +68,12 @@ will destroy your STM32 chip!**
 - Click **Program verify**
 
 **MacOS / Linux:**
-- Download the firmware zip file from [here](Download).
+- Download the firmware zip file from [here](Downloads).
 - Install [stlink](https://github.com/stlink-org/stlink): `brew install stlink`
 - Connect your ST-Link programmer (**not** Greaseweazle!) to your Mac via USB.
 - Identify the correct hex file for your board in the **hex/** subfolder
   - **F1** hex file for Blue Pill, **F7** hex file for F7 boards
 - Write the file: `st-flash --reset --format ihex write filename`
 - Ensure no errors were reported
+
+[arteryisp]: https://www.arterychip.com/download/Artery_ISP_Programmer_V1.5.47.zip

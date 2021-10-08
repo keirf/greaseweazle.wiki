@@ -1,5 +1,5 @@
 
-This is the hardware setup page for most models of Greaseweazle. If you
+This is the hardware setup page for F1 and F7 models of Greaseweazle. If you
 have a **V4** device then please read the [dedicated setup page](V4-Setup).
 
 You should

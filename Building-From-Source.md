@@ -21,10 +21,11 @@ make dist
 
 If you wish to build firmware incrementally, for example for development
 testing, then you must specify which Greaseweazle model you wish to
-build for (F1 or F7 line):
+build for (F1, F7, or V4 lines):
 ```
 make mcu=stm32f1
 make mcu=stm32f7
+make mcu=at32f4
 ```
 
 This will produce a HEX file for flashing to your Greaseweazle via
