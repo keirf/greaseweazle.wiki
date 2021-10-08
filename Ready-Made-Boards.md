@@ -8,6 +8,7 @@ as Ebay.
     - **Note:** I do not ship to the EU. Please use an EU reseller.
   - Official UK Resellers (also ship worldwide):
     - [AmigaKit][amigakit]
+    - [RetroEZ][retroez]
     - [RetroPassion][retropassion]
   - Official EU Resellers (also ship worldwide):
     - [Sordan.ie][sordan]
@@ -25,4 +26,5 @@ as Ebay.
 [sordan]: https://www.sordan.ie/product/1003/greaseweazle-v4-usb-floppy-adapter-flux-reader-writer/
 [mister]: https://ultimatemister.com/product/greaseweazle-v4-usb-floppy-adapter-flux-reader-writer
 [amigakit]: https://amigakit.amiga.store/greaseweazle-p-91279.html
+[retroez]: https://www.retroez.com/store/Greaseweazle-V4-USB-Floppy-Adapter-Flux-Reader-Writer-p381405857
 [retropassion]: https://www.retropassion.co.uk/product/greaseweazle/
