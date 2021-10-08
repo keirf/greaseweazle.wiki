@@ -1,5 +1,5 @@
 **NOTE: If you have a pre-assembled Greaseweazle device, or a kit
-with the STM chip pre-soldered, then it is already programmed and
+with the MCU pre-soldered, then it is already programmed and
 you should skip this section!!**
 
 - [**Programming V4 Devices via USB-DFU**](#programming-v4-devices-via-usb-dfu)

@@ -1,8 +1,5 @@
 
-Assembly instructions, along with design files for PCB manufacture, are
-available via the model-specific links below.
-The [picture gallery](Greaseweazle-Models#gallery) may
-aid in identifying your model if you are unsure.
+Model-specific assembly instructions.
 
 - [**F1 "Blue Pill": Adapter Board**](Blue-Pill-Adapter)
   - Connects a Blue Pill to your floppy drive via a small adapter board.
