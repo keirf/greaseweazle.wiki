@@ -4,13 +4,15 @@ Official retail links for fully-assembled Greaseweazles are listed below.
 - **V4:**
   - Direct worldwide sales via my [eBay store][ebay] (Zero Flux Development)
     - **Note:** I do not ship to the EU. Please use an EU reseller.
-  - Official UK Resellers (also ship worldwide):
+  - UK Resellers (also ship worldwide):
     - [AmigaKit][amigakit]
     - [RetroEZ][retroez]
     - [RetroPassion][retropassion]
-  - Official EU Resellers (also ship worldwide):
+  - EU Resellers (also ship worldwide):
     - [Sordan.ie][sordan]
     - [ultimateMiSTer.com][mister] (free shipping coupon: **KEIRFRASER**)
+  - North America Resellers:
+    - EmmyBearArcades: [eBay][eba-ebay], [Tindie][eba-tindie]
 - **F7 Lightning Plus:**
   - Made to order
   - Available direct via email or [Facebook][facebook]
@@ -26,3 +28,5 @@ Official retail links for fully-assembled Greaseweazles are listed below.
 [amigakit]: https://amigakit.amiga.store/greaseweazle-p-91279.html
 [retroez]: https://www.retroez.com/store/Greaseweazle-V4-USB-Floppy-Adapter-Flux-Reader-Writer-p381405857
 [retropassion]: https://www.retropassion.co.uk/product/greaseweazle/
+[eba-ebay]: https://www.ebay.com/str/emmybeararcadeshackerlan
+[eba-tindie]: https://www.tindie.com/stores/emmybeararcades/
