@@ -13,7 +13,7 @@ Supported for read and write, with automatic verification:
 
 Write-only (existing image to disk), with automatic verification:
 - DSK (Amstrad CPC, Spectrum +3, Sam Coupe, Microbee)
-- IPF (Universal 'Golden Image' Format) (No auto-verify yet)
+- IPF (Universal 'Golden Image' Format)
 
 ### Raw Image Types
 
