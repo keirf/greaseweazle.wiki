@@ -15,7 +15,7 @@ drive letter will be ignored.
 
 ### A,B: IBM/PC
 
-<img align="right" src="https://raw.githubusercontent.com/wiki/keirf/Greaseweazle/assets/ibmpc_ribbon.jpg">
+<img align="right" src="https://raw.githubusercontent.com/wiki/keirf/greaseweazle/assets/ibmpc_ribbon.jpg">
 
 In IBM/PC mode the Greaseweazle header acts the same as on a PC
 motherboard: Two drives may be connected, each with an independent motor-enable
@@ -39,7 +39,7 @@ and **2**.
 The diagrams below summarise the use of pins 10-16 on the respective buses.
 Click for full-size.
 
-<a href="https://raw.githubusercontent.com/wiki/keirf/Greaseweazle/assets/ibmpc_sel.jpg"><img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/Greaseweazle/assets/ibmpc_sel.jpg"></a>
-<a href="https://raw.githubusercontent.com/wiki/keirf/Greaseweazle/assets/shugart_sel.jpg"><img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/Greaseweazle/assets/shugart_sel.jpg"></a>
+<a href="https://raw.githubusercontent.com/wiki/keirf/greaseweazle/assets/ibmpc_sel.jpg"><img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/greaseweazle/assets/ibmpc_sel.jpg"></a>
+<a href="https://raw.githubusercontent.com/wiki/keirf/greaseweazle/assets/shugart_sel.jpg"><img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/greaseweazle/assets/shugart_sel.jpg"></a>
 
 1. Except Greaseweazle F1 (basic Blue Pill model).

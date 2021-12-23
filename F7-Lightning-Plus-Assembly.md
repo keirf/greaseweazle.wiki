@@ -92,9 +92,9 @@ With thanks to [Martijn Wieland](https://www.tsb.space/).
 
 #### IC Orientations
 
-<img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/Greaseweazle/assets/f7_lightning_plus/WIN_20200910_11_37_35_Pro.jpg">
-<img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/Greaseweazle/assets/f7_lightning_plus/WIN_20200910_11_37_59_Pro.jpg">
-<img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/Greaseweazle/assets/f7_lightning_plus/WIN_20200910_11_38_08_Pro.jpg">
-<img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/Greaseweazle/assets/f7_lightning_plus/WIN_20200910_11_38_18_Pro.jpg">
-<img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/Greaseweazle/assets/f7_lightning_plus/WIN_20200910_11_38_59_Pro.jpg">
-<img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/Greaseweazle/assets/f7_lightning_plus/WIN_20200910_11_55_07_Pro.jpg">
+<img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/greaseweazle/assets/f7_lightning_plus/WIN_20200910_11_37_35_Pro.jpg">
+<img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/greaseweazle/assets/f7_lightning_plus/WIN_20200910_11_37_59_Pro.jpg">
+<img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/greaseweazle/assets/f7_lightning_plus/WIN_20200910_11_38_08_Pro.jpg">
+<img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/greaseweazle/assets/f7_lightning_plus/WIN_20200910_11_38_18_Pro.jpg">
+<img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/greaseweazle/assets/f7_lightning_plus/WIN_20200910_11_38_59_Pro.jpg">
+<img width="40%" src="https://raw.githubusercontent.com/wiki/keirf/greaseweazle/assets/f7_lightning_plus/WIN_20200910_11_55_07_Pro.jpg">

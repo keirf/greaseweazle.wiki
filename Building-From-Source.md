@@ -14,8 +14,8 @@ python3 -m pip install --user bitarray crcmod pyserial
 To build the Greaseweazle firmware, producing a distribution folder and zip
 archive:
 ```
-git clone https://github.com/keirf/Greaseweazle.git
-cd Greaseweazle
+git clone https://github.com/keirf/greaseweazle.git
+cd greaseweazle
 make dist
 ```
 
@@ -42,4 +42,4 @@ Flash an attached Greaseweazle via ST-Link and OpenOCD:
 make mcu=stm32f7 debug=y ocd
 ```
 
-[ci]: https://github.com/keirf/Greaseweazle/blob/master/.github/workflows/ci.yml
+[ci]: https://github.com/keirf/greaseweazle/blob/master/.github/workflows/ci.yml

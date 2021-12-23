@@ -38,7 +38,7 @@ gw update
 On report of successful update you should disconnect Greaseweazle
 and then remove the Programming Jumper (**DCLK**-**GND**).
 
-[hires]: https://github.com/keirf/Greaseweazle/wiki/assets/dupont.jpg
+[hires]: https://github.com/keirf/greaseweazle/wiki/assets/dupont.jpg
 
 ## Bootloader Update Procedure
 

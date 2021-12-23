@@ -111,4 +111,4 @@ the boot jumper pins have been cropped: You do not need to do this.
 
 [facebook]: https://www.facebook.com/groups/greaseweazle/
 [dirtypcbs]: https://dirtypcbs.com/store/designer/details/keirfraser/6387/greaseweazle-rev-1-panel
-[pcbprojects]: https://github.com/keirf/PCB-Projects
+[pcbprojects]: https://github.com/keirf/pcb-projects

@@ -63,111 +63,111 @@
 - **v0.4**: [(Download)][v0.4-zip] [(Notes)][v0.4-notes]
 - **v0.3**: [(Download)][v0.3-zip] [(Notes)][v0.3-notes]
 
-[v0.33-zip]: https://github.com/keirf/Greaseweazle/releases/download/v0.33/Greaseweazle-v0.33.zip
-[v0.33-win-zip]: https://github.com/keirf/Greaseweazle/releases/download/v0.33/Greaseweazle-v0.33-win.zip
-[v0.33-notes]: https://github.com/keirf/Greaseweazle/releases/tag/v0.33
+[v0.33-zip]: https://github.com/keirf/greaseweazle/releases/download/v0.33/Greaseweazle-v0.33.zip
+[v0.33-win-zip]: https://github.com/keirf/greaseweazle/releases/download/v0.33/Greaseweazle-v0.33-win.zip
+[v0.33-notes]: https://github.com/keirf/greaseweazle/releases/tag/v0.33
 
-[v0.32-zip]: https://github.com/keirf/Greaseweazle/releases/download/v0.32/Greaseweazle-v0.32.zip
-[v0.32-win-zip]: https://github.com/keirf/Greaseweazle/releases/download/v0.32/Greaseweazle-v0.32-win.zip
-[v0.32-notes]: https://github.com/keirf/Greaseweazle/releases/tag/v0.32
+[v0.32-zip]: https://github.com/keirf/greaseweazle/releases/download/v0.32/Greaseweazle-v0.32.zip
+[v0.32-win-zip]: https://github.com/keirf/greaseweazle/releases/download/v0.32/Greaseweazle-v0.32-win.zip
+[v0.32-notes]: https://github.com/keirf/greaseweazle/releases/tag/v0.32
 
-[v0.31-zip]: https://github.com/keirf/Greaseweazle/releases/download/v0.31/Greaseweazle-v0.31.zip
-[v0.31-win-zip]: https://github.com/keirf/Greaseweazle/releases/download/v0.31/Greaseweazle-v0.31-win.zip
-[v0.31-notes]: https://github.com/keirf/Greaseweazle/releases/tag/v0.31
+[v0.31-zip]: https://github.com/keirf/greaseweazle/releases/download/v0.31/Greaseweazle-v0.31.zip
+[v0.31-win-zip]: https://github.com/keirf/greaseweazle/releases/download/v0.31/Greaseweazle-v0.31-win.zip
+[v0.31-notes]: https://github.com/keirf/greaseweazle/releases/tag/v0.31
 
-[v0.30-zip]: https://github.com/keirf/Greaseweazle/releases/download/v0.30/Greaseweazle-v0.30.zip
-[v0.30-win-zip]: https://github.com/keirf/Greaseweazle/releases/download/v0.30/Greaseweazle-v0.30-win.zip
-[v0.30-notes]: https://github.com/keirf/Greaseweazle/releases/tag/v0.30
+[v0.30-zip]: https://github.com/keirf/greaseweazle/releases/download/v0.30/Greaseweazle-v0.30.zip
+[v0.30-win-zip]: https://github.com/keirf/greaseweazle/releases/download/v0.30/Greaseweazle-v0.30-win.zip
+[v0.30-notes]: https://github.com/keirf/greaseweazle/releases/tag/v0.30
 
-[v0.29-zip]: https://github.com/keirf/Greaseweazle/releases/download/v0.29/Greaseweazle-v0.29.zip
-[v0.29-win-zip]: https://github.com/keirf/Greaseweazle/releases/download/v0.29/Greaseweazle-v0.29-win.zip
-[v0.29-notes]: https://github.com/keirf/Greaseweazle/releases/tag/v0.29
+[v0.29-zip]: https://github.com/keirf/greaseweazle/releases/download/v0.29/Greaseweazle-v0.29.zip
+[v0.29-win-zip]: https://github.com/keirf/greaseweazle/releases/download/v0.29/Greaseweazle-v0.29-win.zip
+[v0.29-notes]: https://github.com/keirf/greaseweazle/releases/tag/v0.29
 
-[v0.28-zip]: https://github.com/keirf/Greaseweazle/releases/download/v0.28/Greaseweazle-v0.28.zip
-[v0.28-win-zip]: https://github.com/keirf/Greaseweazle/releases/download/v0.28/Greaseweazle-v0.28-win.zip
-[v0.28-notes]: https://github.com/keirf/Greaseweazle/releases/tag/v0.28
+[v0.28-zip]: https://github.com/keirf/greaseweazle/releases/download/v0.28/Greaseweazle-v0.28.zip
+[v0.28-win-zip]: https://github.com/keirf/greaseweazle/releases/download/v0.28/Greaseweazle-v0.28-win.zip
+[v0.28-notes]: https://github.com/keirf/greaseweazle/releases/tag/v0.28
 
-[v0.27-zip]: https://github.com/keirf/Greaseweazle/releases/download/v0.27/Greaseweazle-v0.27.zip
-[v0.27-win-zip]: https://github.com/keirf/Greaseweazle/releases/download/v0.27/Greaseweazle-v0.27-win.zip
-[v0.27-notes]: https://github.com/keirf/Greaseweazle/releases/tag/v0.27
+[v0.27-zip]: https://github.com/keirf/greaseweazle/releases/download/v0.27/Greaseweazle-v0.27.zip
+[v0.27-win-zip]: https://github.com/keirf/greaseweazle/releases/download/v0.27/Greaseweazle-v0.27-win.zip
+[v0.27-notes]: https://github.com/keirf/greaseweazle/releases/tag/v0.27
 
-[v0.26-zip]: https://github.com/keirf/Greaseweazle/releases/download/v0.26/Greaseweazle-v0.26.zip
-[v0.26-win-zip]: https://github.com/keirf/Greaseweazle/releases/download/v0.26/Greaseweazle-v0.26-win.zip
-[v0.26-notes]: https://github.com/keirf/Greaseweazle/releases/tag/v0.26
+[v0.26-zip]: https://github.com/keirf/greaseweazle/releases/download/v0.26/Greaseweazle-v0.26.zip
+[v0.26-win-zip]: https://github.com/keirf/greaseweazle/releases/download/v0.26/Greaseweazle-v0.26-win.zip
+[v0.26-notes]: https://github.com/keirf/greaseweazle/releases/tag/v0.26
 
-[v0.25-zip]: https://github.com/keirf/Greaseweazle/releases/download/v0.25/Greaseweazle-v0.25.zip
-[v0.25-win-zip]: https://github.com/keirf/Greaseweazle/releases/download/v0.25/Greaseweazle-v0.25-win.zip
-[v0.25-notes]: https://github.com/keirf/Greaseweazle/releases/tag/v0.25
+[v0.25-zip]: https://github.com/keirf/greaseweazle/releases/download/v0.25/Greaseweazle-v0.25.zip
+[v0.25-win-zip]: https://github.com/keirf/greaseweazle/releases/download/v0.25/Greaseweazle-v0.25-win.zip
+[v0.25-notes]: https://github.com/keirf/greaseweazle/releases/tag/v0.25
 
-[v0.24-zip]: https://github.com/keirf/Greaseweazle/releases/download/v0.24/Greaseweazle-v0.24.zip
-[v0.24-win-zip]: https://github.com/keirf/Greaseweazle/releases/download/v0.24/Greaseweazle-v0.24-win.zip
-[v0.24-notes]: https://github.com/keirf/Greaseweazle/releases/tag/v0.24
+[v0.24-zip]: https://github.com/keirf/greaseweazle/releases/download/v0.24/Greaseweazle-v0.24.zip
+[v0.24-win-zip]: https://github.com/keirf/greaseweazle/releases/download/v0.24/Greaseweazle-v0.24-win.zip
+[v0.24-notes]: https://github.com/keirf/greaseweazle/releases/tag/v0.24
 
-[v0.22-zip]: https://github.com/keirf/Greaseweazle/releases/download/v0.22/Greaseweazle-v0.22.zip
-[v0.22-win-zip]: https://github.com/keirf/Greaseweazle/releases/download/v0.22/Greaseweazle-v0.22-win.zip
-[v0.22-notes]: https://github.com/keirf/Greaseweazle/releases/tag/v0.22
+[v0.22-zip]: https://github.com/keirf/greaseweazle/releases/download/v0.22/Greaseweazle-v0.22.zip
+[v0.22-win-zip]: https://github.com/keirf/greaseweazle/releases/download/v0.22/Greaseweazle-v0.22-win.zip
+[v0.22-notes]: https://github.com/keirf/greaseweazle/releases/tag/v0.22
 
-[v0.21-zip]: https://github.com/keirf/Greaseweazle/releases/download/v0.21/Greaseweazle-v0.21.zip
-[v0.21-win-zip]: https://github.com/keirf/Greaseweazle/releases/download/v0.21/Greaseweazle-v0.21-win.zip
-[v0.21-notes]: https://github.com/keirf/Greaseweazle/releases/tag/v0.21
+[v0.21-zip]: https://github.com/keirf/greaseweazle/releases/download/v0.21/Greaseweazle-v0.21.zip
+[v0.21-win-zip]: https://github.com/keirf/greaseweazle/releases/download/v0.21/Greaseweazle-v0.21-win.zip
+[v0.21-notes]: https://github.com/keirf/greaseweazle/releases/tag/v0.21
 
-[v0.20-zip]: https://github.com/keirf/Greaseweazle/releases/download/v0.20/Greaseweazle-v0.20.zip
-[v0.20-win-zip]: https://github.com/keirf/Greaseweazle/releases/download/v0.20/Greaseweazle-v0.20-win.zip
-[v0.20-notes]: https://github.com/keirf/Greaseweazle/releases/tag/v0.20
+[v0.20-zip]: https://github.com/keirf/greaseweazle/releases/download/v0.20/Greaseweazle-v0.20.zip
+[v0.20-win-zip]: https://github.com/keirf/greaseweazle/releases/download/v0.20/Greaseweazle-v0.20-win.zip
+[v0.20-notes]: https://github.com/keirf/greaseweazle/releases/tag/v0.20
 
-[v0.19-zip]: https://github.com/keirf/Greaseweazle/releases/download/v0.19/Greaseweazle-v0.19.zip
-[v0.19-win-zip]: https://github.com/keirf/Greaseweazle/releases/download/v0.19/Greaseweazle-v0.19-win.zip
-[v0.19-notes]: https://github.com/keirf/Greaseweazle/releases/tag/v0.19
+[v0.19-zip]: https://github.com/keirf/greaseweazle/releases/download/v0.19/Greaseweazle-v0.19.zip
+[v0.19-win-zip]: https://github.com/keirf/greaseweazle/releases/download/v0.19/Greaseweazle-v0.19-win.zip
+[v0.19-notes]: https://github.com/keirf/greaseweazle/releases/tag/v0.19
 
-[v0.18-zip]: https://github.com/keirf/Greaseweazle/releases/download/v0.18/Greaseweazle-v0.18.zip
-[v0.18-win-zip]: https://github.com/keirf/Greaseweazle/releases/download/v0.18/Greaseweazle-v0.18-win.zip
-[v0.18-notes]: https://github.com/keirf/Greaseweazle/releases/tag/v0.18
+[v0.18-zip]: https://github.com/keirf/greaseweazle/releases/download/v0.18/Greaseweazle-v0.18.zip
+[v0.18-win-zip]: https://github.com/keirf/greaseweazle/releases/download/v0.18/Greaseweazle-v0.18-win.zip
+[v0.18-notes]: https://github.com/keirf/greaseweazle/releases/tag/v0.18
 
-[v0.17-zip]: https://github.com/keirf/Greaseweazle/releases/download/v0.17/Greaseweazle-v0.17.zip
-[v0.17-win-zip]: https://github.com/keirf/Greaseweazle/releases/download/v0.17/Greaseweazle-v0.17-win.zip
-[v0.17-notes]: https://github.com/keirf/Greaseweazle/releases/tag/v0.17
+[v0.17-zip]: https://github.com/keirf/greaseweazle/releases/download/v0.17/Greaseweazle-v0.17.zip
+[v0.17-win-zip]: https://github.com/keirf/greaseweazle/releases/download/v0.17/Greaseweazle-v0.17-win.zip
+[v0.17-notes]: https://github.com/keirf/greaseweazle/releases/tag/v0.17
 
-[v0.16-zip]: https://github.com/keirf/Greaseweazle/releases/download/v0.16/Greaseweazle-v0.16.zip
-[v0.16-win-zip]: https://github.com/keirf/Greaseweazle/releases/download/v0.16/Greaseweazle-v0.16-win.zip
-[v0.16-notes]: https://github.com/keirf/Greaseweazle/releases/tag/v0.16
+[v0.16-zip]: https://github.com/keirf/greaseweazle/releases/download/v0.16/Greaseweazle-v0.16.zip
+[v0.16-win-zip]: https://github.com/keirf/greaseweazle/releases/download/v0.16/Greaseweazle-v0.16-win.zip
+[v0.16-notes]: https://github.com/keirf/greaseweazle/releases/tag/v0.16
 
-[v0.15-zip]: https://github.com/keirf/Greaseweazle/releases/download/v0.15/Greaseweazle-v0.15.zip
-[v0.15-notes]: https://github.com/keirf/Greaseweazle/releases/tag/v0.15
+[v0.15-zip]: https://github.com/keirf/greaseweazle/releases/download/v0.15/Greaseweazle-v0.15.zip
+[v0.15-notes]: https://github.com/keirf/greaseweazle/releases/tag/v0.15
 
-[v0.14-zip]: https://github.com/keirf/Greaseweazle/releases/download/v0.14/Greaseweazle-v0.14.zip
-[v0.14-notes]: https://github.com/keirf/Greaseweazle/releases/tag/v0.14
+[v0.14-zip]: https://github.com/keirf/greaseweazle/releases/download/v0.14/Greaseweazle-v0.14.zip
+[v0.14-notes]: https://github.com/keirf/greaseweazle/releases/tag/v0.14
 
-[v0.13-zip]: https://github.com/keirf/Greaseweazle/releases/download/v0.13/Greaseweazle-v0.13.zip
-[v0.13-notes]: https://github.com/keirf/Greaseweazle/releases/tag/v0.13
+[v0.13-zip]: https://github.com/keirf/greaseweazle/releases/download/v0.13/Greaseweazle-v0.13.zip
+[v0.13-notes]: https://github.com/keirf/greaseweazle/releases/tag/v0.13
 
-[v0.12-zip]: https://github.com/keirf/Greaseweazle/releases/download/v0.12/Greaseweazle-v0.12.zip
-[v0.12-notes]: https://github.com/keirf/Greaseweazle/releases/tag/v0.12
+[v0.12-zip]: https://github.com/keirf/greaseweazle/releases/download/v0.12/Greaseweazle-v0.12.zip
+[v0.12-notes]: https://github.com/keirf/greaseweazle/releases/tag/v0.12
 
-[v0.11-zip]: https://github.com/keirf/Greaseweazle/releases/download/v0.11/Greaseweazle-v0.11.zip
-[v0.11-notes]: https://github.com/keirf/Greaseweazle/releases/tag/v0.11
+[v0.11-zip]: https://github.com/keirf/greaseweazle/releases/download/v0.11/Greaseweazle-v0.11.zip
+[v0.11-notes]: https://github.com/keirf/greaseweazle/releases/tag/v0.11
 
-[v0.10-zip]: https://github.com/keirf/Greaseweazle/releases/download/v0.10/Greaseweazle-v0.10.zip
-[v0.10-notes]: https://github.com/keirf/Greaseweazle/releases/tag/v0.10
+[v0.10-zip]: https://github.com/keirf/greaseweazle/releases/download/v0.10/Greaseweazle-v0.10.zip
+[v0.10-notes]: https://github.com/keirf/greaseweazle/releases/tag/v0.10
 
-[v0.9-zip]: https://github.com/keirf/Greaseweazle/releases/download/v0.9/Greaseweazle-v0.9.zip
-[v0.9-notes]: https://github.com/keirf/Greaseweazle/releases/tag/v0.9
+[v0.9-zip]: https://github.com/keirf/greaseweazle/releases/download/v0.9/Greaseweazle-v0.9.zip
+[v0.9-notes]: https://github.com/keirf/greaseweazle/releases/tag/v0.9
 
-[v0.8-zip]: https://github.com/keirf/Greaseweazle/releases/download/v0.8/Greaseweazle-v0.8.zip
-[v0.8-notes]: https://github.com/keirf/Greaseweazle/releases/tag/v0.8
+[v0.8-zip]: https://github.com/keirf/greaseweazle/releases/download/v0.8/Greaseweazle-v0.8.zip
+[v0.8-notes]: https://github.com/keirf/greaseweazle/releases/tag/v0.8
 
-[v0.7-zip]: https://github.com/keirf/Greaseweazle/releases/download/v0.7/Greaseweazle-v0.7.zip
-[v0.7-notes]: https://github.com/keirf/Greaseweazle/releases/tag/v0.7
+[v0.7-zip]: https://github.com/keirf/greaseweazle/releases/download/v0.7/Greaseweazle-v0.7.zip
+[v0.7-notes]: https://github.com/keirf/greaseweazle/releases/tag/v0.7
 
-[v0.6-zip]: https://github.com/keirf/Greaseweazle/releases/download/v0.6/Greaseweazle-v0.6.zip
-[v0.6-notes]: https://github.com/keirf/Greaseweazle/releases/tag/v0.6
+[v0.6-zip]: https://github.com/keirf/greaseweazle/releases/download/v0.6/Greaseweazle-v0.6.zip
+[v0.6-notes]: https://github.com/keirf/greaseweazle/releases/tag/v0.6
 
-[v0.5-zip]: https://github.com/keirf/Greaseweazle/releases/download/v0.5/Greaseweazle-v0.5.zip
-[v0.5-notes]: https://github.com/keirf/Greaseweazle/releases/tag/v0.5
+[v0.5-zip]: https://github.com/keirf/greaseweazle/releases/download/v0.5/Greaseweazle-v0.5.zip
+[v0.5-notes]: https://github.com/keirf/greaseweazle/releases/tag/v0.5
 
-[v0.4-zip]: https://github.com/keirf/Greaseweazle/releases/download/v0.4/Greaseweazle-v0.4.zip
-[v0.4-notes]: https://github.com/keirf/Greaseweazle/releases/tag/v0.4
+[v0.4-zip]: https://github.com/keirf/greaseweazle/releases/download/v0.4/Greaseweazle-v0.4.zip
+[v0.4-notes]: https://github.com/keirf/greaseweazle/releases/tag/v0.4
 
-[v0.3-zip]: https://github.com/keirf/Greaseweazle/releases/download/v0.3/Greaseweazle-v0.3.zip
-[v0.3-notes]: https://github.com/keirf/Greaseweazle/releases/tag/v0.3
+[v0.3-zip]: https://github.com/keirf/greaseweazle/releases/download/v0.3/Greaseweazle-v0.3.zip
+[v0.3-notes]: https://github.com/keirf/greaseweazle/releases/tag/v0.3
 
-[all]: https://github.com/keirf/Greaseweazle/releases
+[all]: https://github.com/keirf/greaseweazle/releases

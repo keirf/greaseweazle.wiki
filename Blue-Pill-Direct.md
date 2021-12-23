@@ -84,4 +84,4 @@ source.
 Connect to your host PC (Linux, Mac, Windows, etc) using a normal USB cable.
 Greaseweazle appears as a serial or modem device, depending on your OS.
 
-[hires]: https://github.com/keirf/Greaseweazle/wiki/assets/dupont.jpg
+[hires]: https://github.com/keirf/greaseweazle/wiki/assets/dupont.jpg

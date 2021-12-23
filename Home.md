@@ -14,4 +14,4 @@ V4 board and how to connect to a floppy drive.
 Greaseweazle source code, and all binary releases, are freely redistributable
 in any form. Please see the [license][COPYING].
 
-[COPYING]: https://github.com/keirf/Greaseweazle/blob/master/COPYING
+[COPYING]: https://github.com/keirf/greaseweazle/blob/master/COPYING

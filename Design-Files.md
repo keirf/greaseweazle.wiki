@@ -126,7 +126,7 @@ the manufacture of PCBs by your favourite board factory.
 
 - [Schematic, BoM, Gerbers](assets/v4_slim/v4Slim.zip)
 
-[f1plusdiy]: https://github.com/solarmon/Greaseweazle
-[f7plusdiy]: https://github.com/aerobaticant/Greaseweazle-F7-Plus
+[f1plusdiy]: https://github.com/solarmon/greaseweazle
+[f7plusdiy]: https://github.com/aerobaticant/greaseweazle-F7-Plus
 [dirtypcbs]: https://dirtypcbs.com/store/designer/details/keirfraser/6387/greaseweazle-rev-1-panel
-[pcbprojects]: https://github.com/keirf/PCB-Projects
+[pcbprojects]: https://github.com/keirf/pcbn-projects

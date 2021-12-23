@@ -1,5 +1,5 @@
 
-<img align="right" width="40%" src="https://raw.githubusercontent.com/wiki/keirf/Greaseweazle/assets/bit-shift.png">
+<img align="right" width="40%" src="https://raw.githubusercontent.com/wiki/keirf/greaseweazle/assets/bit-shift.png">
 
 When writing to a disk, some or all tracks can have **write precompensation**
 applied. This technique compensates for the tendency for consecutive flux
