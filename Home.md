@@ -1,5 +1,10 @@
-A USB interface and tool for reading and writing floppy disks in any
-format: PC, Amiga, Amstrad, all kinds of synths, and many more!
+**Greaseweazle** is a USB device and host tools allowing versatile
+floppy drive control. By extracting the raw flux transitions from a
+drive, any disk format can be captured and analysed: PC, Amiga,
+Amstrad, PDP-11, musical instruments, industrial equipment, and
+more. Greaseweazle also supports writing to floppy disks, from a range
+of image file formats including those commonly used for online
+preservation (ADF, IPF, DSK, IMG, HFE, ...).
 
 ### [Purchase a Greaseweazle](Purchase-a-Greaseweazle)
 ### [Download Greaseweazle](Downloads)
