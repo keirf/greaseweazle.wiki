@@ -1,7 +1,9 @@
 
 Official retail links for fully-assembled Greaseweazles are listed below.
 
+<!---
 - **V4:**
+--->
   - Direct worldwide sales via my [eBay store][ebay] (Zero Flux Development)
     - **Note:** I do not ship to the EU. Please use an EU reseller.
   - UK Resellers (also ship worldwide):
@@ -13,10 +15,10 @@ Official retail links for fully-assembled Greaseweazles are listed below.
     - [ultimateMiSTer.com][mister] (free shipping coupon: **KEIRFRASER**)
   - North America Resellers:
     - EmmyBearArcades: [eBay][eba-ebay], [Tindie][eba-tindie]
+<!---
 - **F7 Lightning Plus:**
   - Made to order
   - Available direct via email or [Facebook][facebook]
-<!---
 - **F7 Plus:** Created by Ant Goffart
   - Available from Ant via [SellMyRetro.com][f7plusbuy]
 --->
