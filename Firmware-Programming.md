@@ -18,7 +18,7 @@ Firstly, the V4 board must be jumpered for programming mode:
 
 Download and install the [ArteryISP software][arteryisp] (Windows only).
 
-Download the latest Greaseweazle release from [here](Downloads).
+Download the latest firmware release from [here](Download-Firmware).
 
 Connect your V4 board to the Windows host machine, and run the ArteryISP
 software.
@@ -26,7 +26,7 @@ software.
 - Confirm that the V4 board is found and listed
 - Click **Next** until you reach the screen including **Download to device**
 - Click **Download to device**
-- Click **Add** and select the **AT32F4** hex file in the **hex/** subfolder of the Greaseweazle release
+- Click **Add** and select the **at32F4** hex file in the **hex/** subfolder of the firmware release
 - Click **Next** and then **OK** at the read-protection warning that is shown
 - Click **Close**, disconnect the V4 board, remove the programming jumper
 
@@ -63,16 +63,16 @@ will destroy your STM32 chip!**
 - Download and run the ST-Link software ([STSW-LINK004](https://www.st.com/en/development-tools/stsw-link004.html)).
 - Connect your ST-Link programmer (**not** Greaseweazle!) to your Windows PC via USB.
 - Click **Connect to the target** in the ST-Link software.
-- Click **Open file**, naviugate to the **hex/** subfolder, and open the correct hex file for your board
-  - **F1** hex file for Blue Pill, **F7** hex file for F7 boards
+- Click **Open file**, navigate to the **hex/** subfolder, and open the correct hex file for your board
+  - **f1** hex file for Blue Pill, **f7** hex file for F7 boards
 - Click **Program verify**
 
 **MacOS / Linux:**
-- Download the firmware zip file from [here](Downloads).
+- Download the firmware zip file from [here](Download-Firmware).
 - Install [stlink](https://github.com/stlink-org/stlink): `brew install stlink`
 - Connect your ST-Link programmer (**not** Greaseweazle!) to your Mac via USB.
 - Identify the correct hex file for your board in the **hex/** subfolder
-  - **F1** hex file for Blue Pill, **F7** hex file for F7 boards
+  - **f1** hex file for Blue Pill, **f7** hex file for F7 boards
 - Write the file: `st-flash --reset --format ihex write filename`
 - Ensure no errors were reported
 

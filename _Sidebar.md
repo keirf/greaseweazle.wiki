@@ -1,11 +1,12 @@
 ## Getting Started
 - [**Purchase a Greaseweazle**](Purchase-a-Greaseweazle)
-- [**Download Greaseweazle**](Downloads)
+- [**Download the Host Tools**](Download-Host-Tools)
 - [Greaseweazle Models](Greaseweazle-Models)
 
 ## Building a Weazle
 - [Design Files](Design-Files)
 - [Hardware Assembly](Hardware-Assembly)
+- [Download Firmware](Download-Firmware)
 - [Firmware Programming](Firmware-Programming)
 
 ## User Installation

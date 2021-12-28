@@ -7,7 +7,7 @@ of image file formats including those commonly used for online
 preservation (ADF, IPF, DSK, IMG, HFE, ...).
 
 ### [Purchase a Greaseweazle](Purchase-a-Greaseweazle)
-### [Download Greaseweazle](Downloads)
+### [Download the Host Tools](Download-Host-Tools)
 
 ### Greaseweazle V4 Users
 
