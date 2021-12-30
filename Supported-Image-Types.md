@@ -2,11 +2,12 @@
 ### Sector Image Types
 
 Supported for read and write, with automatic verification:
-- ADF (Commodore Amiga, 880k and 1760k)
+- ADF (Commodore Amiga, 880k and 1760k; Acorn ADFS)
 - ADS, ADM, ADL (Acorn ADFS)
 - DSD, SSD (Acorn DFS)
 - D81 (Commodore 64 1581)
 - IMG, IMA (IBM MFM Raw Sector)
+- SF7 (Sega SF-7000)
 - ST (Atari ST)
 
 ### Write-Only Image Types
