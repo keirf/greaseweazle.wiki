@@ -18,7 +18,7 @@ Firstly, the V4 board must be jumpered for programming mode:
 
 Download and install the [ArteryISP software][arteryisp] (Windows only).
 
-Download the latest firmware release from [here](Download-Firmware).
+Download the latest firmware release from [here][dlfw].
 
 Connect your V4 board to the Windows host machine, and run the ArteryISP
 software.
@@ -59,7 +59,7 @@ GND   | GND | GND
 will destroy your STM32 chip!**
 
 **Windows:**
-- Download the firmware zip file from [here](Download).
+- Download the latest firmware zip file from [here][dlfw].
 - Download and run the ST-Link software ([STSW-LINK004](https://www.st.com/en/development-tools/stsw-link004.html)).
 - Connect your ST-Link programmer (**not** Greaseweazle!) to your Windows PC via USB.
 - Click **Connect to the target** in the ST-Link software.
@@ -68,7 +68,7 @@ will destroy your STM32 chip!**
 - Click **Program verify**
 
 **MacOS / Linux:**
-- Download the firmware zip file from [here](Download-Firmware).
+- Download the latest firmware zip file from [here][dlfw].
 - Install [stlink](https://github.com/stlink-org/stlink): `brew install stlink`
 - Connect your ST-Link programmer (**not** Greaseweazle!) to your Mac via USB.
 - Identify the correct hex file for your board in the **hex/** subfolder
@@ -77,3 +77,4 @@ will destroy your STM32 chip!**
 - Ensure no errors were reported
 
 [arteryisp]: https://www.arterychip.com/download/Artery_ISP_Programmer_V1.5.47.zip
+[dlfw]: https://github.com/keirf/greaseweazle-firmware/releases/latest

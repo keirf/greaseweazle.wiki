@@ -6,7 +6,6 @@
 ## Building a Weazle
 - [Design Files](Design-Files)
 - [Hardware Assembly](Hardware-Assembly)
-- [Download Firmware](Download-Firmware)
 - [Firmware Programming](Firmware-Programming)
 
 ## User Installation
