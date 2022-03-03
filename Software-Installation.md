@@ -90,7 +90,7 @@ gw info
 If you install the Ubuntu udev rules, Greaseweazle should also appear
 as **/dev/greaseweazle** (this is a symlink to the correct ttyACM device).
 
-[fmffgui]: https://www.dropbox.com/sh/nkbh6rybz73p8cy/AABYCyAZZTzMx4N2_j0qdjKUa?dl=0&lst
+[fmffgui]: https://github.com/FrankieTheFluff/FluxMyFluffyFloppy
 [ggui]: https://desertsagesolutions.com/greaseweazlegui
 [bitarray]: https://www.lfd.uci.edu/~gohlke/pythonlibs/#bitarray
 [zadig]: https://zadig.akeo.ie/
