@@ -19,8 +19,7 @@ Installed automatically. No further steps required.
 Download version 4.2 for Mac OS X
 ([ipflib42_macosx-universal.dmg.zip][sps-mac]).
 
-Copy the `CAPSImage.framework` folder to the Greaseweazle folder, or
-to `/Library/Frameworks`.
+Copy the `CAPSImage.framework` folder to `/Library/Frameworks`.
 
 When you first attempt to use the library you may see a dialog appear stating
 *"CAPSImage.framework" cannot be opened because the developer cannot be
@@ -33,12 +32,17 @@ verified*. In this case:
 
 Download version 4.2 for 32-bit ([ipflib42_linux-i686.tar.gz][sps-linux32])
 or 64-bit ([ipflib42_linux-x86_64.tar.gz][sps-linux64]) Linux as appropriate.
-The file `libcapsimage.so.4.2` must be placed in the Greaseweazle folder, or
-in a standard system-wide location. To install system-wide, for example
-(as root):
+The file `libcapsimage.so.4.2` should be installed to a standard system-wide
+location. For example (as root):
 ```
 cp libcapsimage.so.4.2 /usr/lib
 ldconfig
+```
+Alternatively set environment variable `LD_LIBRARY_PATH` to the location
+of the library. For example, if the library is in the current working
+directory:
+```
+export LD_LIBRARY_PATH=`pwd`
 ```
 
 [sps]: http://softpres.org/download

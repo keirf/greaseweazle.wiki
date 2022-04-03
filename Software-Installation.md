@@ -1,9 +1,5 @@
 
-First [download](Download-Host-Tools) the Greaseweazle host
-software. These instructions assume that command-line steps listed
-below are executed from within the unzipped Greaseweazle folder.
-
-Further steps depend on your host OS:
+Installation steps depend on your host OS:
 - [Windows](#windows)
 - [macOS](#macos)
 - [Linux](#linux)
@@ -11,7 +7,9 @@ Further steps depend on your host OS:
 ## Windows
 
 Greaseweazle is packaged as a Windows executable, hence there are no
-extra application components to download or install.
+extra application components to download or install. Simply
+[download](Download-Host-Tools) the Greaseweazle host software, unzip,
+and run it in place from a CMD window.
 
 Greaseweazle uses Microsoft's **usbser.sys** device driver. The steps
 to install the driver depend on your Windows OS version.
@@ -40,41 +38,44 @@ in a Windows GUI wrapper. There are two available, maintained by third parties:
 
 ## macOS
 
-Download and run the Python v3 installer. Then, in a Terminal,
-run the Greaseweazle tools setup script:
+Greaseweazle tools are installed as a Python 3 package from the command line.
+For example, to install the latest release into a Python 3 environment:
 ```
-./scripts/setup.sh
+python3 -m pip install git+https://github.com/keirf/greaseweazle@latest
+```
+
+Alternatively, [download](Download-Host-Tools) and unzip the source release
+and install from local tarball:
+```
+python3 -m pip install greaseweazle-tools-0.40/greaseweazle-0.40.tar.gz
 ```
 
 When you connect Greaseweazle it will automatically appear as a
-**/dev/cu.usbmodem** device. To test correct connection to Greaseweazle
-hardware:
+**/dev/cu.usbmodem** device.
+
+To test correct connection to Greaseweazle hardware:
 ```
 gw info
 ```
 
-**Big Sur (macOS v11.0):** The latest macOS release breaks older
-versions of pyserial and you may need to upgrade:
-```
-python3 -m pip install --user --upgrade pyserial
-```
-
 ## Linux
 
-The Greaseweazle control program requires Python v3 to be installed.
-For example, on Ubuntu:
+Greaseweazle tools are installed as a Python 3 package from the command line.
+For example, to install the latest release into a Python 3 environment:
 ```
-sudo apt install gcc python3
+python3 -m pip install git+https://github.com/keirf/greaseweazle@latest
 ```
 
-Now run the Greaseweazle tools setup script:
+Alternatively, [download](Download-Host-Tools) and unzip the source release
+and install from local tarball:
 ```
-./scripts/setup.sh
+python3 -m pip install greaseweazle-tools-0.40/greaseweazle-0.40.tar.gz
 ```
 
 To make the Greaseweazle device accessible as a normal user, and to
 avoid conflicts with ModemManager under Ubuntu Linux, you need
-to add some udev rules:
+to add some udev rules (included in the
+[release download](Download-Host-Tools)):
 ```
 sudo cp scripts/49-greaseweazle.rules /etc/udev/rules.d/.
 sudo udevadm control --reload-rules && udevadm trigger
