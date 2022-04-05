@@ -39,15 +39,22 @@ in a Windows GUI wrapper. There are two available, maintained by third parties:
 ## macOS
 
 Greaseweazle tools are installed as a Python 3 package from the command line.
-For example, to install the latest release into a Python 3 environment:
+
+To install Python 3 and Xcode tools:
 ```
-python3 -m pip install git+https://github.com/keirf/greaseweazle@latest
+$ xcode-select --install
+$ brew install python@3.10
+```
+
+To install the latest Greaseweazle release into a Python 3 environment:
+```
+$ python3 -m pip install git+https://github.com/keirf/greaseweazle@latest
 ```
 
 Alternatively, [download](Download-Host-Tools) and unzip the source release
 and install from local tarball:
 ```
-python3 -m pip install greaseweazle-tools-0.40/greaseweazle-0.40.tar.gz
+$ python3 -m pip install greaseweazle-tools-0.40/greaseweazle-0.40.tar.gz
 ```
 
 When you connect Greaseweazle it will automatically appear as a
@@ -55,21 +62,27 @@ When you connect Greaseweazle it will automatically appear as a
 
 To test correct connection to Greaseweazle hardware:
 ```
-gw info
+$ gw info
 ```
 
 ## Linux
 
 Greaseweazle tools are installed as a Python 3 package from the command line.
-For example, to install the latest release into a Python 3 environment:
+
+To install Python 3 and C compiler on Ubuntu and other Debian-derived Linux:
 ```
-python3 -m pip install git+https://github.com/keirf/greaseweazle@latest
+$ sudo apt install gcc python3-pip
+```
+
+To install the latest Greaseweazle release into a Python 3 environment:
+```
+$ python3 -m pip install git+https://github.com/keirf/greaseweazle@latest
 ```
 
 Alternatively, [download](Download-Host-Tools) and unzip the source release
 and install from local tarball:
 ```
-python3 -m pip install greaseweazle-tools-0.40/greaseweazle-0.40.tar.gz
+$ python3 -m pip install greaseweazle-tools-0.40/greaseweazle-0.40.tar.gz
 ```
 
 To make the Greaseweazle device accessible as a normal user, and to
@@ -77,15 +90,15 @@ avoid conflicts with ModemManager under Ubuntu Linux, you need
 to add some udev rules (included in the
 [release download](Download-Host-Tools)):
 ```
-sudo cp scripts/49-greaseweazle.rules /etc/udev/rules.d/.
-sudo udevadm control --reload-rules && udevadm trigger
+$ sudo cp scripts/49-greaseweazle.rules /etc/udev/rules.d/.
+$ sudo udevadm control --reload-rules && udevadm trigger
 ```
 
 When you connect Greaseweazle it will automatically appear as a
 **/dev/ttyACM** device (typically **/dev/ttyACM0**). To test correct
 connection to Greaseweazle hardware:
 ```
-gw info
+$ gw info
 ```
 
 If you install the Ubuntu udev rules, Greaseweazle should also appear
