@@ -51,9 +51,15 @@ To install the latest Greaseweazle release into a Python 3 environment:
 $ python3 -m pip install git+https://github.com/keirf/greaseweazle@latest
 ```
 
-Alternatively, [download](Download-Host-Tools), unzip and install:
+Alternatively, [download](Download-Host-Tools) and install the zip:
 ```
-$ python3 -m pip install .
+$ python3 -m pip install greaseweazle-0.42.zip
+```
+
+Or [download](Download-Host-Tools), unzip, and then install from the
+unzipped folder:
+```
+$ cd greaseweazle-0.42 && python3 -m pip install .
 ```
 
 When you connect Greaseweazle it will automatically appear as a
@@ -78,9 +84,15 @@ To install the latest Greaseweazle release into a Python 3 environment:
 $ python3 -m pip install git+https://github.com/keirf/greaseweazle@latest
 ```
 
-Alternatively, [download](Download-Host-Tools), unzip and install:
+Alternatively, [download](Download-Host-Tools) and install the zip:
 ```
-$ python3 -m pip install .
+$ python3 -m pip install greaseweazle-0.42.zip
+```
+
+Or [download](Download-Host-Tools), unzip, and then install from the
+unzipped folder:
+```
+$ cd greaseweazle-0.42 && python3 -m pip install .
 ```
 
 To make the Greaseweazle device accessible as a normal user, and to
