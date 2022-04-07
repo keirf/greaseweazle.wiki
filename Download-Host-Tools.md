@@ -1,15 +1,14 @@
 ## Latest Greaseweazle Host Tools Release
 
-- **0.41** [(Release Notes)][0.41-notes]
-  - **Windows** [(greaseweazle-tools-0.41-win.zip)][0.41-win-zip]
-  - **Mac, Linux** [(greaseweazle-tools-0.41.zip)][0.41-zip]
+- **0.42** [(Release Notes)][0.42-notes]
+  - **Windows** [(greaseweazle-0.42-win.zip)][0.42-win-zip]
+  - **Mac, Linux** [(greaseweazle-0.42.zip)][0.42-zip]
 
 **New Users:**
-1. **Download** the correct ZIP file for your OS
-2. [**Purchase**](Purchase-a-Greaseweazle) your Greaseweazle
+1. [**Purchase**](Purchase-a-Greaseweazle) your Greaseweazle
 (or [**Build**](Hardware-Assembly) and [**Flash**](Firmware-Programming) a DIY Greaseweazle)
-3. [**Set up**](Hardware-Setup) your hardware
-4. [**Install**](Software-Installation) the software
+2. [**Set up**](Hardware-Setup) your hardware
+3. [**Install**](Software-Installation) the software
 
 ## Selected Old Releases
 
@@ -73,9 +72,9 @@
 - **0.4**: [(Download)][v0.4-zip] [(Notes)][v0.4-notes]
 - **0.3**: [(Download)][v0.3-zip] [(Notes)][v0.3-notes]
 
-[0.41-zip]: https://github.com/keirf/greaseweazle/releases/download/v0.41/greaseweazle-tools-0.41.zip
-[0.41-win-zip]: https://github.com/keirf/greaseweazle/releases/download/v0.41/greaseweazle-tools-0.41-win.zip
-[0.41-notes]: https://github.com/keirf/greaseweazle/releases/tag/v0.41
+[0.42-zip]: https://github.com/keirf/greaseweazle/releases/download/v0.42/greaseweazle-0.42.zip
+[0.42-win-zip]: https://github.com/keirf/greaseweazle/releases/download/v0.42/greaseweazle-0.42-win.zip
+[0.42-notes]: https://github.com/keirf/greaseweazle/releases/tag/v0.42
 
 [v0.39-zip]: https://github.com/keirf/greaseweazle/releases/download/v0.39/greaseweazle-tools-v0.39.zip
 [v0.39-win-zip]: https://github.com/keirf/greaseweazle/releases/download/v0.39/greaseweazle-tools-v0.39-win.zip
