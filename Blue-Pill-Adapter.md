@@ -17,8 +17,7 @@ following parts:
 - STM32 "Blue Pill" board
 - Adapter PCB
 - 2.54mm-pitch Male Header Pins
-- 4 x 0805 1k resistors (optional)
-- 1 x 0805 1.5k resistor (optional)
+- 4 x 0805 1k resistors
 
 The "Blue Pill" is available very cheaply from many Chinese Ebay
 sellers for less than £2 including postage. The best search term is
@@ -61,20 +60,10 @@ the five-to-a-panel design (as in the DirtyPCBs store link) is under
 
 ## SMT Assembly
 
-First, solder the optional 0805 resistors to the adapter PCB. The four 1k
-resistors are highly recommended, and must be installed as a complete set
-of four, or else omitted entirely.
+Solder four 1k 0805 resistors to the adapter PCB, skipping the
+location marked **USBPU**.
 
 ![Blue Pill resistors](assets/adapter_rev1/01_resistors.jpg)
-
-The optional 1.5k resistor is placed at the location marked **USBPU**
-and replaces R10 on the Blue Pill: You **must** remove R10 if you
-install this resistor.  An easy method is to add solder to both sides
-of R10, and then alternate your soldering iron from side to side while
-applying light sideways pressure with tweezers until the resistor
-moves.
-
-![Blue Pill R10](assets/adapter_rev1/02_r10_removed.jpg)
 
 ## Through-Hole Assembly
 
