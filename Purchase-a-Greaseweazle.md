@@ -6,14 +6,16 @@ Official retail links for fully-assembled Greaseweazles are listed below.
 --->
   - Direct worldwide sales via my [eBay store][ebay] (Zero Flux Development)
     - **Note:** I do not ship to the EU. Please use an EU reseller.
-  - UK Resellers (also ship worldwide):
+  - UK:
     - [AmigaKit][amigakit]
     - [RetroEZ][retroez]
     - [RetroPassion][retropassion]
-  - EU Resellers (also ship worldwide):
-    - [Sordan.ie][sordan]
-    - [ultimateMiSTer.com][mister] (free shipping coupon: **KEIRFRASER**)
-  - North America Resellers:
+  - EU:
+    - [amigastore.eu][amigastore]
+    - [Sordan][sordan]
+    - [ultimateMiSTer][mister] (free shipping coupon: **KEIRFRASER**)
+  - North America:
+    - [Decromancer][decromancer]
     - EmmyBearArcades: [eBay][eba-ebay], [Tindie][eba-tindie]
 <!---
 - **F7 Lightning Plus:**
@@ -22,6 +24,9 @@ Official retail links for fully-assembled Greaseweazles are listed below.
 - **F7 Plus:** Created by Ant Goffart
   - Available from Ant via [SellMyRetro.com][f7plusbuy]
 --->
+
+Although listed by region, most resellers will ship worldwide.
+
 [facebook]: https://www.facebook.com/groups/greaseweazle/
 [f7plusbuy]: https://sellmyretro.com/offer/details/43881
 [ebay]: https://www.ebay.co.uk/usr/zeroflux?mkcid=1&mkrid=710-53481-19255-0&siteid=3&campid=5338910347&customid=&toolid=10001&mkevt=1
@@ -32,3 +37,5 @@ Official retail links for fully-assembled Greaseweazles are listed below.
 [retropassion]: https://www.retropassion.co.uk/product/greaseweazle/
 [eba-ebay]: https://www.ebay.com/str/emmybeararcadeshackerlan?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5338910347&customid=&toolid=10001&mkevt=1
 [eba-tindie]: https://www.tindie.com/stores/emmybeararcades/
+[amigastore]: https://amigastore.eu/en/894-greaseweazle-v4.html
+[decromancer]: https://decromancer.ooo/greaseweazle/
