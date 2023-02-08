@@ -36,6 +36,9 @@ is available under *greaseweazle/*, the Amstrad design under *gw-26/*, and
 the five-to-a-panel design (as in the DirtyPCBs store link) is under
 *panels/GW*. You will need to use KiCad to generate Gerbers.
 
+**Schematic:** You can design your own adapter board based on the
+original schematic ([PDF](assets/f1_schematic.pdf)).
+
 ## F7 v1
 
 Thanks to George R. Mezzomo for the hardware layouts and collaboration on
@@ -129,4 +132,4 @@ the manufacture of PCBs by your favourite board factory.
 [f1plusdiy]: https://github.com/solarmon/greaseweazle
 [f7plusdiy]: https://github.com/aerobaticant/greaseweazle-F7-Plus
 [dirtypcbs]: https://dirtypcbs.com/store/designer/details/keirfraser/6387/greaseweazle-rev-1-panel
-[pcbprojects]: https://github.com/keirf/pcbn-projects
+[pcbprojects]: https://github.com/keirf/pcb-projects
