@@ -8,6 +8,7 @@ Official retail links for fully-assembled Greaseweazles are listed below.
     - **Note:** I do not ship to the EU. Please use an EU reseller.
   - UK:
     - [AmigaKit][amigakit]
+    - Retro Ready: [webstore][retroready], [ebay][retroready-ebay]
     - [RetroEZ][retroez]
     - [RetroPassion][retropassion]
   - EU:
@@ -16,9 +17,9 @@ Official retail links for fully-assembled Greaseweazles are listed below.
     - [ultimateMiSTer][mister] (free shipping coupon: **KEIRFRASER**)
   - North America:
     - [Decromancer][decromancer]
-    - EmmyBearArcades: [eBay][eba-ebay], [Tindie][eba-tindie]
+    - EmmyBearArcades: [ebay][eba-ebay], [tindie][eba-tindie]
   - Australia:
-    - EmmyBearArcades: [Tindie][eba-tindie]
+    - EmmyBearArcades: [tindie][eba-tindie]
 <!---
 - **F7 Lightning Plus:**
   - Made to order
@@ -35,6 +36,8 @@ Although listed by region, most resellers will ship worldwide.
 [sordan]: https://www.sordan.ie/product/1003/greaseweazle-v4-usb-floppy-adapter-flux-reader-writer/
 [mister]: https://ultimatemister.com/product/greaseweazle-v4-usb-floppy-adapter-flux-reader-writer
 [amigakit]: https://amigakit.amiga.store/greaseweazle-p-91279.html
+[retroready]: https://retroready.one
+[retroready-ebay]: https://www.ebay.co.uk/sch/i.html?_ssn=retro_ready_one
 [retroez]: https://www.retroez.com/store/Greaseweazle-V4-USB-Floppy-Adapter-Flux-Reader-Writer-p381405857
 [retropassion]: https://www.retropassion.co.uk/product/greaseweazle/
 [eba-ebay]: https://www.ebay.com/str/emmybeararcadeshackerlan?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5338910347&customid=&toolid=10001&mkevt=1
