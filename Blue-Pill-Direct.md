@@ -3,6 +3,10 @@
 - [Floppy Drive](#floppy-drive)
 - [Host PC](#host-pc)
 
+This method is *deprecated** and **unreliable** due to use of weak
+Dupont connections. Do not expect support if your direct-connection
+setup doesn't work!
+
 ## Parts List
 
 Directly connecting a "Blue Pill" to your floppy drive requires the

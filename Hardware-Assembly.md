@@ -2,9 +2,6 @@
 Model-specific assembly instructions.
 
 - [**F1 "Blue Pill": Adapter Board**](Blue-Pill-Adapter)
-  - Connects a Blue Pill to your floppy drive via a small adapter board.
-- [**F1 "Blue Pill": Direct Connection**](Blue-Pill-Direct)
-  - Connects a Blue Pill directly to your floppy drive using jumper wires.
 - [**F7 Lightning Plus**](F7-Lightning-Plus-Assembly)
 
 ### Archive
