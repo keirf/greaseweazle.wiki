@@ -44,6 +44,7 @@ To install Python 3 and Xcode tools:
 ```
 $ xcode-select --install
 $ brew install python@3.10
+$ python3 -m pip install setuptools_scm
 ```
 
 To install the latest Greaseweazle release into a Python 3 environment:
@@ -77,6 +78,7 @@ Greaseweazle tools are installed as a Python 3 package from the command line.
 To install Python 3 and C compiler on Ubuntu and other Debian-derived Linux:
 ```
 $ sudo apt install gcc python3-pip
+$ python3 -m pip install setuptools_scm
 ```
 
 To install the latest Greaseweazle release into a Python 3 environment:
