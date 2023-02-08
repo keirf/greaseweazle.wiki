@@ -16,7 +16,9 @@ Firstly, the V4 board must be jumpered for programming mode:
 - **V4:** Place a jumper across DFU and 3V3 pins on the 12-pin header block
 - **V4 Slim:** Place a jumper across the BOOT pins on the 6-pin header block
 
-Download and install the [ArteryISP software][arteryisp] (Windows only).
+Download and install the [ArteryISP software][arteryisp] (Windows
+only) via the **Resources** -> **Tools** -> **ISP** download
+link (described as *In-System-Programming tool supporting AT32 MCU*).
 
 Download the latest firmware release from [here][dlfw].
 
@@ -76,5 +78,5 @@ will destroy your STM32 chip!**
 - Write the file: `st-flash --reset --format ihex write filename`
 - Ensure no errors were reported
 
-[arteryisp]: https://www.arterychip.com/download/Artery_ISP_Programmer_V1.5.47.zip
+[arteryisp]: https://www.arterytek.com/en/product/AT32F435.jsp
 [dlfw]: https://github.com/keirf/greaseweazle-firmware/releases/latest
