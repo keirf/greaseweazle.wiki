@@ -6,8 +6,8 @@ more. Greaseweazle also supports writing to floppy disks, from a range
 of image file formats including those commonly used for online
 preservation (ADF, IPF, DSK, IMG, HFE, ...).
 
-### [Purchase a Greaseweazle](Purchase-a-Greaseweazle)
-### [Download the Host Tools](Download-Host-Tools)
+### [Purchase a Greaseweazle][Purchase]
+### [Download the Host Tools][Download]
 
 ### Greaseweazle V4 Users
 
@@ -19,4 +19,6 @@ V4 board and how to connect to a floppy drive.
 Greaseweazle source code, and all binary releases, are freely redistributable
 in any form. Please see the [license][COPYING].
 
+[Purchase]: https://github.com/keirf/greaseweazle/wiki/Purchase-a-Greaseweazle
+[Download]: https://github.com/keirf/greaseweazle/wiki/Download-Host-Tools
 [COPYING]: https://github.com/keirf/greaseweazle/blob/master/COPYING
