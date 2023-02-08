@@ -22,26 +22,31 @@ $ make dist
 ```
 
 If you wish to build firmware incrementally, for example for development
-testing, then you must specify which Greaseweazle model you wish to
-build for (F1, F7, or V4 lines):
+testing, then you can build all targets as follows (you can modify or
+remove the `-j8` parameter to adjust build parallelism):
 ```
-$ make mcu=stm32f1
-$ make mcu=stm32f7
-$ make mcu=at32f4
+$ make -j8
 ```
 
-This will produce a HEX file for flashing to your Greaseweazle via
-serial or ST-Link. The `serial` and `ocd` build targets may be
+You will now find HEX files for flashing at:
+```
+out/<mcu>/<level>/greaseweazle/target.hex
+<mcu> := at32f4 | stm32f1 | stm32f7
+<level> := debug | prod
+```
+
+You can flash the relevant HEX to your Greaseweazle via
+serial or ST-Link. The `flash` and `ocd` build targets may be
 useful for automatically doing this on Linux, via
 serial adapter or OpenOCD/ST-Link.
 
 If you require debug logging over the serial line at 3Mbaud then
-additionally specify `debug=y` when building.
+use the HEX file within the relevant `debug` folder.
 
-For example, to build the F7 firmware with debug logging, and automatically
-Flash an attached Greaseweazle via ST-Link and OpenOCD:
+For example, to build and automatically flash the F7 firmware with
+debug logging to an attached Greaseweazle via ST-Link and OpenOCD:
 ```
-$ make mcu=stm32f7 debug=y ocd
+$ make -j8 ocd target=stm32f7/debug
 ```
 
 ### Host Tools
