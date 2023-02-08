@@ -16,10 +16,15 @@ Installed automatically. No further steps required.
 
 ## macOS
 
-Download version 4.2 for Mac OS X
+**Intel:**
+1. Download version 4.2 for Mac OS X
 ([ipflib42_macosx-universal.dmg.zip][sps-mac]).
+2. Copy the `CAPSImage.framework` folder to `/Library/Frameworks`.
 
-Copy the `CAPSImage.framework` folder to `/Library/Frameworks`.
+**M1, M2 (ARM64):**
+1. Download version 5.1 for Mac OS X on ARM64
+([CAPSImg_5.1.3_macOS_ARM64.tar.xz][fsuae-macos]).
+2. Copy the `CAPSImg.framework` folder to `/Library/Frameworks`.
 
 When you first attempt to use the library you may see a dialog appear stating
 *"CAPSImage.framework" cannot be opened because the developer cannot be
@@ -50,3 +55,4 @@ export LD_LIBRARY_PATH=`pwd`
 [sps-mac]: http://softpres.org/_media/files:ipflib42_macosx-universal.dmg.zip
 [sps-linux32]: http://softpres.org/_media/files:ipflib42_linux-i686.tar.gz
 [sps-linux64]: http://softpres.org/_media/files:ipflib42_linux-x86_64.tar.gz
+[fsuae-macos]: https://fs-uae.net/download#macosx
