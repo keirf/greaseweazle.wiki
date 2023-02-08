@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/wiki/keirf/greaseweazle/assets/banner.jpg">
+
 **Greaseweazle** is a USB device and host tools allowing versatile
 floppy drive control. By extracting the raw flux transitions from a
 drive, any disk format can be captured and analysed: PC, Amiga,
