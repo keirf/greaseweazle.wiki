@@ -4,9 +4,8 @@ Official retail links for fully-assembled Greaseweazles are listed below.
 <!---
 - **V4:**
 --->
-  - Direct worldwide sales via my [eBay store][ebay] (Zero Flux Development)
-    - **Note:** I do not ship to the EU. Please use an EU reseller.
   - UK:
+    - Direct sales via my [ebay store][ebay] (Zero Flux Development)
     - [AmigaKit][amigakit]
     - Retro Ready: [webstore][retroready], [ebay][retroready-ebay]
     - [RetroEZ][retroez]
