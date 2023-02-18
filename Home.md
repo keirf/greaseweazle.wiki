@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/wiki/keirf/greaseweazle/assets/banner.jpg">
+<img src="https://raw.githubusercontent.com/wiki/keirf/greaseweazle/assets/banner2.jpg">
 
 **Greaseweazle** is a USB device and host tools allowing versatile
 floppy drive control. By extracting the raw flux transitions from a
