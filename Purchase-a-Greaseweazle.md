@@ -17,8 +17,10 @@ Official retail links for fully-assembled Greaseweazles are listed below.
   - North America:
     - [Decromancer][decromancer]
     - EmmyBearArcades: [ebay][eba-ebay], [tindie][eba-tindie]
+<!---
   - Australia:
     - EmmyBearArcades: [tindie][eba-tindie]
+--->
 <!---
 - **F7 Lightning Plus:**
   - Made to order
