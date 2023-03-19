@@ -14,9 +14,9 @@ and run it in place from a CMD window.
 Greaseweazle uses Microsoft's **usbser.sys** device driver. The steps
 to install the driver depend on your Windows OS version.
 
-**Windows 10:** The correct driver is automatically installed.
+**Windows 10 & 11:** The correct driver is automatically installed.
 
-**Windows 7 & 8:** The driver must be manually installed as follows:
+**Windows 8.1:** The driver must be manually installed as follows:
 1. Download and install [**Zadig**][zadig]
 2. Connect Greaseweazle via USB
 3. Start Zadig
