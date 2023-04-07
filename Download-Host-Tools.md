@@ -1,8 +1,8 @@
 ## Latest Greaseweazle Host Tools Release
 
-- **1.9** [(Release Notes)][1.9-notes]
-  - **Windows** [(greaseweazle-1.9-win.zip)][1.9-win-zip]
-  - **Mac, Linux** [(greaseweazle-1.9.zip)][1.9-zip]
+- **1.10** [(Release Notes)][1.10-notes]
+  - **Windows** [(greaseweazle-1.10-win.zip)][1.10-win-zip]
+  - **Mac, Linux** [(greaseweazle-1.10.zip)][1.10-zip]
 
 **New Users:**
 1. [**Purchase**](Purchase-a-Greaseweazle) your Greaseweazle
@@ -12,6 +12,8 @@
 
 ## Selected Old Releases
 
+- **1.9**: [(Windows)][1.9-win-zip] [(Mac,Linux)][1.9-zip]
+  [(Notes)][1.9-notes]
 - **1.8**: [(Windows)][1.8-win-zip] [(Mac,Linux)][1.8-zip]
   [(Notes)][1.8-notes]
 - **1.7**: [(Windows)][1.7-win-zip] [(Mac,Linux)][1.7-zip]
@@ -89,6 +91,10 @@
 - **0.5**: [(Download)][v0.5-zip] [(Notes)][v0.5-notes]
 - **0.4**: [(Download)][v0.4-zip] [(Notes)][v0.4-notes]
 - **0.3**: [(Download)][v0.3-zip] [(Notes)][v0.3-notes]
+
+[1.10-zip]: https://github.com/keirf/greaseweazle/releases/download/v1.10/greaseweazle-1.10.zip
+[1.10-win-zip]: https://github.com/keirf/greaseweazle/releases/download/v1.10/greaseweazle-1.10-win.zip
+[1.10-notes]: https://github.com/keirf/greaseweazle/releases/tag/v1.10
 
 [1.9-zip]: https://github.com/keirf/greaseweazle/releases/download/v1.9/greaseweazle-1.9.zip
 [1.9-win-zip]: https://github.com/keirf/greaseweazle/releases/download/v1.9/greaseweazle-1.9-win.zip
