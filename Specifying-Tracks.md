@@ -1,6 +1,6 @@
 
 The read, write and erase commands can all act on a specified set of
-disk tracks. The format specifier is presented by **--track=** and can
+disk tracks. The format specifier is presented by **--tracks=** and can
 contain any of the following elements:
 - **c=\<set\>**: Set of cylinders to access
 - **h=\<set\>**: Set of heads (sides) to access
