@@ -71,6 +71,17 @@ To test correct connection to Greaseweazle hardware:
 $ gw info
 ```
 
+### Troubleshooting
+
+Running `gw` may generate an error ending with the following line:
+```
+ImportError: urllib3 v2.0 only supports OpenSSL 1.1.1+, [...]
+```
+Fix this by downgrading urllib3 to v1.x:
+```
+python3 -m pip install "urllib3<2"
+```
+
 ## Linux
 
 Greaseweazle tools are installed as a Python 3 package from the command line.
@@ -115,6 +126,17 @@ $ gw info
 
 If you install the Ubuntu udev rules, Greaseweazle should also appear
 as **/dev/greaseweazle** (this is a symlink to the correct ttyACM device).
+
+### Troubleshooting
+
+Running `gw` may generate an error ending with the following line:
+```
+ImportError: urllib3 v2.0 only supports OpenSSL 1.1.1+, [...]
+```
+Fix this by downgrading urllib3 to v1.x:
+```
+python3 -m pip install "urllib3<2"
+```
 
 [fmffgui]: https://github.com/FrankieTheFluff/FluxMyFluffyFloppy
 [ggui]: https://desertsagesolutions.com/greaseweazlegui

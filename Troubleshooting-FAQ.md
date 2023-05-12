@@ -36,3 +36,5 @@
   - For further info please
   see the documentation for [Drive Select](Drive-Select).
 
+- **Commands fail with 'ImportError: urllib3 v2.0 only supports OpenSSL 1.1.1+, [...]'**
+  - Downgrade Python's urllib3 to v1.x. For example: `python3 -m pip install "urllib3<2"`
