@@ -28,7 +28,14 @@ as [FDADAP](http://www.dbit.com/fdadap.html).
 
 ### Floppy data cable
 
-Your drive connects to Greaseweazle using a standard 34-pin ribbon cable.
+Your drive connects to Greaseweazle using a standard 34-pin ribbon
+cable. If your cable will not plug into the V4, note that some cables
+have a blocked pin at each end: pin 5 at the Greaseweazle, and pin 3
+at the drive connector.  You can fix this by drilling out the cable's
+blocked pin 5, or by carefully cutting and removing pin 5 from the
+Greaseweazle connector, or by rooting around for a 34-pin cable without
+blocked pins.
+
 By default the V4 boards acts like an IBM-PC controller addressing **Drive A**:
 This assumes a PC floppy drive and a ribbon cable with a 'twist' on pins
 10-16.
