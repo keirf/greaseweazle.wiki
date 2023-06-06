@@ -12,6 +12,8 @@
   resistor between **A12** and **A0**.
   - **F1 only:** Be aware of [STM32 fake chips](STM32-Fakes) which do
       not work properly.
+  - **Linux only:** Have you previously installed Kryoflux software? Then
+      please [read this](https://github.com/keirf/greaseweazle/discussions/312).
 
 - **Greaseweazle blinks the activity LED and is not detected via USB**
   - Greaseweazle performs a power-on self test and blinks a diagnostic
