@@ -11,6 +11,9 @@ Design files for all Greaseweazle boards are linked below:
 - [V4](#v4)
 - [V4 Slim](#v4-slim)
 
+Test jig for F7 v3, F7 Lightning Plus, V4, V4.1, F1 Plus:
+- [Test Jig v2.1](#test-jig-v21)
+
 External links to design files for third-party boards:
 - [F1 Plus][f1plusdiy]
 - [F7 Plus][f7plusdiy]
@@ -101,7 +104,7 @@ Thanks to George R. Mezzomo for the hardware layout and collaboration on
 schematic design. These designs may be freely reproduced: for example, in
 the manufacture of PCBs by your favourite board factory.
 
-- [Schematic, BoM, Gerbers](assets/f7_lightning_plus/f7_lightning_plus.zip)
+- [Assets](assets/f7_lightning_plus/f7_lightning_plus.zip)
 
 ## F7 Slim
 
@@ -119,7 +122,7 @@ Thanks to George R. Mezzomo for the hardware layout and collaboration on
 schematic design. These designs may be freely reproduced: for example, in
 the manufacture of PCBs by your favourite board factory.
 
-- [Schematic, BoM, Gerbers](assets/v4/GW_V4_210511.zip)
+- [Assets](assets/v4/GW_V4_210511.zip)
 
 ## V4 Slim
 
@@ -127,7 +130,15 @@ Thanks to George R. Mezzomo for the hardware layout and collaboration on
 schematic design. These designs may be freely reproduced: for example, in
 the manufacture of PCBs by your favourite board factory.
 
-- [Schematic, BoM, Gerbers](assets/v4_slim/v4Slim.zip)
+- [Assets](assets/v4_slim/v4Slim.zip)
+
+## Test Jig v2.1
+
+Thanks to George R. Mezzomo for the hardware layout and collaboration on
+schematic design. These designs may be freely reproduced: for example, in
+the manufacture of PCBs by your favourite board factory.
+
+- [Assets](assets/testjig/greaseweazle-testjig-v2.1.zip)
 
 [f1plusdiy]: https://github.com/solarmon/greaseweazle
 [f7plusdiy]: https://github.com/aerobaticant/greaseweazle-F7-Plus
