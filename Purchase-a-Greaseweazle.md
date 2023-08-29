@@ -12,6 +12,7 @@ Official retail links for fully-assembled Greaseweazles are listed below.
     - [RetroPassion][retropassion]
   - EU:
     - [amigastore.eu][amigastore]
+    - [HobbyRetro][hobbyretro]
     - [Sordan][sordan]
     - [ultimateMiSTer][mister] (free shipping coupon: **KEIRFRASER**)
   - North America:
@@ -45,6 +46,7 @@ Although listed by region, most resellers will ship worldwide.
 [eba-tindie]: https://www.tindie.com/stores/emmybeararcades/
 [amigastore]: https://amigastore.eu/en/894-greaseweazle-v4.html
 [decromancer]: https://decromancer.ooo/greaseweazle/
+[hobbyretro]: https://hobbyretro.com/en/retro/greaseweazle-v4-usb-floppy-adapter-flux-reader-writer
 
 ## Greaseweazle Merch
 
