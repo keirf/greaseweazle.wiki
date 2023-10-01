@@ -5,16 +5,22 @@ Supported for read and write, with automatic verification:
 - ADF (Commodore Amiga, 880k and 1760k; Acorn ADFS)
 - ADS, ADM, ADL (Acorn ADFS)
 - DSD, SSD (Acorn DFS)
-- D81 (Commodore 64 1581)
+- D64 (Commodore 64 1541 GCR)
+- D71 (Commodore 64 1571 GCR)
+- D81 (Commodore 64 1581 MFM)
+- IMD (IBM Sectors)
 - IMG, IMA (IBM MFM Raw Sector)
+- MGT (Sinclair ZX Spectrum DISCiPLE/+D)
+- MSA, ST (Atari ST)
 - SF7 (Sega SF-7000)
-- ST (Atari ST)
 
 ### Write-Only Image Types
 
 Write-only (existing image to disk), with automatic verification:
-- DSK (Amstrad CPC, Spectrum +3, Sam Coupe, Microbee)
+- D88, DCP, DIM, FDI, HDM, XDF (PC-98)
+- DSK, EDSK (Amstrad CPC, Spectrum +3, Sam Coupe, Microbee)
 - IPF (Universal 'Golden Image' Format)
+- TD0 (IBM Sectors)
 
 ### Raw Image Types
 
@@ -28,6 +34,9 @@ These can be used or analysed in several ways:
 - WinUAE, FS-UAE (Universal Amiga Emulator): Directly support SCP files
 - [Disk-Utilities][du]: A command-line analyser and transcoder
 - [HxC Software][hs]: A GUI visualiser, analyser and transcoder
+
+Write-only (existing image to disk):
+- A2R (Applesauce 3.x Raw Flux)
 
 [du]: https://github.com/keirf/Disk-Utilities/blob/master/README.md
 [hs]: https://hxc2001.com/download/floppy_drive_emulator/HxCFloppyEmulator_soft.zip
