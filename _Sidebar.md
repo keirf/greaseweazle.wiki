@@ -20,6 +20,7 @@
 - [Drive Select](Drive-Select)
 - [Specifying Tracks](Specifying-Tracks)
 - [Write Precompensation](Write-Precompensation)
+- [Flippy Disks](Flippy-Disks)
 - [Firmware Update](Firmware-Update)
 
 ## Support
