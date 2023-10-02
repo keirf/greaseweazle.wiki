@@ -19,10 +19,8 @@ Official retail links for fully-assembled Greaseweazles are listed below.
   - North America:
     - [Decromancer][decromancer]
     - EmmyBearArcades: [ebay][eba-ebay], [tindie][eba-tindie]
-<!---
   - Australia:
-    - EmmyBearArcades: [tindie][eba-tindie]
---->
+    - [RetroKit][retrokit-au]
 <!---
 - **F7 Lightning Plus:**
   - Made to order
@@ -49,6 +47,7 @@ Although listed by region, most resellers will ship worldwide.
 [decromancer]: https://decromancer.ooo/greaseweazle/
 [hobbyretro]: https://hobbyretro.com/en/retro/greaseweazle-v4-usb-floppy-adapter-flux-reader-writer
 [retro-updates-nl]: https://www.retro-updates.com/product/11583377/greaseweazle-v4-usb-floppy-adapter-flux-reader-writer
+[retrokit-au]: https://www.retrokit.com.au/product/greaseweazle-v4/
 
 ## Greaseweazle Merch
 
