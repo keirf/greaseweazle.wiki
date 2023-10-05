@@ -13,6 +13,7 @@ To set up your V4 board you will need the following additional items:
 See the following advanced notes on setup:
 - [Jumper configuration](#jumper-configuration)
 - [Drive terminations](#drive-terminations)
+- [External LEDs](#external-leds)
 
 ### Floppy drive
 
@@ -118,3 +119,12 @@ Note that an unterminated setup will work with other flux boards such
 as Kryoflux and Supercard Pro, which actively drive their outputs both
 high and low. Greaseweazle by contrast has standard open-collector
 outputs which rely on termination resistors to pull signals high.
+
+### External LEDs
+
+If casing your V4, you may want to use external LEDs in place of the
+on-board ones. This can be achieved as follows:
+* Power LED:  Connect +ve lead to jumper pin 5V via a suitable resistor.
+Connect -ve lead to any jumper pin marked GND.
+* Activity LED: Connect +ve lead to jumper pin 5V via a suitable resistor.
+Connect -ve lead to jumper pin TXO.
