@@ -17,19 +17,17 @@ of models.
 
 ## Features
 
-**Feature** | F1   | F1 Plus | F7 Lightning Plus | V4 | V4 Slim<sup>1</sup>
-------------|------|---------|-------------------|----|-------
-Jumperless Update |    | Yes | Yes | Yes | Yes
-Multiple Drives  |     | Yes | Yes | Yes |     
-Write-Protect Jumper | | Yes | Yes | Yes | Yes
-Buffered Outputs |     | Yes | Yes | Yes |    
-High-Speed USB   |     |     | Yes |     |     
-12v Power        |     | Yes | Yes |     |     
-Flippy Drive     |     | Yes | Yes | Yes |    
-Disk Change Detect |   | Yes | Yes | Yes | Yes
-User Outputs | 1 | 3 | 3 | 3 | 0
-1. V4 Slim has 26-pin FFC connector, supporting slim-line 3.5-inch
-laptop/embedded drives.
+**Feature** | F1   | F1 Plus | F7 Lightning Plus | V4.1
+------------|------|---------|-------------------|------
+Jumperless Update |    | Yes | Yes | Yes
+Multiple Drives  |     | Yes | Yes | Yes
+Write-Protect Jumper | | Yes | Yes | Yes
+Buffered Outputs |     | Yes | Yes | Yes
+High-Speed USB   |     |     | Yes |    
+12v Power        |     | Yes | Yes |    
+Flippy Drive     |     | Yes | Yes | Yes
+Disk Change Detect |   | Yes | Yes | Yes
+User Outputs | 1 | 3 | 3 | 3
 
 **Multiple Drives:** Allows simultaneous connection
 to two PC, or three Shugart, drives on a single ribbon cable. Useful for
@@ -67,7 +65,7 @@ Model | Picture
 ------|--------
 F1 | ![F1](assets/gallery/f1.jpg)
 F7 Lightning Plus | ![F7 Lightning Plus](assets/gallery/f7_lightning_plus.jpg)
-V4 | ![V4](assets/gallery/V4.jpg)
+V4.1 | ![V4.1](assets/gallery/V41.jpg)
 
 ## Previous Models
 
@@ -75,18 +73,18 @@ These models are no longer available, but continue to be supported
 by the Greaseweazle software. [Design files](Design-Files) are
 available for DIY makers.
 
-**Feature** | F7 v1 | F7 v2 | F7 v3 | F7 Plus | F7 Lightning | F7 Slim<sup>1</sup>
-------------|-------|-------|-------|---------|--------------|--------------------
-Jumperless Update | Yes | Yes | Yes | Yes | Yes | Yes
-Multiple Drives  | Yes | Yes | Yes | Yes | Yes | 
-Write-Protect Jumper |     | Yes | Yes | Yes | Yes | Yes
-Buffered Outputs |     | | Yes | Yes | Yes | 
-High-Speed USB   |     | | | | Yes | 
-12v Power | | | | Yes | |
-Flippy Drive | | | Yes | | | 
-Disk Change Detect | | | Yes | | | Yes
-User Outputs | 1 | 3 | 3 | 2 | 3 | 0
-1. F7 Slim has 26-pin FFC connector, supporting slim-line 3.5-inch
+**Feature** | F7 v1 | F7 v2 | F7 v3 | F7 Plus | F7 Lightning | F7 Slim<sup>1</sup> | V4 | V4 Slim<sup>1
+------------|-------|-------|-------|---------|--------------|---------------------|----|---------
+Jumperless Update | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes
+Multiple Drives  | Yes | Yes | Yes | Yes | Yes | | Yes |
+Write-Protect Jumper |     | Yes | Yes | Yes | Yes | Yes | Yes | Yes
+Buffered Outputs |     | | Yes | Yes | Yes | | Yes |
+High-Speed USB   |     | | | | Yes | | |
+12v Power | | | | Yes | | | |
+Flippy Drive | | | Yes | | | | Yes |
+Disk Change Detect | | | Yes | | | Yes | Yes | Yes
+User Outputs | 1 | 3 | 3 | 2 | 3 | 0 | 3 | 0
+1. Slim models have 26-pin FFC connector, supporting slim-line 3.5-inch
 laptop/embedded drives.
 
 Model | Picture
@@ -97,6 +95,7 @@ F7 v3 | ![F7 v3](assets/gallery/f7_v3.jpg)
 F7 Plus | ![F7 Plus](assets/gallery/f7_plus.jpg)
 F7 Lightning | ![F7 Lightning](assets/gallery/f7_lightning.jpg)
 F7 Slim | ![F7 Slim](assets/gallery/f7_slim.jpg)
+V4 | ![V4](assets/gallery/V4.jpg)
 
 [fmyt]: https://www.youtube.com/watch?v=WcqluH7dEj4
 [rsmith]: https://amiga.robsmithdev.co.uk/winuae
