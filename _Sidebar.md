@@ -11,6 +11,7 @@
 ## User Installation
 - [Hardware Setup](Hardware-Setup)
   - [V4 Setup](V4-Setup)
+  - [V4.1 Setup](V4.1-Setup)
 - [Software Installation](Software-Installation)
 - [IPF Images](IPF-Images)
 

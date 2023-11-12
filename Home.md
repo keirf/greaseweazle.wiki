@@ -11,10 +11,10 @@ preservation (ADF, IPF, DSK, IMG, HFE, ...).
 ### [Purchase a Greaseweazle][Purchase]
 ### [Download the Host Tools][Download]
 
-### Greaseweazle V4 Users
+### Greaseweazle V4.1 Users
 
-Please read the V4-specific [setup page](V4-Setup) for discussion of the
-V4 board and how to connect to a floppy drive.
+Please read the V4.1-specific [setup page](V4.1-Setup) for discussion of the
+V4.1 board and how to connect to a floppy drive.
 
 ### Redistribution
 

@@ -10,6 +10,7 @@ Design files for all Greaseweazle boards are linked below:
 - [F7 Slim](#f7-slim)
 - [V4](#v4)
 - [V4 Slim](#v4-slim)
+- [V4.1](#v41)
 
 Test jig for F7 v3, F7 Lightning Plus, V4, V4.1, F1 Plus:
 - [Test Jig v2.1](#test-jig-v21)
@@ -124,14 +125,6 @@ the manufacture of PCBs by your favourite board factory.
 
 - [Assets](assets/v4/GW_V4_210511.zip)
 
-## V4.1
-
-Thanks to George R. Mezzomo for the hardware layout and collaboration on
-schematic design. These designs may be freely reproduced: for example, in
-the manufacture of PCBs by your favourite board factory.
-
-- [Assets](assets/v4.1/GW_V41_231112.zip)
-
 ## V4 Slim
 
 Thanks to George R. Mezzomo for the hardware layout and collaboration on
@@ -139,6 +132,14 @@ schematic design. These designs may be freely reproduced: for example, in
 the manufacture of PCBs by your favourite board factory.
 
 - [Assets](assets/v4_slim/v4Slim.zip)
+
+## V4.1
+
+Thanks to George R. Mezzomo for the hardware layout and collaboration on
+schematic design. These designs may be freely reproduced: for example, in
+the manufacture of PCBs by your favourite board factory.
+
+- [Assets](assets/v4.1/GW_V41_231112.zip)
 
 ## Test Jig v2.1
 
