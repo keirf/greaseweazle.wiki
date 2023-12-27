@@ -76,7 +76,8 @@ $ gw info
 Greaseweazle tools are installed as a Python 3 package from the command line.
 You may install to your [system-wide Python](#system-wide-python-installation)
 or to a [local virtual environment](#virtual-environment-installation).
-The latter is required by recent versions of Debian and its derivatives.
+The latter is required by recent versions of Debian and its derivatives,
+or if your system-wide Python is older than v3.8.
 
 To make the Greaseweazle device accessible as a normal user, and to
 avoid conflicts with ModemManager under Ubuntu Linux, you need
