@@ -14,7 +14,7 @@ Official retail links for fully-assembled Greaseweazles are listed below.
     - [amigastore.eu (ES)][amigastore]
     - [HobbyRetro (ES)][hobbyretro]
     - [Retro-Updates.com (NL)][retro-updates-nl]
-    - [Sordan (IE)][sordan]
+    - [Sordan (IE)][sordan] (also available [with case][sordancase])
     - [ultimateMiSTer (PT)][mister] (free shipping coupon: **KEIRFRASER**)
   - North America:
     - [Decromancer][decromancer]
@@ -34,7 +34,8 @@ Although listed by region, most resellers will ship worldwide.
 [facebook]: https://www.facebook.com/groups/greaseweazle/
 [f7plusbuy]: https://sellmyretro.com/offer/details/43881
 [ebay]: https://www.ebay.co.uk/usr/zeroflux?mkcid=1&mkrid=710-53481-19255-0&siteid=3&campid=5338910347&customid=&toolid=10001&mkevt=1
-[sordan]: https://www.sordan.ie/product/1003/greaseweazle-v4-usb-floppy-adapter-flux-reader-writer/
+[sordan]: https://sordan.ie/product/1527/newest-greaseweazle-v41-usb-floppy-adapter-flux-reader-writer/
+[sordancase]: https://sordan.ie/product/1530/greaseweazle-v41-usb-floppy-adapter-flux-reader-writer--case/
 [mister]: https://ultimatemister.com/product/greaseweazle-v4-usb-floppy-adapter-flux-reader-writer
 [amigakit]: https://amigakit.amiga.store/greaseweazle-p-91279.html
 [retroready]: https://retroready.one
@@ -73,3 +74,4 @@ splashing with the Greaseweazle logo. Let me know if there are any
 specific items you would like to see added from their range.
 5. Finally: Always click the discount-code banner. (There always seems to
 be one!)
+
