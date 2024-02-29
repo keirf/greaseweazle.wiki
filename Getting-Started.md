@@ -379,8 +379,7 @@ However, you can use such an image with the suffix ".dsk" to write a
 floppy disk; the command will detect its type automatically when reading
 it.
 
-### Level \#4: manage 5.25-inch 48-TPI disks with your 5.25-inch 96-TPI
-drive
+### Level \#4: manage 5.25-inch 48-TPI disks with your 5.25-inch 96-TPI drive
 
 With 5.25-inch disks, there are two sizes for the floppy drive’s head:
 48 TPI and 96 TPI.
@@ -391,7 +390,9 @@ around 40 'thick' tracks (from 35 to 42, depending on the format).
 When they are written by a 96 TPI floppy drive, they contain around 80
 'thin' tracks (sometimes up to 82).
 
+<!---
 <img src="media/image1.jpg" style="width:5.54444in;height:3.03212in" alt="Une image contenant capture d’écran, jaune, Graphique, texte Description générée automatiquement" />
+--->
 
 The good news is that you can absolutely read a 48 TPI floppy disk from
 a 96 TPI floppy drive when you ask your drive to read one track every
@@ -424,7 +425,9 @@ then half of the old “thick” tracks will remain in between the new
 computer will read at the same time your newly written thin track + half
 of an old thick track. It will fail.
 
+<!---
 <img src="media/image2.jpg" style="width:5.73333in;height:3.73264in" alt="Une image contenant texte, capture d’écran, jaune, arc-en-ciel Description générée automatiquement" />
+--->
 
 A solution - not guaranteed! - would be to completely erase your floppy
 disk before writing on it, by passing a magnet over its entire surface.
@@ -434,8 +437,7 @@ tracks.
 But the most reliable solution is to only write 48 floppy disks with 48
 TPI floppy drives.
 
-### Level \#5:** **work at the magnetic flux level to read/write any disk
-(even copy-protected)
+### Level \#5: work at the magnetic flux level to read/write any disk (even copy-protected)
 
 In the examples above, the gw command automates a complex process of
 backing up the useful contents of an uncopy-protected floppy disk to a
@@ -586,8 +588,7 @@ $ gw write MyAmstradCPCdisk.hfe
 $ gw write MyMSXdisk.scp
 ```
 
-### Level \#6: yes, you can read any disk, except (probably) “flippy”
-5.25-inch disks
+### Level \#6: yes, you can read any disk, except (probably) “flippy” 5.25-inch disks
 
 In most cases, Commodore, Apple and Atari 800 5.25-inch floppy disks
 that were recorded on both sides, by physically flipping the disk, will
