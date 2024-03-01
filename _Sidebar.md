@@ -17,6 +17,7 @@
 
 ## Usage
 - [Getting Started](Getting-Started)
+  - [Yann Serra's Tutorial](Yann-Serra-Tutorial)
 - [Supported Image Types](Supported-Image-Types)
 - [Drive Select](Drive-Select)
 - [Specifying Tracks](Specifying-Tracks)
