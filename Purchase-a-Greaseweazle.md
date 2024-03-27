@@ -37,7 +37,7 @@ Although listed by region, most resellers will ship worldwide.
 [sordan]: https://sordan.ie/product/1527/newest-greaseweazle-v41-usb-floppy-adapter-flux-reader-writer/
 [sordancase]: https://sordan.ie/product/1530/greaseweazle-v41-usb-floppy-adapter-flux-reader-writer--case/
 [mister]: https://ultimatemister.com/product/greaseweazle-v4-usb-floppy-adapter-flux-reader-writer
-[amigakit]: https://amigakit.amiga.store/greaseweazle-p-91279.html
+[amigakit]: https://www.amigakit.com/greaseweazle-p-91322.html
 [retroready]: https://retroready.one
 [retroready-ebay]: https://www.ebay.co.uk/sch/i.html?_ssn=retro_ready_one
 [retroez]: https://www.retroez.com/store/Greaseweazle-V4-USB-Floppy-Adapter-Flux-Reader-Writer-p381405857
