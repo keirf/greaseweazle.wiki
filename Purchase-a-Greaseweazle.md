@@ -6,6 +6,7 @@ Official retail links for fully-assembled Greaseweazles are listed below.
 --->
   - UK:
     - Direct sales via my [ebay store][ebay] (Zero Flux Development)
+    - [AmigaDeals][amigadeals]
     - [AmigaKit][amigakit]
     - Retro Ready: [webstore][retroready], [ebay][retroready-ebay]
     - [RetroEZ][retroez]
@@ -37,6 +38,7 @@ Although listed by region, most resellers will ship worldwide.
 [sordan]: https://sordan.ie/product/1527/newest-greaseweazle-v41-usb-floppy-adapter-flux-reader-writer/
 [sordancase]: https://sordan.ie/product/1530/greaseweazle-v41-usb-floppy-adapter-flux-reader-writer--case/
 [mister]: https://ultimatemister.com/product/greaseweazle-v4-usb-floppy-adapter-flux-reader-writer
+[amigadeals]: https://www.amigadeals.com/products/greaseweazle-v4-1
 [amigakit]: https://www.amigakit.com/greaseweazle-p-91322.html
 [retroready]: https://retroready.one
 [retroready-ebay]: https://www.ebay.co.uk/sch/i.html?_ssn=retro_ready_one
