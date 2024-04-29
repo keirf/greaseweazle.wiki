@@ -43,24 +43,26 @@ Greaseweazle tools are installed as a Python 3 package from the command line.
 To install Python 3 and Xcode tools:
 ```
 $ xcode-select --install
-$ brew install python@3.10
-$ python3 -m pip install setuptools_scm
+$ brew install python
 ```
 
-To install the latest Greaseweazle release into a Python 3 environment:
+Recent versions of Homebrew Python require you to install Greaseweazle into
+a *virtual environment*. This is very simple to do. For example, to install
+into a folder called `greaseweazle` in your home directory, and activate it
+in your current shell session:
+```
+$ mkdir greaseweazle
+$ python3 -m venv greaseweazle
+$ source greaseweazle/bin/activate
+```
+
+Note that the `activate` command will be required before using the
+virtual environment in any new shell session.
+
+To install the latest Greaseweazle release into your Python environment
+(virtual or otherwise):
 ```
 $ python3 -m pip install git+https://github.com/keirf/greaseweazle@latest
-```
-
-Alternatively, [download](Download-Host-Tools) and install the zip:
-```
-$ python3 -m pip install greaseweazle-1.16.2.zip
-```
-
-Or [download](Download-Host-Tools), unzip, and then install from the
-unzipped folder:
-```
-$ cd greaseweazle-1.16.2 && python3 -m pip install .
 ```
 
 When you connect Greaseweazle it will automatically appear as a
@@ -74,71 +76,49 @@ $ gw info
 ## Linux
 
 Greaseweazle tools are installed as a Python 3 package from the command line.
-You may install to your [system-wide Python](#system-wide-python-installation)
-or to a [local virtual environment](#virtual-environment-installation).
-The latter is required by recent versions of Debian and its derivatives,
-or if your system-wide Python is older than v3.8.
+
+To install Python 3 and C compiler on Ubuntu and other Debian-derived Linux:
+```
+$ sudo apt install gcc python3-pip python3-dev python3-venv
+$ python3 -m pip install setuptools_scm
+```
+
+Recent Linux distributions require you to install Greaseweazle into
+a *virtual environment*. This is very simple to do. For example, to install
+into a folder called `greaseweazle` in your home directory, and activate it
+in your current shell session:
+```
+$ mkdir greaseweazle
+$ python3 -m venv greaseweazle
+$ source greaseweazle/bin/activate
+```
+
+Note that the `activate` command will be required before using the
+virtual environment in any new shell session.
+
+To install the latest Greaseweazle release into your Python environment
+(virtual or otherwise):
+```
+$ python3 -m pip install git+https://github.com/keirf/greaseweazle@latest
+```
 
 To make the Greaseweazle device accessible as a normal user, and to
 avoid conflicts with ModemManager under Ubuntu Linux, you need
 to add some udev rules (included in the
-[release download](Download-Host-Tools)):
+[release download](Download-Host-Tools)) before connecting the Greaseweazle:
 ```
 $ sudo cp scripts/49-greaseweazle.rules /etc/udev/rules.d/.
-$ sudo udevadm control --reload-rules && udevadm trigger
 ```
 
 When you connect Greaseweazle it will automatically appear as a
 **/dev/ttyACM** device (typically **/dev/ttyACM0**). To test correct
-connection to Greaseweazle hardware (after installing the Greaseweazle
-software package):
+connection to Greaseweazle hardware:
 ```
 $ gw info
 ```
 
 If you install the Ubuntu udev rules, Greaseweazle should also appear
 as **/dev/greaseweazle** (this is a symlink to the correct ttyACM device).
-
-### System-wide Python installation
-
-To install Python 3 and C compiler on Ubuntu and other Debian-derived Linux:
-```
-$ sudo apt install gcc python3-pip python3-dev
-$ python3 -m pip install setuptools_scm
-```
-
-To install the latest Greaseweazle release into a Python 3 environment:
-```
-$ python3 -m pip install git+https://github.com/keirf/greaseweazle@latest
-```
-
-Alternatively, [download](Download-Host-Tools) and install the zip:
-```
-$ python3 -m pip install greaseweazle-1.16.2.zip
-```
-
-### Virtual environment installation
-
-To install a Python 3 virtual environment:
-```
-$ sudo apt install gcc python3-full
-$ python3 -m venv path/to/venv
-```
-
-To install the latest Greaseweazle release into the virtual environment:
-```
-$ path/to/venv/bin/python -m pip install git+https://github.com/keirf/greaseweazle@latest
-```
-
-Alternatively, [download](Download-Host-Tools) and install the zip:
-```
-$ path/to/venv/bin/python -m pip install greaseweazle-1.16.2.zip
-```
-
-You can now access the Greaseweazle tool on the Python binary path:
-```
-$ path/to/venv/bin/gw info
-```
 
 [fmffgui]: https://github.com/FrankieTheFluff/FluxMyFluffyFloppy
 [ggui]: https://desertsagesolutions.com/greaseweazlegui
