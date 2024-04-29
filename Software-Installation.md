@@ -56,8 +56,10 @@ $ python3 -m venv greaseweazle
 $ source greaseweazle/bin/activate
 ```
 
-Note that the `activate` command will be required before using the
-virtual environment in any new shell session.
+Note that the `activate` command is required before using the
+virtual environment as default in any new shell session. Alternatively you
+can explicitly specify the path from your current directory when invoking
+(eg `greaseweazle/bin/gw`).
 
 To install the latest Greaseweazle release into your Python environment
 (virtual or otherwise):
@@ -93,8 +95,10 @@ $ python3 -m venv greaseweazle
 $ source greaseweazle/bin/activate
 ```
 
-Note that the `activate` command will be required before using the
-virtual environment in any new shell session.
+Note that the `activate` command is required before using the
+virtual environment as default in any new shell session. Alternatively you
+can explicitly specify the path from your current directory when invoking
+(eg `greaseweazle/bin/gw`).
 
 To install the latest Greaseweazle release into your Python environment
 (virtual or otherwise):
