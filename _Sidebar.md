@@ -28,7 +28,7 @@
 ## Support
 - [Troubleshooting FAQ](Troubleshooting-FAQ)
 - [STM32 Fakes](STM32-Fakes)
-- [Building From Source](Building-From-Source)
+- [Building Firmware](Building-Firmware)
 - [Facebook][facebook]
 
 [facebook]: https://www.facebook.com/groups/greaseweazle/

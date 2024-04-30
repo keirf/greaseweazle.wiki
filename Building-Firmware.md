@@ -2,18 +2,13 @@ This project is cross-compiled on an x86 Ubuntu Linux system. However
 other similar Linux-base systems (or a Linux virtual environment on
 another OS) can likely be made to work quite easily.
 
-The following instructions apply specifically to **Ubuntu 20.04**. You can
-see them applied in practice in Greaseweazle's [CI workflow file][ci].
-
 To install the prerequisites:
 ```
 sudo apt install git gcc-arm-none-eabi python3-pip srecord stm32flash zip
 python3 -m pip install --user bitarray crcmod pyserial requests
 ```
 
-### Firmware
-
-To build the Greaseweazle firmware, producing a distribution folder and zip
+To build the firmware, producing a distribution folder and zip
 archive:
 ```
 git clone https://github.com/keirf/greaseweazle-firmware.git
@@ -48,15 +43,3 @@ debug logging to an attached Greaseweazle via ST-Link and OpenOCD:
 ```
 make -j8 ocd target=stm32f7/debug
 ```
-
-### Host Tools
-
-To build the Greaseweazle firmware, producing a distribution folder and zip
-archive:
-```
-git clone https://github.com/keirf/greaseweazle.git
-cd greaseweazle
-make dist
-```
-
-[ci]: https://github.com/keirf/greaseweazle/blob/master/.github/workflows/ci.yml
