@@ -7,8 +7,8 @@ see them applied in practice in Greaseweazle's [CI workflow file][ci].
 
 To install the prerequisites:
 ```
-$ sudo apt install git gcc-arm-none-eabi python3-pip srecord stm32flash zip
-$ python3 -m pip install --user bitarray crcmod pyserial requests
+sudo apt install git gcc-arm-none-eabi python3-pip srecord stm32flash zip
+python3 -m pip install --user bitarray crcmod pyserial requests
 ```
 
 ### Firmware
@@ -16,16 +16,16 @@ $ python3 -m pip install --user bitarray crcmod pyserial requests
 To build the Greaseweazle firmware, producing a distribution folder and zip
 archive:
 ```
-$ git clone https://github.com/keirf/greaseweazle-firmware.git
-$ cd greaseweazle-firmware
-$ make dist
+git clone https://github.com/keirf/greaseweazle-firmware.git
+cd greaseweazle-firmware
+make dist
 ```
 
 If you wish to build firmware incrementally, for example for development
 testing, then you can build all targets as follows (you can modify or
 remove the `-j8` parameter to adjust build parallelism):
 ```
-$ make -j8
+make -j8
 ```
 
 You will now find HEX files for flashing at:
@@ -46,7 +46,7 @@ use the HEX file within the relevant `debug` folder.
 For example, to build and automatically flash the F7 firmware with
 debug logging to an attached Greaseweazle via ST-Link and OpenOCD:
 ```
-$ make -j8 ocd target=stm32f7/debug
+make -j8 ocd target=stm32f7/debug
 ```
 
 ### Host Tools
@@ -54,9 +54,9 @@ $ make -j8 ocd target=stm32f7/debug
 To build the Greaseweazle firmware, producing a distribution folder and zip
 archive:
 ```
-$ git clone https://github.com/keirf/greaseweazle.git
-$ cd greaseweazle
-$ make dist
+git clone https://github.com/keirf/greaseweazle.git
+cd greaseweazle
+make dist
 ```
 
 [ci]: https://github.com/keirf/greaseweazle/blob/master/.github/workflows/ci.yml

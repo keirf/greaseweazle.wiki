@@ -87,13 +87,13 @@ system, including Raspberry Pis), you backup a physical disk to an image
 file with :
 
 ```
-$ gw read --format=<profile.of.your.floppy.disk> <name_of_your_image.suffix> --drive=<ID>
+gw read --format=<profile.of.your.floppy.disk> <name_of_your_image.suffix> --drive=<ID>
 ```
 
 For example:
 
 ```
-$ gw read --format=amiga.amigados MyAmigaDisk.adf --drive=A
+gw read --format=amiga.amigados MyAmigaDisk.adf --drive=A
 ```
 …will backup the physical Amiga disk you inserted into the drive, that
 is located at the end of your twisted cable, to a file named
@@ -105,14 +105,14 @@ disk images being most often a backup of an Amiga 880KB disk format, you
 can type here:  
 
 ```
-$ gw read MyAmigaDisk.adf
+gw read MyAmigaDisk.adf
 ```
 
 To generate some content to a physical disk from a disk image, you just
 replace the “read” argument with “write”, like this:
 
 ```
-$ gw write --format=amiga.amigados MyAmigaDisk.adf --drive=A
+gw write --format=amiga.amigados MyAmigaDisk.adf --drive=A
 ```
 
 In the above commands, what you tell after the “--format=” option is
@@ -218,7 +218,7 @@ disk image suffixes supported by your latest version of the gw command,
 just type:  
 
 ```
-$ gw read --help
+gw read --help
 ```
 
 Don't despair if you don’t see the profile of your floppy disk in the
@@ -359,7 +359,7 @@ with ID "0" (Amstrad floppy disks are 3-inch, 3-inch drives being of the
 Shugart type, they necessarily have ID "0", "1" or "2"), you would do :
 
 ```
-$ gw read --format=ibm.scan MyCPCdisk.edsk --drive=0 --tracks=c=0-39:h=0
+gw read --format=ibm.scan MyCPCdisk.edsk --drive=0 --tracks=c=0-39:h=0
 ```
 
 Writing a floppy disk from a meta-image is much simpler. All the
@@ -368,7 +368,7 @@ you indicate neither the profile nor the quantity of tracks in the
 command line:
 
 ```
-$ gw write MyCPCdisk.edsk --drive=0
+gw write MyCPCdisk.edsk --drive=0
 ```
 
 Note that emulators that use .edsk images prefer the ".dsk" suffix. When
@@ -407,7 +407,7 @@ floppy disk, using a 5.25-inch Teac FD-55GFR floppy drive, which is a
 96-TPI drive. You would do:
 
 ```
-$ gw read --format= dragon.40ds MyDragonDisk.img --tracks=c=0-39:step=2
+gw read --format= dragon.40ds MyDragonDisk.img --tracks=c=0-39:step=2
 ```
 
 Side note: a 48 TPI floppy disk is in all cases also a “double density”
@@ -506,7 +506,7 @@ and 40 “thick” tracks (48 TPI), originally written at 288 RPM, into a
 is a 96 TPI drive spinning at 360 RPM, you will do:
 
 ```
-$ gw read MyAtari800Disk.scp --tracks="c=0-39:h=0:step=2" --adjust-speed=288rpm
+gw read MyAtari800Disk.scp --tracks="c=0-39:h=0:step=2" --adjust-speed=288rpm
 ```
 
 \- To archive an IBM PC-XT “360 KB” 5.25-inch disk, that has two sides
@@ -514,7 +514,7 @@ and 40 “thick” tracks (48 TPI) originally written at 300 RPM, into a
 “MyIBMdisk.scp” file, using the same 96 TPI/360 RPM drive, you will do:
 
 ```
-$ gw read MyIBMdisk.scp --tracks="c=0-39:step=2" --adjust-speed=300rpm
+gw read MyIBMdisk.scp --tracks="c=0-39:step=2" --adjust-speed=300rpm
 ```
 
 \- To archive a MSX 3.5-inch disk, that has one side formatted, into a
@@ -522,7 +522,7 @@ $ gw read MyIBMdisk.scp --tracks="c=0-39:step=2" --adjust-speed=300rpm
 both in 80 tracks and 300 RPM:
 
 ```
-$ gw read MyMSXdisk.scp --tracks="c=0-79:h=0”
+gw read MyMSXdisk.scp --tracks="c=0-79:h=0”
 ```
 
 \- To archive any Amiga disk, being double density (880 KB) or high
@@ -530,7 +530,7 @@ density (1760 KB), being copy-protected or not, into a “MyAmigaDisk.scp”
 file, using any 3.5-inch drive:
 
 ```
-$ gw read MyAmigaDisk.scp
+gw read MyAmigaDisk.scp
 ```
 
 Side note: When you do not specify a format, the gw command does not
@@ -541,7 +541,7 @@ is possible to combine format checking with saving the content in flux
 mode, using the --format and --raw options together, as follows:
 
 ```
-$ gw read --format=amiga.amigados MyAmigaDisk.scp --raw
+gw read --format=amiga.amigados MyAmigaDisk.scp --raw
 ```
 
 **Bitrate** **(for .hfe archives only):** for disks encoded in FM/MFM,
@@ -569,7 +569,7 @@ double density, into a “MyAtariSTdisk.hfe” file suitable for a HxC drive
 emulator, using any 3.5-inch drive:
 
 ```  
-$ gw read MyAtariSTdisk.hfe::bitrate=250
+gw read MyAtariSTdisk.hfe::bitrate=250
 ```
 
 To archive an Amstrad CPC 3-inch disk, that has only one side formatted
@@ -578,7 +578,7 @@ for a HxC drive emulator, using an original Amstrad 3-inch floppy drive
 that has unit ID 0 and that also reads/writes 40 ‘thick’ tracks:  
 
 ```
-$ gw read MyAmstradCPCdisk.hfe::bitrate=250 --tracks="c=0-39:h=0” --drive=0
+gw read MyAmstradCPCdisk.hfe::bitrate=250 --tracks="c=0-39:h=0” --drive=0
 ```
 
 The good news is all the speed and tracks information is stored into
@@ -586,8 +586,8 @@ these archives. So, you don’t have to tell it again when you write the
 .scp or .hfe file back to the disk. For instance:  
 
 ```
-$ gw write MyAmstradCPCdisk.hfe
-$ gw write MyMSXdisk.scp
+gw write MyAmstradCPCdisk.hfe
+gw write MyMSXdisk.scp
 ```
 
 ### Level \#6: yes, you can read any disk, except (probably) “flippy” 5.25-inch disks
@@ -615,7 +615,7 @@ side of a C64 floppy disk with a JU-475-4, which is a 96 TPI and 360 RPM
 drive, you would insert it upside down into your drive and type:
 
 ```
-$ gw read --format=commodore.1541 MyC64sideB.d64 --tracks=”c=0-35:h=0:step=2” --fake-index=360rpm
+gw read --format=commodore.1541 MyC64sideB.d64 --tracks=”c=0-35:h=0:step=2” --fake-index=360rpm
 ```
 
 Note that --fake-index is related here to the rotation speed of the
@@ -627,7 +627,7 @@ take one complex example: you want to dump the flipped side of a
 insert the disk upside down into your drive and type:
 
 ```
-$ gw read MyApple2SideB.scp --tracks=”c=0-35:h=0:step=2” --adjust-speed=300rpm --fake-index=360rpm
+gw read MyApple2SideB.scp --tracks=”c=0-35:h=0:step=2” --adjust-speed=300rpm --fake-index=360rpm
 ```
 
 For more information about flippy disks, see [this
@@ -656,7 +656,7 @@ Then, to generate an Amiga physical floppy disk from a MyAmigaGame.ipf
 file, for instance, you would do:
 
 ```
-$ gw write MyAmigaGame.ipf
+gw write MyAmigaGame.ipf
 ```
 
 ### Level \#8: complete your Greaseweazle experience with other tools
@@ -723,5 +723,5 @@ instance, my.disk.format and that you saved in a configuration file
 named, for instance, MyFormats.cfg, you would type:  
 
 ```
-$ gw read --diskdefs=MyFormats.cfg --format=my.disk.format MyDisk.img
+gw read --diskdefs=MyFormats.cfg --format=my.disk.format MyDisk.img
 ```
