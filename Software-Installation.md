@@ -46,23 +46,15 @@ $ xcode-select --install
 $ brew install python
 ```
 
-Recent versions of Homebrew Python require you to install Greaseweazle into
-a *virtual environment*. This is very simple to do. For example, to install
-into a folder called `greaseweazle` in your home directory, and activate it
-in your current shell session:
+If available, the easiest way to install Greaseweazle is using pipx:
 ```
-$ mkdir greaseweazle
-$ python3 -m venv greaseweazle
-$ source greaseweazle/bin/activate
+$ brew install pipx
+$ pipx ensurepath
+$ pipx install git+https://github.com/keirf/greaseweazle@latest
 ```
 
-Note that the `activate` command is required before using the
-virtual environment as default in any new shell session. Alternatively you
-can explicitly specify the path from your current directory when invoking
-(eg `greaseweazle/bin/gw`).
-
-To install the latest Greaseweazle release into your Python environment
-(virtual or otherwise):
+If pipx is unavailable, you can instead install into your system Python
+environment:
 ```
 $ python3 -m pip install git+https://github.com/keirf/greaseweazle@latest
 ```
@@ -81,27 +73,18 @@ Greaseweazle tools are installed as a Python 3 package from the command line.
 
 To install Python 3 and C compiler on Ubuntu and other Debian-derived Linux:
 ```
-$ sudo apt install gcc python3-pip python3-dev python3-venv
-$ python3 -m pip install setuptools_scm
+$ sudo apt install gcc python3-pip python3-dev
 ```
 
-Recent Linux distributions require you to install Greaseweazle into
-a *virtual environment*. This is very simple to do. For example, to install
-into a folder called `greaseweazle` in your home directory, and activate it
-in your current shell session:
+If available, the easiest way to install Greaseweazle is using pipx:
 ```
-$ mkdir greaseweazle
-$ python3 -m venv greaseweazle
-$ source greaseweazle/bin/activate
+$ sudo apt install pipx
+$ pipx ensurepath
+$ pipx install git+https://github.com/keirf/greaseweazle@latest
 ```
 
-Note that the `activate` command is required before using the
-virtual environment as default in any new shell session. Alternatively you
-can explicitly specify the path from your current directory when invoking
-(eg `greaseweazle/bin/gw`).
-
-To install the latest Greaseweazle release into your Python environment
-(virtual or otherwise):
+If pipx is unavailable, you can instead install into your system Python
+environment:
 ```
 $ python3 -m pip install git+https://github.com/keirf/greaseweazle@latest
 ```
