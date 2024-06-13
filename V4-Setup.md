@@ -15,6 +15,18 @@ See the following advanced notes on setup:
 - [Drive terminations](#drive-terminations)
 - [External LEDs](#external-leds)
 
+## IMPORTANT NOTE
+
+To avoid damage to your drive or Greaseweazle, please set up your
+hardware in the following order:
+1. Connect your drive to Greaseweazle before connecting to USB
+or external power supply.
+2. Connect Greaseweazle to USB power.
+3. Switch on drive power, if drive is not powered via Greaseweazle.
+4. Disconnection order is the opposite of connection order.
+
+## Additional Items
+
 ### Floppy drive
 
 You can connect your V4 to any floppy drive implementing a Shugart
@@ -75,7 +87,7 @@ V4 requires a USB-A to -B cable (commonly known as a "USB printer cable")
 to connect to your host PC (Linux, Mac, Windows, etc).
 Greaseweazle appears as a serial or modem device, depending on your OS.
 
-### Jumper configuration
+## Jumper configuration
 
 Greaseweazle V4 has a 6x2 jumper block through which a number of features
 can be accessed:
@@ -88,7 +100,7 @@ provide an extra layer of safety when preserving precious vintage media.
 mode when requested. However this mode can also be manually forced by placing
 a jumper across the TXO-RXI pins.
 
-### Drive terminations
+## Drive terminations
 
 The standard floppy bus is *open collector* with *termination*
 (pull-up resistors) at the far receiving end.
@@ -120,7 +132,7 @@ as Kryoflux and Supercard Pro, which actively drive their outputs both
 high and low. Greaseweazle by contrast has standard open-collector
 outputs which rely on termination resistors to pull signals high.
 
-### External LEDs
+## External LEDs
 
 If casing your V4, you may want to use external LEDs in place of the
 on-board ones. This can be achieved as follows:
