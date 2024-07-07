@@ -1,9 +1,9 @@
 ## Latest Greaseweazle Host Tools Release
 
-- **1.17.1** [(Release Notes)][1.17.1-notes]
-  - **Windows 64-bit x64** [(greaseweazle-1.17.1-win64.zip)][1.17.1-win64-zip]
-  - **Windows 32-bit x86** [(greaseweazle-1.17.1-win32.zip)][1.17.1-win32-zip]
-  - **Mac, Linux** [(greaseweazle-1.17.1.zip)][1.17.1-zip]
+- **1.18** [(Release Notes)][1.18-notes]
+  - **Windows 64-bit x64** [(greaseweazle-1.18-win64.zip)][1.18-win64-zip]
+  - **Windows 32-bit x86** [(greaseweazle-1.18-win32.zip)][1.18-win32-zip]
+  - **Mac, Linux** [(greaseweazle-1.18.zip)][1.18-zip]
 
 **New Users:**
 1. [**Purchase**](Purchase-a-Greaseweazle) your Greaseweazle
@@ -13,6 +13,8 @@
 
 ## Selected Old Releases
 
+- **1.17.1**: [(Windows 64-bit x86)][1.17.1-win64-zip] [(Windows 32-bit x86)][1.17.1-win32-zip] [(Mac,Linux)][1.17.1-zip]
+  [(Notes)][1.17.1-notes]
 - **1.16.3**: [(Windows 64-bit x86)][1.16.3-win64-zip] [(Windows 32-bit x86)][1.16.3-win32-zip] [(Mac,Linux)][1.16.3-zip]
   [(Notes)][1.16.3-notes]
 - **1.15.1**: [(Windows 64-bit x86)][1.15.1-win64-zip] [(Windows 32-bit x86)][1.15.1-win32-zip] [(Mac,Linux)][1.15.1-zip]
@@ -106,6 +108,11 @@
 - **0.5**: [(Download)][v0.5-zip] [(Notes)][v0.5-notes]
 - **0.4**: [(Download)][v0.4-zip] [(Notes)][v0.4-notes]
 - **0.3**: [(Download)][v0.3-zip] [(Notes)][v0.3-notes]
+
+[1.18-zip]: https://github.com/keirf/greaseweazle/releases/download/v1.18/greaseweazle-1.18.zip
+[1.18-win32-zip]: https://github.com/keirf/greaseweazle/releases/download/v1.18/greaseweazle-1.18-win32.zip
+[1.18-win64-zip]: https://github.com/keirf/greaseweazle/releases/download/v1.18/greaseweazle-1.18-win64.zip
+[1.18-notes]: https://github.com/keirf/greaseweazle/releases/tag/v1.18
 
 [1.17.1-zip]: https://github.com/keirf/greaseweazle/releases/download/v1.17.1/greaseweazle-1.17.1.zip
 [1.17.1-win32-zip]: https://github.com/keirf/greaseweazle/releases/download/v1.17.1/greaseweazle-1.17.1-win32.zip
