@@ -1,9 +1,9 @@
 ## Latest Greaseweazle Host Tools Release
 
-- **1.18** [(Release Notes)][1.18-notes]
-  - **Windows 64-bit x64** [(greaseweazle-1.18-win64.zip)][1.18-win64-zip]
-  - **Windows 32-bit x86** [(greaseweazle-1.18-win32.zip)][1.18-win32-zip]
-  - **Mac, Linux** [(greaseweazle-1.18.zip)][1.18-zip]
+- **1.19** [(Release Notes)][1.19-notes]
+  - **Windows 64-bit x64** [(greaseweazle-1.19-win64.zip)][1.19-win64-zip]
+  - **Windows 32-bit x86** [(greaseweazle-1.19-win32.zip)][1.19-win32-zip]
+  - **Mac, Linux** [(greaseweazle-1.19.zip)][1.19-zip]
 
 **New Users:**
 1. [**Purchase**](Purchase-a-Greaseweazle) your Greaseweazle
@@ -11,8 +11,16 @@
 2. [**Set up**](Hardware-Setup) your hardware
 3. [**Install**](Software-Installation) the software
 
+**Windows 7 Users:**
+
+Please use the Windows 32-bit x86 version even on 64-bit Windows 7. The 64-bit
+download is not compatible with Windows 7. Note that Windows 7/8/8.1 support
+is deprecated and may be removed in future with no notice.
+
 ## Selected Old Releases
 
+- **1.18**: [(Windows 64-bit x86)][1.18-win64-zip] [(Windows 32-bit x86)][1.18-win32-zip] [(Mac,Linux)][1.18-zip]
+  [(Notes)][1.18-notes]
 - **1.17.1**: [(Windows 64-bit x86)][1.17.1-win64-zip] [(Windows 32-bit x86)][1.17.1-win32-zip] [(Mac,Linux)][1.17.1-zip]
   [(Notes)][1.17.1-notes]
 - **1.16.3**: [(Windows 64-bit x86)][1.16.3-win64-zip] [(Windows 32-bit x86)][1.16.3-win32-zip] [(Mac,Linux)][1.16.3-zip]
@@ -108,6 +116,11 @@
 - **0.5**: [(Download)][v0.5-zip] [(Notes)][v0.5-notes]
 - **0.4**: [(Download)][v0.4-zip] [(Notes)][v0.4-notes]
 - **0.3**: [(Download)][v0.3-zip] [(Notes)][v0.3-notes]
+
+[1.19-zip]: https://github.com/keirf/greaseweazle/releases/download/v1.19/greaseweazle-1.19.zip
+[1.19-win32-zip]: https://github.com/keirf/greaseweazle/releases/download/v1.19/greaseweazle-1.19-win32.zip
+[1.19-win64-zip]: https://github.com/keirf/greaseweazle/releases/download/v1.19/greaseweazle-1.19-win64.zip
+[1.19-notes]: https://github.com/keirf/greaseweazle/releases/tag/v1.19
 
 [1.18-zip]: https://github.com/keirf/greaseweazle/releases/download/v1.18/greaseweazle-1.18.zip
 [1.18-win32-zip]: https://github.com/keirf/greaseweazle/releases/download/v1.18/greaseweazle-1.18-win32.zip
