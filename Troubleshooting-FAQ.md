@@ -38,5 +38,21 @@
   - For further info please
   see the documentation for [Drive Select](Drive-Select).
 
+- **Commands still fail with 'Track 0 not found'**
+  - Confirm that your ribbon cable is the correct way round.
+    - Look for pin 1 on the Greaseweazle and for pin 1 on the drive.
+
+- **Commands still fail with 'No Index'**
+  - Check your drive connections again.
+  - Check that you have a disk inserted in your drive.
+  - Check whether your drive requires 12-volt power.
+    - If so you will need an external power supply to spin the motor.
+
+- **Writes fail with 'Failed to verify Track 0.0'**
+  - Check that your disk media is good.
+  - Can you read disks okay with your setup? If not, write verification
+    cannot possibly succeed.
+  - Check the write-enable jumper on your Greaserweazle board.
+
 - **Commands fail with 'ImportError: urllib3 v2.0 only supports OpenSSL 1.1.1+, [...]'**
   - Downgrade Python's urllib3 to v1.x. For example: `python3 -m pip install "urllib3<2"`
