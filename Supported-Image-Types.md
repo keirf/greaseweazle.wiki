@@ -57,7 +57,7 @@ Greaseweazle can import these image types without need of a specified
 
 Supported only for importing existing images. Can be written to disk
 with automatic verification:
-- D88, DCP, DIM, FDI (PC-98)
+- D88, DCP, DIM, FDI, NFD (PC-98)
 - IPF (Universal 'Golden Image' Format)
 - [TD0](#edsk-imd-td0) (IBM Sectors)
 
