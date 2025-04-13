@@ -26,8 +26,13 @@ connector.
 
 Commodore (excluding Amiga) and Apple drives (including Macintosh),
 which use a proprietary connection, are not supported. But you can
-read/write Commodore 8-bit and Apple II/Mac floppy disks with any
+read/write Commodore 8-bit and Apple II/Mac floppy disks with most
 regular 34 pin drives.
+
+**Important Note:** GCR formats (as used by Apple II, Mac, and
+Commodore 64) can be problematic with some floppy drives due
+to the non-standard bitcell timings. Unfortunately finding a compatible
+drive can be a matter of trial and error.
 
 ### Two IBM drives, or three Shugart drives supported on the same cable
 

@@ -25,12 +25,18 @@ for instructions on configuring the F7 Plus.
 
 ## Floppy Drive
 
-You can connect Greaseweazle to any floppy drive implementing a Shugart
-interface: Old PC 3.5-inch and 5.25-inch drives are a good choice,
-or an Amstrad 3-inch drive for Amstrad CPC and Spectrum +3 disks.
-Note that the drive need not be the same model as in the system
-to which the disks belong: a Shugart drive is a Shugart drive, and
-it only really matters that it takes the correct size physical media.
+You can connect Greaseweazle to any floppy drive implementing a
+Shugart interface: Old PC 3.5-inch and 5.25-inch drives are a good
+choice, or an Amstrad 3-inch drive for Amstrad CPC and Spectrum +3
+disks.  Note that, broadly speaking, the drive need not be the same
+model as in the system to which the disks belong: a Shugart drive is a
+Shugart drive, and it only really matters that it takes the correct
+size physical media.
+
+Please also note that GCR formats (as used by Apple II, Mac, and
+Commodore 64) can be problematic with some floppy drives due
+to the non-standard bitcell timings. Unfortunately finding a compatible
+drive can be a matter of trial and error.
 
 ![Floppy Connection](assets/adapter_rev1/06_floppy_connected.jpg)
 

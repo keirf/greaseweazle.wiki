@@ -30,14 +30,19 @@ or external power supply.
 ### Floppy drive
 
 You can connect your V4 to any floppy drive implementing a Shugart
-interface: Old PC 3.5-inch and 5.25-inch drives are a good choice,
-or an Amstrad 3-inch drive for Amstrad CPC and Spectrum +3 disks.
-Note that the drive need not be the exact same model as in the system
-to which the disks belong: a PC 3.5-inch drive can read and write
-Amiga and ST disks, for example.
+interface: Old PC 3.5-inch and 5.25-inch drives are a good choice, or
+an Amstrad 3-inch drive for Amstrad CPC and Spectrum +3 disks.  Note
+that, broadly speaking, the drive need not be the exact same model as
+in the system to which the disks belong: a PC 3.5-inch drive can read
+and write Amiga and ST disks, for example.
 
 An 8-inch drive can be connected via a suitable interface board such
 as [FDADAP](http://www.dbit.com/fdadap.html).
+
+Please also note that GCR formats (as used by Apple II, Mac, and
+Commodore 64) can be problematic with some floppy drives due
+to the non-standard bitcell timings. Unfortunately finding a compatible
+drive can be a matter of trial and error.
 
 ### Floppy data cable
 
