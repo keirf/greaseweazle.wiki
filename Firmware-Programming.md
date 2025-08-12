@@ -78,5 +78,5 @@ will destroy your STM32 chip!**
 - Write the file: `st-flash --reset --format ihex write filename`
 - Ensure no errors were reported
 
-[arteryisp]: https://www.arterytek.com/en/product/AT32F435.jsp
+[arteryisp]: https://www.arterychip.com/en/product/AT32F435.jsp
 [dlfw]: https://github.com/keirf/greaseweazle-firmware/releases/latest
