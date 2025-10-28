@@ -34,7 +34,7 @@ Commodore 64) can be problematic with some floppy drives due
 to the non-standard bitcell timings. Unfortunately finding a compatible
 drive can be a matter of trial and error.
 
-### Two IBM drives, or three Shugart drives supported on the same cable
+### Two IBM drives, or four Shugart drives supported on the same cable
 
 The Greaseweazle solution supports two IBM drives or three Shugart
 drives on the same cable.
@@ -46,9 +46,9 @@ will be drive B.
 
 If your drives are Shugart standard from any computer before mid-90's
 (Amiga, Atari, Acorn…), then you use a flat ribbon cable, and tells
-which drive is unit \# 0, 1 or 2 by moving their configuration jumpers
+which drive is unit \# 0, 1, 2 or 3 by moving their configuration jumpers
 accordingly (located near their rear, where it’s written
-“DS0/DS1/DS2…”).
+“DS0/DS1/DS2/DS3”).
 
 See [here](https://github.com/keirf/greaseweazle/wiki/Drive-Select) for
 a more in-depth explanation of how to connect them.
@@ -191,6 +191,10 @@ suffix your disk image should have according to the profile.
 |                     | ibm.320              | 2         | 40       | 300     | 250        | 8           | 512         | MFM          | 320           | .img, .ima   |
 |                     | ibm.360              | 2         | 40       | 300     | 250        | 9           | 512         | MFM          | 360           | .img, .ima   |
 |                     | ibm.1200             | 2         | 80       | 360     | 500        | 15          | 512         | MFM-HD       | 1200          | .img         |
+| Luxor ABC           | luxor.80             | 1         | 40       | 300     | 250        | 8           | 256         | FM           | 80            | .img         |
+|                     | luxor.160            | 1         | 40       | 300     | 250        | 16          | 256         | MFM          | 160           | .img         |
+|                     | luxor.320            | 2         | 40       | 300     | 250        | 16          | 256         | MFM          | 320           | .img         |
+|                     | luxor.640            | 2         | 80       | 300     | 250        | 16          | 256         | MFM          | 640           | .img         |
 | MSX                 | msx.1d               | 1         | 40       | 300     | 250        | 9           | 512         | MFM          | 180           | .dsk         |
 |                     | msx.2d               | 2         | 40       | 300     | 250        | 9           | 512         | MFM          | 360           | .dsk         |
 | Nec PC88/PC98       | pc98.2d              | 2         | 40       | 300     | 250        | 8           | 512         | MFM          | 320           | .hdm, .xdf   |
@@ -212,6 +216,9 @@ suffix your disk image should have according to the profile.
 | **8-inch disks**    | **profile**          | **sides** | **cyls** | **RPM** | **kbit/s** | **sct/trk** | **byt/sct** | **encoding** | **size (KB)** | **suffix**   |
 | DEC RX              | dec.rx01             | 1         | 77       | 360     | 250        | 26          | 128         | FM           | 250.25        | .img         |
 | (PDP-11/VAX)        | dec.rx02             | 1         | 77       | 360     | 250        | 26          | 256         | M2FM         | 500,5         | .img         |
+| Luxor ABC           | luxor.1000.data      | 2         | 77       | 360     | 500        | 26          | 256         | MFM          | 1000          | .img         |
+|                     | luxor.1000.program   | 2         | 77       | 360     | 500/250    | 26          | 256/128     | MFM/FM       | 1000          | .img         |
+|                     | luxor.1000.abcnet    | 1         | 77       | 360     | 500/250    | 26          | 256/128     | MFM/FM       | 1000          | .img         |
 |                     |                      |           |          |         |            |             |             |              |               |              |
 | **3-inch disks**    | **profile**          | **sides** | **cyls** | **RPM** | **kbit/s** | **sct/trk** | **byt/sct** | **encoding** | **size (KB)** | **suffix**   |
 | Sega SC-3000        | sega.sf7000          | 1         | 40       | 300     | 250        | 16          | 256         | MFM          | 160           | .sf7         |
@@ -595,7 +602,44 @@ gw write MyAmstradCPCdisk.hfe
 gw write MyMSXdisk.scp
 ```
 
-### Level \#6: yes, you can read any disk, except (probably) “flippy” 5.25-inch disks
+### Level \#6: Working with 8-inch floppy drives and the TG-43 option
+
+When working with 8-inch floppy drives, you may encounter issues with writing and reading disks reliably, especially on tracks 43 and higher. This is where the `--gen-tg43` option becomes essential.
+
+#### Understanding TG-43 (Track Greater than 43)
+
+The TG-43 signal is a control signal that tells the floppy drive to reduce the write current when accessing tracks 43 and above on 8-inch floppy disks. This is necessary because:
+
+1. **Higher linear velocity**: As you move toward the outer tracks of a spinning disk, the linear velocity increases even though the rotational speed remains constant.
+
+2. **Read amplifier saturation**: The faster-moving magnetic medium on outer tracks produces stronger read signals that can saturate the read amplifier circuitry, leading to data corruption and read/write errors.
+
+3. **Write current reduction**: The TG-43 signal reduces the write head's output current for tracks ≥43, preventing read amplifier saturation and ensuring reliable data storage.
+
+#### Using the --gen-tg43 option
+
+When writing to 8-inch floppy disks use the `--gen-tg43` option:
+
+```
+gw write --gen-tg43 --format=dec.rx02 MyDisk.img
+```
+
+This enables pin 2 (TG-43) on the floppy drive interface, which signals the drive to reduce write current for tracks 43 and above.
+
+#### Drive compatibility and filtering
+
+Some drives have additional filtering capabilities:
+
+- **Track 60+ filtering**: Some 8-inch drives include hardware filters that help reduce read errors on tracks 60 and above caused by overly strong magnetic signals.
+
+- **Controller differences**: Not all floppy disk controllers implement TG-43 properly:
+  - Many PC floppy controllers don't support TG-43 for 8-inch drives
+  - DEC RX02 controllers may not implement TG-43 correctly
+  - In these cases you need to enable --gen-tg43 to help the read circuitry handle disks that were written with excessive current (without TG-43), as the stronger magnetic patterns can saturate the read amplifier 
+
+The TG-43 feature is essential for reliable 8-inch floppy disk operations and is one of the key differences between 8-inch and smaller floppy disk technologies.
+
+### Level \#7: yes, you can read any disk, except (probably) "flippy" 5.25-inch disks
 
 In most cases, Commodore, Apple and Atari 800 5.25-inch floppy disks
 that were recorded on both sides, by physically flipping the disk, will
@@ -638,7 +682,7 @@ gw read MyApple2SideB.scp --tracks=”c=0-35:h=0:step=2” --adjust-speed=300rpm
 For more information about flippy disks, see [this
 page](https://github.com/keirf/greaseweazle/wiki/Flippy-Disks).
 
-### Level \#7: Restore floppy disks from even more image disks
+### Level \#8: Restore floppy disks from even more image disks
 
 Beyond .edsk, .imd, .scp, .ctr, .raw and .hfe, other self-descriptive
 disk images exist. The gw command cannot create them for some reason
@@ -664,7 +708,7 @@ file, for instance, you would do:
 gw write MyAmigaGame.ipf
 ```
 
-### Level \#8: complete your Greaseweazle experience with other tools
+### Level \#9: complete your Greaseweazle experience with other tools
 
 You still can’t find in the gw command the support for the disk images
 of your choice? Then use .scp, .hfe; .edsk or .imd images with
@@ -713,7 +757,7 @@ floppy disk with the gw command.
 an alternative command to gw, which supports other floppy disk formats,
 like Apple II AppleDos or ProDos, Victor 9000, among others.
 
-### Level \#9: create your own profile to support a specific disk format
+### Level \#10: create your own profile to support a specific disk format
 
 All the profiles used with the --format option are described in the
 [diskdefs.cfg](https://github.com/keirf/greaseweazle/blob/master/src/greaseweazle/data/diskdefs.cfg)
