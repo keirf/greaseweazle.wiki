@@ -47,7 +47,7 @@ Although listed by region, most resellers will ship worldwide.
 [eba-ebay]: https://www.ebay.com/str/emmybeararcadeshackerlan?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5338910347&customid=&toolid=10001&mkevt=1
 [eba-tindie]: https://www.tindie.com/stores/emmybeararcades/
 [amigastore]: https://amigastore.eu/en/894-greaseweazle-v4.html
-[decromancer]: https://decromancer.ooo/greaseweazle/
+[decromancer]: https://decromancer.ca/greaseweazle/
 [hobbyretro]: https://hobbyretro.com/en/retro/greaseweazle-v4-usb-floppy-adapter-flux-reader-writer
 [retro-updates-nl]: https://www.retro-updates.com/product/11583377/greaseweazle-v4-usb-floppy-adapter-flux-reader-writer
 [retrokit-au]: https://www.retrokit.com.au/product/greaseweazle-v4/
