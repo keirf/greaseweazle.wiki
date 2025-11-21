@@ -19,7 +19,7 @@ Official retail links for fully-assembled Greaseweazles are listed below.
     - [ultimateMiSTer (PT)][mister] (free shipping coupon: **KEIRFRASER**)
   - North America:
     - [Decromancer][decromancer]
-    - EmmyBearArcades: [ebay][eba-ebay], [tindie][eba-tindie]
+    - Emmy Bear: [ebay][eba-ebay], [tindie][eba-tindie]
   - Australia:
     - [RetroKit][retrokit-au]
 <!---
