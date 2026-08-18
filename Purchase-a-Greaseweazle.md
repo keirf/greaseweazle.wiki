@@ -1,9 +1,6 @@
 
 Official retail links for fully-assembled Greaseweazles are listed below.
 
-<!---
-- **V4:**
---->
   - UK:
     - Direct sales via my [ebay store][ebay] (Zero Flux Development)
     - [AmigaDeals][amigadeals]
@@ -22,17 +19,9 @@ Official retail links for fully-assembled Greaseweazles are listed below.
     - Emmy Bear: [ebay][eba-ebay], [tindie][eba-tindie]
   - Australia:
     - [RetroKit][retrokit-au]
-<!---
-- **F7 Lightning Plus:**
-  - Made to order
-  - Available direct via email or [Facebook][facebook]
-- **F7 Plus:** Created by Ant Goffart
-  - Available from Ant via [SellMyRetro.com][f7plusbuy]
---->
 
 Although listed by region, most resellers will ship worldwide.
 
-[facebook]: https://www.facebook.com/groups/greaseweazle/
 [f7plusbuy]: https://sellmyretro.com/offer/details/43881
 [ebay]: https://www.ebay.co.uk/usr/zeroflux?mkcid=1&mkrid=710-53481-19255-0&siteid=3&campid=5338910347&customid=&toolid=10001&mkevt=1
 [sordan]: https://sordan.ie/product/1527/newest-greaseweazle-v41-usb-floppy-adapter-flux-reader-writer/

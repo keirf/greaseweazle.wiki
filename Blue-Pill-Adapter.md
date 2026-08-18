@@ -32,13 +32,13 @@ your chip does turn out to be fake.
 
 ![STM32 Blue Pill](assets/bluepill.jpg)
 
-To source an adapter PCB, ask on the [Facebook group page][facebook].
-Two types are available: One for 34-pin PC-compatible floppy drives, the
-other for 26-pin 3-inch Amstrad drives (used in CPC and Spectrum +3).
+Two types of adapter PCB are available: One for 34-pin PC-compatible
+floppy drives, the other for 26-pin 3-inch Amstrad drives (used in CPC
+and Spectrum +3).
 
 ![STM32 Blue Pill Adapters](assets/adapter_rev1/00_bare_pcbs.jpg)
 
-Alternatively you can have the PCBs made yourself:
+You can have the PCBs made yourself:
 
 **DirtyPCBs:** The simplest method, using a [direct purchase
 link][dirtypcbs] and costing approximately $25 in total. Once the
@@ -98,6 +98,5 @@ Greaseweazle firmware will not run at power on. Note in the picture above
 that this setting has been soldered on the underside of the Blue Pill, and
 the boot jumper pins have been cropped: You do not need to do this.
 
-[facebook]: https://www.facebook.com/groups/greaseweazle/
 [dirtypcbs]: https://dirtypcbs.com/store/designer/details/keirfraser/6387/greaseweazle-rev-1-panel
 [pcbprojects]: https://github.com/keirf/pcb-projects

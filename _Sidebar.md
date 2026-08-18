@@ -29,6 +29,9 @@
 - [Troubleshooting FAQ](Troubleshooting-FAQ)
 - [STM32 Fakes](STM32-Fakes)
 - [Building Firmware](Building-Firmware)
-- [Facebook][facebook]
+- [GitHub][github]
+- [Discord][discord]
 
-[facebook]: https://www.facebook.com/groups/greaseweazle/
+
+[github]: https://github.com/keirf/greaseweazle/discussions
+[discord]: https://discord.gg/fqKm8GJ9jj
