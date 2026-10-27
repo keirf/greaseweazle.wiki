@@ -5,7 +5,7 @@ standard system location.
 
 On Windows the CAPS/SPS library is installed automatically alongside the
 Greaseweazle executable. On other platforms the
-library should be downloaded from the [SPS website][sps].
+library should be downloaded as described below.
 
 Please note that the library supports *read-only* access to IPF images: it
 is not possible to create new IPF image files.
@@ -17,11 +17,11 @@ Installed automatically. No further steps required.
 ## macOS
 
 **Intel:**
-1. Download version 4.2 for Mac OS X
-([ipflib42_macosx-universal.dmg.zip][sps-mac]).
+1. Download version 5.1 for Mac OS X on 64-bit Intel
+([CAPSImg_5.1.3_macOS_x86-64.tar.xz][fsuae-macos]).
 2. Copy the `CAPSImage.framework` folder to `/Library/Frameworks`.
 
-**M1, M2 (ARM64):**
+**ARM64:**
 1. Download version 5.1 for Mac OS X on ARM64
 ([CAPSImg_5.1.3_macOS_ARM64.tar.xz][fsuae-macos]).
 2. Copy the `CAPSImg.framework` folder to `/Library/Frameworks`.
@@ -35,24 +35,20 @@ verified*. In this case:
 
 ## Linux
 
-Download version 4.2 for 32-bit ([ipflib42_linux-i686.tar.gz][sps-linux32])
-or 64-bit ([ipflib42_linux-x86_64.tar.gz][sps-linux64]) Linux as appropriate.
-The file `libcapsimage.so.4.2` should be installed to a standard system-wide
+Download version 5.1 for 64-bit Linux ([CAPSImg_5.1.3_Linux_x86-64.tar.xz][fsuae-linux]).
+The file `capsimg.so` should be renamed and installed to a standard system-wide
 location. For example (as root):
 ```
-cp libcapsimage.so.4.2 /usr/lib
+cp capsimg.so /usr/lib/libcapsimage.so.5
 ldconfig
 ```
 Alternatively set environment variable `LD_LIBRARY_PATH` to the location
 of the library. For example, if the library is in the current working
 directory:
 ```
+mv capsimg.so libcapsimage.so.5
 export LD_LIBRARY_PATH=`pwd`
 ```
 
-[sps]: http://softpres.org/download
-[sps-w32]: http://softpres.org/_media/files:ipflib42_w32.zip
-[sps-mac]: http://softpres.org/_media/files:ipflib42_macosx-universal.dmg.zip
-[sps-linux32]: http://softpres.org/_media/files:ipflib42_linux-i686.tar.gz
-[sps-linux64]: http://softpres.org/_media/files:ipflib42_linux-x86_64.tar.gz
-[fsuae-macos]: https://fs-uae.net/download#macosx
+[fsuae-linux]: https://fs-uae.net/download/linux
+[fsuae-macos]: https://fs-uae.net/download/macos
